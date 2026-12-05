@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "functions": {
+    "api/main.py": {
+      "includeFiles": "api/static/**"
+    }
+  },
+  "routes": [
+    {
+      "src": "^/(health|optimize|settings|instantly/lists|jobs|internal)(.*)$",
+      "dest": "api/main.py"
+    },
+    {
+      "src": "^/$",
+      "dest": "/index.html"
+    }
+  ]
+}
