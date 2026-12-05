@@ -10,8 +10,8 @@ logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(
 log = logging.getLogger("scraper-worker")
 API_URL = os.environ["API_URL"].rstrip("/")
 WORKER_TOKEN = os.environ["WORKER_TOKEN"]
-OUTSCRAPER_API_KEY = os.environ["OUTSCRAPER_API_KEY"]
-INSTANTLY_API_KEY = os.environ["INSTANTLY_API_KEY"]
+OUTSCRAPER_API_KEY = os.getenv("OUTSCRAPER_API_KEY", "")
+INSTANTLY_API_KEY = os.getenv("INSTANTLY_API_KEY", "")
 INSTANTLY_LIST_ID = os.getenv("INSTANTLY_LIST_ID", "b4704c64-52ae-49d6-9e2b-ee854845dd0e")
 TARGET_COUNT = int(os.getenv("TARGET_COUNT", "10000"))
 MIN_EMPLOYEES = int(os.getenv("MIN_EMPLOYEES", "6"))
@@ -106,8 +106,9 @@ def outscraper_page(query: str, cursor: str | None, geo_scope: str = "FR"):
             "company_insights": True
         }
     }
+    api_key = os.environ.get("JOB_OUTSCRAPER_API_KEY", OUTSCRAPER_API_KEY)
     response = requests.post(OUTSCRAPER_URL, json=body,
-        headers={"X-API-KEY": OUTSCRAPER_API_KEY, "Content-Type": "application/json"}, timeout=240)
+        headers={"X-API-KEY": api_key, "Content-Type": "application/json"}, timeout=240)
     response.raise_for_status()
     payload = response.json()
     if isinstance(payload, dict) and payload.get("error"):
@@ -120,10 +121,11 @@ def next_cursor(payload: Any):
 
 def push_batch(leads: list[dict], list_id: str):
     if not leads: return 0
+    api_key = os.environ.get("JOB_INSTANTLY_API_KEY", INSTANTLY_API_KEY)
     response = requests.post(INSTANTLY_URL, json={
         "list_id": list_id, "leads": leads, "skip_if_in_workspace": True,
         "verify_leads_on_import": False
-    }, headers={"Authorization": f"Bearer {INSTANTLY_API_KEY}", "Content-Type": "application/json"}, timeout=90)
+    }, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, timeout=90)
     response.raise_for_status()
     result = response.json()
     return min(len(leads), int(result.get("leads_uploaded", len(leads))))
@@ -150,13 +152,16 @@ def process_job(job: dict):
     qualified = int(job.get("qualified_count") or 0)
     pushed = int(job.get("pushed_count") or 0)
     skipped = int(job.get("skipped_count") or 0)
-    geo_scope = job.get("geo_scope") or "FR"
+    geo_scope = job.get("geo_scope") or "France"
+    os.environ["JOB_OUTSCRAPER_API_KEY"] = job.get("outscraper_api_key") or OUTSCRAPER_API_KEY
+    os.environ["JOB_INSTANTLY_API_KEY"] = job.get("instantly_api_key") or INSTANTLY_API_KEY
     buffer: list[dict] = []
     seen_emails: set[str] = set()
     log.info("Starting %s: %s target, %s queries, country=%s", job_id, target, len(queries), geo_scope)
     while pushed < target and query_index < len(queries):
         query = queries[query_index]
-        page = outscraper_page(query, cursor, geo_scope)
+        scoped_query = query if geo_scope.lower() == "france" else f"{query} in {geo_scope}, France"
+        page = outscraper_page(scoped_query, cursor, "FR")
         records = extract_records(page)
         if not records:
             query_index += 1
@@ -190,6 +195,8 @@ def process_job(job: dict):
             "cursor": cursor, "query_index": query_index})
     api_post("/internal/finish", {"job_id": job_id, "status": "completed"})
     log.info("Completed %s: pushed=%s scraped=%s", job_id, pushed, scraped)
+    os.environ.pop("JOB_OUTSCRAPER_API_KEY", None)
+    os.environ.pop("JOB_INSTANTLY_API_KEY", None)
 
 def main():
     log.info("Scraper worker started")
