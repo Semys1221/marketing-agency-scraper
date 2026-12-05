@@ -1,6 +1,7 @@
 import os
 import uuid
 import re
+import difflib
 from typing import Any
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.responses import FileResponse
@@ -119,12 +120,18 @@ def optimize_keywords(niche: str) -> list[str]:
     aliases = {
         "marketing": "agence marketing", "agence marketing digital": "agence marketing",
         "agence de marketing": "agence marketing", "agence marketing digitale": "agence marketing",
+        "agence marketting": "agence marketing", "agence marketig": "agence marketing",
+        "agence markting": "agence marketing", "agence marketing digitial": "agence marketing",
         "agence seo": "agence seo", "référencement naturel": "agence seo",
         "agence sea": "agence google ads", "google ads": "agence google ads",
         "agence réseaux sociaux": "agence social media",
         "agence de communication": "agence communication",
     }
     key = aliases.get(raw, raw)
+    if key not in NICHE_KEYWORDS:
+        match = difflib.get_close_matches(key, list(NICHE_KEYWORDS), n=1, cutoff=0.78)
+        if match:
+            key = match[0]
     if key in NICHE_KEYWORDS:
         return NICHE_KEYWORDS[key]
     cleaned = niche.strip()
