@@ -16,3 +16,14 @@ type = "service"
 service = "api"
 format = "url"
 env = "API_URL"
+
+# Public ingress: a service is only reachable when a top-level rewrite
+# targets it. Paths are preserved, so / /health /jobs /optimize /settings
+# reach FastAPI at those exact routes (no /fastapi or /api prefix).
+[[rewrites]]
+source = "/"
+destination = { service = "api" }
+
+[[rewrites]]
+source = "/(.*)"
+destination = { service = "api" }

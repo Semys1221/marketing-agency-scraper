@@ -91,9 +91,25 @@ def init_db():
                 started_at TIMESTAMPTZ, finished_at TIMESTAMPTZ
             )
         """)
+        # Idempotent upgrades for older scrape_jobs schemas. Never drop columns or rows.
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS status TEXT NOT NULL DEFAULT 'queued'")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS target_count INTEGER NOT NULL DEFAULT 10000")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS target_list_id TEXT NOT NULL DEFAULT ''")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS cursor TEXT")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS query_index INTEGER NOT NULL DEFAULT 0")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS search_queries JSONB NOT NULL DEFAULT '[]'::jsonb")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS niche TEXT NOT NULL DEFAULT 'custom'")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS geo_scope TEXT NOT NULL DEFAULT 'FR'")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS scraped_count INTEGER NOT NULL DEFAULT 0")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS qualified_count INTEGER NOT NULL DEFAULT 0")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS pushed_count INTEGER NOT NULL DEFAULT 0")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS skipped_count INTEGER NOT NULL DEFAULT 0")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS error_count INTEGER NOT NULL DEFAULT 0")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS last_error TEXT")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS started_at TIMESTAMPTZ")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS finished_at TIMESTAMPTZ")
         conn.execute("CREATE INDEX IF NOT EXISTS scrape_jobs_claim_idx ON scrape_jobs(status, created_at)")
         conn.execute("""CREATE TABLE IF NOT EXISTS scraper_settings (
             setting_key TEXT PRIMARY KEY, encrypted_value TEXT NOT NULL,
