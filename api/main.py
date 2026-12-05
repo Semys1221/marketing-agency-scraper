@@ -2,6 +2,10 @@ import os
 import uuid
 import re
 import difflib
+import base64
+import hashlib
+import requests
+from cryptography.fernet import Fernet
 from typing import Any
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.responses import FileResponse
@@ -16,6 +20,8 @@ DATABASE_URL = os.environ.get("DATABASE_URL", "")
 API_TOKEN = os.environ.get("SCRAPER_API_TOKEN", "")
 WORKER_TOKEN = os.environ.get("WORKER_TOKEN", "")
 TARGET_LIST_ID = os.environ.get("INSTANTLY_LIST_ID", "b4704c64-52ae-49d6-9e2b-ee854845dd0e")
+MAX_ACTIVE_JOBS = int(os.environ.get("MAX_ACTIVE_JOBS", "3"))
+INSTANTLY_API_URL = "https://api.instantly.ai/api/v2"
 
 # Keyword expansion is intentionally transparent/editable in the UI.
 NICHE_KEYWORDS = {
@@ -88,6 +94,10 @@ def init_db():
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS niche TEXT NOT NULL DEFAULT 'custom'")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS geo_scope TEXT NOT NULL DEFAULT 'FR'")
         conn.execute("CREATE INDEX IF NOT EXISTS scrape_jobs_claim_idx ON scrape_jobs(status, created_at)")
+        conn.execute("""CREATE TABLE IF NOT EXISTS scraper_settings (
+            setting_key TEXT PRIMARY KEY, encrypted_value TEXT NOT NULL,
+            updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+        )""")
 
 @app.on_event("startup")
 def startup():
@@ -99,10 +109,29 @@ class OptimizeRequest(BaseModel):
 
 class CreateJob(BaseModel):
     target_count: int = Field(default=10000, ge=100, le=10000)
-    target_list_id: str = Field(default=TARGET_LIST_ID, min_length=10, max_length=100)
+    target_list_id: str = Field(min_length=10, max_length=100)
     niche: str = Field(default="agence marketing", min_length=2, max_length=100)
     search_queries: list[str] = Field(min_length=1, max_length=40)
-    geo_scope: str = Field(default="FR", pattern="^FR$")
+    geo_scope: str = Field(default="France", min_length=2, max_length=150)
+
+def settings_cipher():
+    if not API_TOKEN:
+        raise HTTPException(status_code=500, detail="SCRAPER_API_TOKEN is not configured")
+    key = base64.urlsafe_b64encode(hashlib.sha256(API_TOKEN.encode()).digest())
+    return Fernet(key)
+
+def get_secret(conn, key: str, fallback: str = ""):
+    row = conn.execute("SELECT encrypted_value FROM scraper_settings WHERE setting_key=%s", (key,)).fetchone()
+    if row:
+        try: return settings_cipher().decrypt(row[0].encode()).decode()
+        except Exception: raise HTTPException(status_code=500, detail="Stored credentials cannot be decrypted")
+    return fallback
+
+def set_secret(conn, key: str, value: str):
+    encrypted = settings_cipher().encrypt(value.encode()).decode()
+    conn.execute("""INSERT INTO scraper_settings(setting_key, encrypted_value)
+        VALUES (%s,%s) ON CONFLICT(setting_key) DO UPDATE
+        SET encrypted_value=EXCLUDED.encrypted_value, updated_at=NOW()""", (key, encrypted))
 
 def require_token(value: str | None, expected: str, label: str):
     if not expected or value != f"Bearer {expected}":
@@ -158,6 +187,53 @@ def health():
 def optimize(payload: OptimizeRequest):
     return {"niche": payload.niche.strip(), "search_queries": optimize_keywords(payload.niche)}
 
+@app.get("/settings")
+def read_settings(authorization: str | None = Header(default=None)):
+    require_api(authorization)
+    with db() as conn:
+        return {"instantly_configured": bool(get_secret(conn, "instantly_api_key", os.getenv("INSTANTLY_API_KEY", ""))),
+                "outscraper_configured": bool(get_secret(conn, "outscraper_api_key", os.getenv("OUTSCRAPER_API_KEY", ""))),
+                "max_active_jobs": MAX_ACTIVE_JOBS}
+
+class SettingsUpdate(BaseModel):
+    instantly_api_key: str | None = Field(default=None, min_length=10, max_length=500)
+    outscraper_api_key: str | None = Field(default=None, min_length=10, max_length=500)
+
+@app.put("/settings")
+def update_settings(payload: SettingsUpdate, authorization: str | None = Header(default=None)):
+    require_api(authorization)
+    with db() as conn:
+        if payload.instantly_api_key: set_secret(conn, "instantly_api_key", payload.instantly_api_key.strip())
+        if payload.outscraper_api_key: set_secret(conn, "outscraper_api_key", payload.outscraper_api_key.strip())
+    return {"ok": True, "message": "Credentials saved securely"}
+
+@app.get("/instantly/lists")
+def instantly_lists(authorization: str | None = Header(default=None)):
+    require_api(authorization)
+    with db() as conn:
+        key = get_secret(conn, "instantly_api_key", os.getenv("INSTANTLY_API_KEY", ""))
+    if not key: raise HTTPException(status_code=400, detail="Instantly API key is not configured")
+    try:
+        response = requests.get(f"{INSTANTLY_API_URL}/lead-lists", params={"limit": 100},
+            headers={"Authorization": f"Bearer {key}", "Accept": "application/json"}, timeout=30)
+        response.raise_for_status()
+        payload = response.json()
+        items = payload.get("items", payload.get("data", [])) if isinstance(payload, dict) else payload
+        return {"items": [{"id": x.get("id"), "name": x.get("name")} for x in items if x.get("id") and x.get("name")]}
+    except requests.RequestException as exc:
+        raise HTTPException(status_code=502, detail=f"Instantly lists unavailable: {str(exc)[:300]}")
+
+@app.get("/jobs")
+def list_jobs(authorization: str | None = Header(default=None)):
+    require_api(authorization)
+    with db() as conn:
+        rows = conn.execute("""SELECT id,status,target_count,target_list_id,scraped_count,
+            qualified_count,pushed_count,skipped_count,last_error,niche,geo_scope,created_at
+            FROM scrape_jobs ORDER BY created_at DESC LIMIT 20""").fetchall()
+    keys = ["job_id","status","target_count","target_list_id","scraped_count","qualified_count",
+            "pushed_count","skipped_count","last_error","niche","geo_scope","created_at"]
+    return {"items": [dict(zip(keys, row)) for row in rows]}
+
 @app.post("/jobs", status_code=202)
 def create_job(payload: CreateJob, authorization: str | None = Header(default=None)):
     require_api(authorization)
@@ -166,6 +242,10 @@ def create_job(payload: CreateJob, authorization: str | None = Header(default=No
     if not queries:
         raise HTTPException(status_code=422, detail="At least one search keyword is required")
     with db() as conn:
+        conn.execute("SELECT pg_advisory_xact_lock(hashtext('hercule_scraper_job_limit'))")
+        active = conn.execute("SELECT COUNT(*) FROM scrape_jobs WHERE status IN ('queued','running')").fetchone()[0]
+        if active >= MAX_ACTIVE_JOBS:
+            raise HTTPException(status_code=429, detail=f"Limite atteinte : {MAX_ACTIVE_JOBS} jobs actifs maximum. Attends qu'un job se termine.")
         conn.execute(
             """INSERT INTO scrape_jobs
                (id, target_count, target_list_id, search_queries, niche, geo_scope)
@@ -214,7 +294,11 @@ def claim_job(authorization: str | None = Header(default=None)):
     keys = ["id", "target_count", "target_list_id", "cursor", "query_index",
             "scraped_count", "qualified_count", "pushed_count", "skipped_count",
             "search_queries", "niche", "geo_scope"]
-    return {"job": dict(zip(keys, row))}
+    job = dict(zip(keys, row))
+    with db() as conn:
+        job["outscraper_api_key"] = get_secret(conn, "outscraper_api_key", os.getenv("OUTSCRAPER_API_KEY", ""))
+        job["instantly_api_key"] = get_secret(conn, "instantly_api_key", os.getenv("INSTANTLY_API_KEY", ""))
+    return {"job": job}
 
 @app.post("/internal/progress")
 def update_progress(payload: dict[str, Any], authorization: str | None = Header(default=None)):
