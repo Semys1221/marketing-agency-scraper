@@ -9,6 +9,7 @@ from cryptography.fernet import Fernet
 from typing import Any
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.responses import FileResponse
+from pathlib import Path
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 import psycopg
@@ -177,7 +178,7 @@ def optimize_keywords(niche: str) -> list[str]:
 
 @app.get("/")
 def index():
-    return FileResponse("static/index.html")
+    return FileResponse(Path(__file__).resolve().parent / "static" / "index.html")
 
 @app.get("/health")
 def health():
