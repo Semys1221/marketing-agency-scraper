@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hercule · Lead Scraper</title>
+<style>
+:root{color-scheme:dark;--bg:#090b10;--panel:#11151e;--line:#252c3a;--muted:#8c96a8;--text:#edf1f7;--accent:#a3e635;--accent2:#d9f99d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#26351b 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:44px 22px 80px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:42px}.brand{font-weight:800;letter-spacing:.13em;font-size:13px}.brand span{color:var(--accent)}.status{color:var(--muted);font-size:12px}
+h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.045em;line-height:1.05;margin:0 0 12px}.sub{color:var(--muted);max-width:620px;margin:0 0 30px}
+.panel{background:linear-gradient(145deg,#151b26,#10141c);border:1px solid var(--line);border-radius:18px;padding:26px;margin:18px 0;box-shadow:0 18px 55px #0003}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.15em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
+label{display:block;font-size:13px;font-weight:650;margin:0 0 8px}input,select,textarea{width:100%;background:#090d14;border:1px solid #30394a;color:var(--text);border-radius:10px;padding:13px 14px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{margin-bottom:18px}.hint{color:var(--muted);font-size:12px;margin-top:7px}
+.keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chip{background:#202a1b;border:1px solid #40532b;color:var(--accent2);padding:6px 10px;border-radius:999px;font-size:12px}
+.geo{display:flex;gap:12px;align-items:flex-start;background:#0b1117;border:1px solid var(--line);padding:15px;border-radius:12px}.geo strong{display:block}.geo p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.btn{border:0;border-radius:11px;background:var(--accent);color:#14200a;font-weight:800;padding:14px 20px;font:inherit;cursor:pointer}.btn:disabled{opacity:.45;cursor:not-allowed}.btn:hover{background:var(--accent2)}
+.actions{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.message{font-size:13px;color:var(--muted);min-height:20px}.progress{height:8px;background:#252c3a;border-radius:9px;overflow:hidden;margin:12px 0}.progress>i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stat{background:#0a0f16;border:1px solid var(--line);border-radius:12px;padding:13px}.stat b{display:block;font-size:22px}.stat span{color:var(--muted);font-size:11px}
+.small{font-size:11px;color:var(--muted)}.hidden{display:none!important}
+@media(max-width:650px){main{padding:28px 14px 60px}.grid{grid-template-columns:1fr}.panel{padding:19px}.stats{grid-template-columns:1fr 1fr}}
+</style></head><body><main>
+<div class="top"><div class="brand">HERCULE <span>·</span> DATA ENGINE</div><div class="status">OUTSCRAPER → INSTANTLY</div></div>
+<h1>Build your <span style="color:var(--accent)">lead engine.</span></h1>
+<p class="sub">Configure une niche, laisse l’optimiseur élargir la recherche, puis lance une collecte nationale avec enrichissement et import automatique.</p>
+<section class="panel">
+<div class="eyebrow">01 / Ciblage</div>
+<div class="grid"><div class="field"><label for="niche">Niche à rechercher</label><input id="niche" list="niches" value="agence marketing" placeholder="Ex. agence marketing"><datalist id="niches"><option>agence marketing</option><option>agence web</option><option>agence seo</option><option>agence google ads</option><option>agence social media</option><option>agence communication</option><option>agence vidéo</option><option>agence branding</option></datalist><div class="hint">Saisis une niche ou sélectionne une suggestion.</div></div>
+<div class="field"><label for="target">Objectif de leads importés</label><select id="target"><option value="10000" selected>10 000 leads</option><option value="5000">5 000 leads</option><option value="2500">2 500 leads</option><option value="1000">1 000 leads</option><option value="500">500 leads</option><option value="100">100 leads</option></select><div class="hint">Le volume final dépend des données disponibles et des critères de qualification.</div></div></div>
+<div class="field"><div class="actions"><label style="margin:0">Mots-clés optimisés</label><button class="btn" id="optimize" type="button">✦ Optimiser la niche</button></div><textarea id="keywords" rows="5" spellcheck="false">agence marketing</textarea><div class="hint">L’optimiseur corrige les variantes courantes et ajoute des recherches sémantiquement proches. Tu peux modifier la liste avant lancement (une requête par ligne).</div><div id="chips" class="keywords"></div></div>
+</section>
+<section class="panel">
+<div class="eyebrow">02 / Couverture géographique</div>
+<div class="geo"><div style="font-size:24px">🇫🇷</div><div><strong>France entière — activée par défaut</strong><p>Recherche nationale via le filtre pays FR. Aucun découpage limité à quelques villes : les résultats sont paginés par curseur pour chaque mot-clé, jusqu’à épuisement des pages disponibles.</p></div></div>
+<p class="hint">Le périmètre couvre la France selon les enregistrements accessibles par Outscraper. « 100 % du potentiel » ne peut pas être garanti : Google/Outscraper ne publie pas un inventaire exhaustif et certains établissements peuvent ne pas avoir de données ou d’effectif exploitable.</p>
+</section>
+<section class="panel">
+<div class="eyebrow">03 / Qualification & destination</div>
+<div class="grid"><div class="field"><label>Effectif minimum</label><input value="6 salariés (strictement plus de 5)" disabled><div class="hint">Les entreprises sans effectif vérifiable sont exclues.</div></div><div class="field"><label>Destination Instantly</label><input value="Liste configurée dans le projet" disabled><div class="hint">Import automatique par lots de 100 leads qualifiés.</div></div></div>
+<div class="field"><label for="token">Clé d’accès au scraper</label><input id="token" type="password" autocomplete="off" placeholder="SCRAPER_API_TOKEN"><div class="hint">Clé saisie dans cette session, jamais intégrée au code public.</div></div>
+<div class="actions"><div class="message" id="message">Prêt à configurer la recherche.</div><button class="btn" id="start">Lancer le scraping →</button></div>
+</section>
+<section class="panel hidden" id="jobPanel"><div class="eyebrow">Job en cours</div><div class="actions"><strong id="jobId">—</strong><span id="jobStatus" class="small">queued</span></div><div class="progress"><i id="bar"></i></div><div class="stats"><div class="stat"><b id="scraped">0</b><span>SCANNÉS</span></div><div class="stat"><b id="qualified">0</b><span>QUALIFIÉS</span></div><div class="stat"><b id="pushed">0</b><span>IMPORTÉS</span></div><div class="stat"><b id="skipped">0</b><span>ÉCARTÉS</span></div></div><p class="small" id="jobError"></p></section>
+<p class="small">Les identifiants API ne sont jamais affichés. Ne partage pas ta clé d’accès.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);let activeJob=null;
+function renderKeywords(){const a=$("keywords").value.split("\n").map(x=>x.trim()).filter(Boolean);$("chips").innerHTML=a.slice(0,18).map(x=>'<span class="chip"></span>').join("");[...$("chips").children].forEach((n,i)=>n.textContent=a[i]);}
+async function optimize(){const niche=$("niche").value.trim();if(niche.length<2){$("message").textContent="Saisis une niche valide.";return} $("optimize").disabled=true;$("message").textContent="Optimisation des mots-clés…";try{const r=await fetch("/optimize",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({niche})});if(!r.ok)throw Error("Optimisation indisponible");const d=await r.json();$("keywords").value=d.search_queries.join("\n");renderKeywords();$("message").textContent=d.search_queries.length+" requêtes prêtes — vérifie puis lance."; }catch(e){$("message").textContent=e.message}finally{$("optimize").disabled=false}}
+$("optimize").addEventListener("click",optimize);$("keywords").addEventListener("input",renderKeywords);$("niche").addEventListener("change",optimize);renderKeywords();
+$("start").addEventListener("click",async()=>{const token=$("token").value.trim();const queries=$("keywords").value.split("\n").map(x=>x.trim()).filter(Boolean);if(!token){$("message").textContent="La clé d’accès est nécessaire.";return}if(!queries.length){$("message").textContent="Ajoute au moins un mot-clé.";return}
+$("start").disabled=true;$("message").textContent="Création du job…";try{const r=await fetch("/jobs",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({target_count:Number($("target").value),niche:$("niche").value.trim(),search_queries:queries,geo_scope:"FR"})});const d=await r.json();if(!r.ok)throw Error(d.detail||"Impossible de créer le job");activeJob=d.job_id;$("jobPanel").classList.remove("hidden");$("jobId").textContent=activeJob;$("message").textContent="Job créé. Le worker va le prendre en charge.";poll(token)}catch(e){$("message").textContent=e.message;$("start").disabled=false}});
+async function poll(token){if(!activeJob)return;try{const r=await fetch("/jobs/"+activeJob,{headers:{"Authorization":"Bearer "+token}});const d=await r.json();if(!r.ok)throw Error(d.detail||"Erreur de suivi");$("jobStatus").textContent=d.status;$("scraped").textContent=Number(d.scraped_count||0).toLocaleString("fr-FR");$("qualified").textContent=Number(d.qualified_count||0).toLocaleString("fr-FR");$("pushed").textContent=Number(d.pushed_count||0).toLocaleString("fr-FR");$("skipped").textContent=Number(d.skipped_count||0).toLocaleString("fr-FR");$("bar").style.width=Math.min(100,100*(d.pushed_count||0)/d.target_count)+"%";$("jobError").textContent=d.last_error||"";if(["completed","failed"].includes(d.status)){$("message").textContent=d.status==="completed"?"Scraping terminé.":"Le job a échoué.";return}}catch(e){$("jobError").textContent=e.message}setTimeout(()=>poll(token),5000)}
+</script></body></html>
