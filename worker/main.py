@@ -180,10 +180,10 @@ def process_job(job: dict):
                     "qualified_count": qualified, "pushed_count": pushed, "skipped_count": skipped,
                     "cursor": cursor, "query_index": query_index})
                 if pushed >= target: break
-        if buffer and (len(records) < 1000 or pushed + len(buffer) >= target):
+        cursor = next_cursor(page)
+        if buffer and (len(records) < 1000 or not cursor or pushed + len(buffer) >= target):
             pushed += push_batch(buffer[:max(0, target-pushed)], list_id)
             buffer.clear()
-        cursor = next_cursor(page)
         if not cursor: query_index += 1
         api_post("/internal/progress", {"job_id": job_id, "scraped_count": scraped,
             "qualified_count": qualified, "pushed_count": pushed, "skipped_count": skipped,
