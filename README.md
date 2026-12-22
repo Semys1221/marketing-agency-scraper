@@ -45,6 +45,10 @@ curl "https://YOUR-PROJECT.vercel.app/jobs/JOB_ID" \
   -H "Authorization: Bearer $SCRAPER_API_TOKEN"
 ```
 
+## Monitoring
+
+`/dashboard` (API token required): places scraped per hour, planned pace, expected end date, budget and errors.
+
 ## Safety
 
 - Never commit `.env` or API keys.

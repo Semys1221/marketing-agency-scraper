@@ -2,6 +2,7 @@ import os
 import uuid
 import re
 import difflib
+from datetime import timedelta
 import base64
 import hashlib
 import requests
@@ -116,6 +117,9 @@ def init_db():
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS max_queries INTEGER NOT NULL DEFAULT 100")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS queries_done INTEGER NOT NULL DEFAULT 0")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS lane TEXT NOT NULL DEFAULT 'praticiens'")
+        conn.execute("""CREATE TABLE IF NOT EXISTS scrape_batches (
+                ts TIMESTAMPTZ NOT NULL DEFAULT NOW(), job_id TEXT NOT NULL, queries INTEGER NOT NULL,
+                places INTEGER NOT NULL, emails INTEGER NOT NULL, pushed INTEGER NOT NULL)""")
         conn.execute("CREATE INDEX IF NOT EXISTS scrape_jobs_claim_idx ON scrape_jobs(status, created_at)")
         conn.execute("""CREATE TABLE IF NOT EXISTS scraper_settings (
             setting_key TEXT PRIMARY KEY, encrypted_value TEXT NOT NULL,
@@ -207,6 +211,51 @@ def index():
 @app.get("/health")
 def health():
     return {"ok": True, "service": "marketing-agency-scraper"}
+
+@app.get("/dashboard")
+def dashboard():
+    return FileResponse(Path(__file__).resolve().parent / "static" / "dashboard.html")
+
+COST_PER_QUERY_USD = 0.16  # measured on the Outscraper invoice
+
+@app.get("/stats")
+def stats(authorization: str | None = Header(default=None)):
+    require_api(authorization)
+    with db() as conn:
+        now = conn.execute("SELECT NOW()").fetchone()[0]
+        job_rows = conn.execute("""SELECT id, status, lane, queries_done, max_queries, scraped_count, qualified_count,
+            pushed_count, error_count, last_error, EXTRACT(EPOCH FROM NOW() - updated_at)
+            FROM scrape_jobs WHERE engine='maps-v2' ORDER BY created_at, id""").fetchall()
+        hours = conn.execute("""SELECT date_trunc('hour', ts), SUM(places), SUM(queries), SUM(emails), SUM(pushed)
+            FROM scrape_batches WHERE ts > NOW() - INTERVAL '48 hours' GROUP BY 1 ORDER BY 1 DESC""").fetchall()
+        recent = conn.execute("""SELECT j.lane, SUM(b.queries), SUM(b.places), SUM(b.pushed),
+            EXTRACT(EPOCH FROM NOW() - MIN(b.ts))
+            FROM scrape_batches b JOIN scrape_jobs j ON j.id = b.job_id
+            WHERE b.ts > NOW() - INTERVAL '1 hour' GROUP BY j.lane""").fetchall()
+    # Hourly pace per lane; below 10 minutes of history, scale as if 10 minutes had passed.
+    pace = {lane: (int(q) * 3600 / max(float(age), 600), int(p) * 3600 / max(float(age), 600))
+            for lane, q, p, _, age in recent}
+    keys = ["id", "status", "lane", "queries_done", "max_queries", "scraped_count", "qualified_count",
+            "pushed_count", "error_count", "last_error", "idle_seconds"]
+    jobs, waiting = [], {}
+    for row in job_rows:
+        job = dict(zip(keys, row))
+        job["idle_seconds"] = float(job["idle_seconds"])
+        job["eta"] = None
+        if job["status"] in ("queued", "running"):  # one lane works through its jobs one after another
+            lane = job["lane"]
+            waiting[lane] = waiting.get(lane, 0) + max(job["max_queries"] - job["queries_done"], 0)
+            if pace.get(lane, (0, 0))[0]:
+                job["eta"] = now + timedelta(hours=waiting[lane] / pace[lane][0])
+        jobs.append(job)
+    etas = [j["eta"] for j in jobs if j["eta"]]
+    done, budget = sum(j["queries_done"] for j in jobs), sum(j["max_queries"] for j in jobs)
+    totals = {"queries_done": done, "max_queries": budget,
+              "spent_usd": done * COST_PER_QUERY_USD, "budget_usd": budget * COST_PER_QUERY_USD,
+              "places_last_hour": sum(int(r[2]) for r in recent), "pushed_last_hour": sum(int(r[3]) for r in recent),
+              "places_per_hour": sum(p for _, p in pace.values()), "eta": max(etas) if etas else None}
+    return {"totals": totals, "jobs": jobs,
+            "hours": [dict(zip(["hour", "places", "queries", "emails", "pushed"], h)) for h in hours]}
 
 @app.post("/optimize")
 def optimize(payload: OptimizeRequest):

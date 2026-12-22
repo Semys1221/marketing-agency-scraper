@@ -43,6 +43,9 @@ CREATE TABLE IF NOT EXISTS scrape_done (query TEXT PRIMARY KEY, ts TIMESTAMPTZ N
 CREATE TABLE IF NOT EXISTS scrape_leads (
     email TEXT PRIMARY KEY, job_id TEXT NOT NULL, payload JSONB NOT NULL,
     pushed BOOLEAN NOT NULL DEFAULT FALSE, ts TIMESTAMPTZ NOT NULL DEFAULT NOW());
+CREATE TABLE IF NOT EXISTS scrape_batches (
+                ts TIMESTAMPTZ NOT NULL DEFAULT NOW(), job_id TEXT NOT NULL, queries INTEGER NOT NULL,
+                places INTEGER NOT NULL, emails INTEGER NOT NULL, pushed INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS scrape_inflight (
     rid TEXT PRIMARY KEY, job_id TEXT NOT NULL, batch JSONB NOT NULL, ts DOUBLE PRECISION NOT NULL);
 """
@@ -161,7 +164,7 @@ def ingest(conn, job: dict, batch: list, data: list):
             "queries_done=queries_done+%s, error_count=0, updated_at=NOW() WHERE id=%s",
             (scraped, qualified, len(batch), job["id"]))
     log.info("batch: %s queries, %s places, %s new emails", len(batch), scraped, qualified)
-    return qualified
+    return scraped, qualified
 
 
 def instantly_add(api_key: str, destination: dict, leads: list) -> int:
@@ -270,10 +273,12 @@ def process_job(conn, job: dict):
                 continue
             state = archive.get("status")
             if state == "Success":
-                new = ingest(conn, job, batch, archive.get("data") or [])
+                places, new = ingest(conn, job, batch, archive.get("data") or [])
                 conn.execute("DELETE FROM scrape_inflight WHERE rid=%s", (rid,))
                 inflight.remove(item)
                 accepted = push_pending(conn, job)
+                conn.execute("INSERT INTO scrape_batches (job_id, queries, places, emails, pushed) VALUES (%s,%s,%s,%s,%s)",
+                             (job["id"], len(batch), places, new, accepted))
                 stalled = stalled + 1 if new and not accepted and pushed_count(conn, job["id"]) < target else 0
                 if stalled >= 20:
                     finish(conn, job["id"], "failed", "Instantly accepts nothing (20 batches in a row)")

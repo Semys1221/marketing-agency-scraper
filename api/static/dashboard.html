@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Suivi du scraping</title>
+<style>
+:root{color-scheme:light dark}
+body{font:14px/1.45 system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px}
+h1{font-size:20px;margin:0 0 4px}h2{font-size:15px;margin:24px 0 8px}
+.muted{opacity:.65}.bad{color:#d33;font-weight:600}.ok{color:#2a8a4a;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+.tile{border:1px solid #8884;border-radius:8px;padding:12px}.tile b{display:block;font-size:24px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}
+td,th{padding:6px 8px;border-bottom:1px solid #8883;text-align:right;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}
+.bar{display:inline-block;height:9px;background:#4a7dff;border-radius:2px;vertical-align:middle;margin-right:6px}
+input,button{font:inherit;padding:8px}
+</style></head><body>
+<h1>Suivi du scraping</h1><div class="muted" id="updated">Actualisé toutes les 30 s.</div>
+<form id="login" hidden><p>Token API (SCRAPER_API_TOKEN)</p><input id="token" type="password" autocomplete="current-password"> <button>Ouvrir</button> <span class="bad" id="loginError"></span></form>
+<main id="app" hidden>
+  <div class="tiles" id="tiles"></div>
+  <h2>Jobs</h2><div class="scroll"><table id="jobs"></table></div>
+  <h2>Volume par heure (heure de Paris)</h2><div class="scroll"><table id="hours"></table></div>
+</main>
+<script>
+const $=id=>document.getElementById(id), n=v=>Math.round(v).toLocaleString("fr-FR");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const when=s=>s?new Date(s).toLocaleString("fr-FR",{timeZone:"Europe/Paris",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"—";
+let token=sessionStorage.getItem("scraperToken")||"";
+function row(cells,tag="td"){return "<tr>"+cells.map(c=>`<${tag}>${c}</${tag}>`).join("")+"</tr>"}
+async function load(){
+  if(!token){$("login").hidden=false;return}
+  const r=await fetch("/stats",{headers:{Authorization:"Bearer "+token}});
+  if(r.status===401){token="";sessionStorage.removeItem("scraperToken");$("login").hidden=false;$("app").hidden=true;$("loginError").textContent="Token refusé.";return}
+  if(!r.ok){$("updated").innerHTML='<span class="bad">Erreur API '+r.status+"</span>";return}
+  const d=await r.json(); $("login").hidden=true; $("app").hidden=false;
+  $("updated").textContent="Actualisé à "+new Date().toLocaleTimeString("fr-FR")+" · toutes les 30 s";
+  const t=d.totals;
+  $("tiles").innerHTML=[
+    ["Fiches scrapées, 60 dernières min",n(t.places_last_hour)],
+    ["Leads acceptés, 60 dernières min",n(t.pushed_last_hour)],
+    ["Prévu par heure (fiches)",t.places_per_hour?n(t.places_per_hour):"—"],
+    ["Fin prévue des requêtes",t.eta?when(t.eta):"pas de cadence"],
+    ["Requêtes",n(t.queries_done)+" / "+n(t.max_queries)],
+    ["Dépense estimée",n(t.spent_usd)+" $ / "+n(t.budget_usd)+" $"],
+  ].map(([k,v])=>`<div class="tile"><span class="muted">${k}</span><b>${v}</b></div>`).join("");
+  $("jobs").innerHTML=row(["Job","État","Requêtes","Fiches","Emails","Acceptés","Fin prévue","Santé"],"th")+d.jobs.map(j=>{
+    let health='<span class="ok">OK</span>';
+    if(j.status==="failed")health='<span class="bad">Arrêté sur erreur</span>';
+    else if(j.status==="running"&&j.idle_seconds>300)health='<span class="bad">Sans signe de vie</span>';
+    else if(j.error_count>0)health=`<span class="bad">${j.error_count} erreur(s)</span>`;
+    else if(j.status==="queued")health='<span class="muted">En attente</span>';
+    else if(j.status==="completed")health='<span class="muted">Terminé</span>';
+    const err=j.last_error?`<div class="muted">${esc(j.last_error).slice(0,120)}</div>`:"";
+    return row([esc(j.id)+err,esc(j.status),n(j.queries_done)+" / "+n(j.max_queries),n(j.scraped_count),n(j.qualified_count),n(j.pushed_count),when(j.eta),health])}).join("");
+  const top=Math.max(1,...d.hours.map(h=>h.places));
+  $("hours").innerHTML=row(["Heure","Fiches","Requêtes","Emails nouveaux","Acceptés"],"th")+(d.hours.length?d.hours.map(h=>
+    row([when(h.hour),`<span class="bar" style="width:${Math.round(120*h.places/top)}px"></span>${n(h.places)}`,n(h.queries),n(h.emails),n(h.pushed)])).join(""):row(["Aucun lot terminé pour l’instant","","","",""]));
+}
+$("login").onsubmit=e=>{e.preventDefault();token=$("token").value.trim();sessionStorage.setItem("scraperToken",token);$("loginError").textContent="";load()};
+load();setInterval(load,30000);
+</script></body></html>
