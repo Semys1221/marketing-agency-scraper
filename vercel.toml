@@ -9,7 +9,9 @@ entrypoint = "main:app"
 root = "worker/"
 entrypoint = "Dockerfile"
 command = ["python", "-u", "main.py"]
-instances = { sin1 = 1 }
+instances = { iad1 = 1 }
+resources = { requests = { memory = "1Gi" } }
+terminationGracePeriodSeconds = 120
 
 [[daemons.scraper.bindings]]
 type = "service"

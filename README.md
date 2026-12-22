@@ -6,16 +6,12 @@ Asynchronous Outscraper → Instantly pipeline for French digital marketing agen
 
 - Creates persistent jobs through a FastAPI endpoint.
 - A Vercel Daemon continuously polls the API and processes jobs.
-- Searches Outscraper business records for French marketing/digital agencies.
-- Requests `contacts_n_leads` and `company_insights` enrichments.
-- Enforces a strict minimum headcount of 6 (more than 5); unknown headcount is skipped.
-- Requires a valid email before importing a lead to Instantly.
-- Pushes to the configured Instantly list in batches of 100.
-- Stores job state and progress in Postgres (Neon).
+- Runs Outscraper Google Maps tasks with email enrichment and validation (one email per business).
+- Adds leads to an Instantly campaign (or list), skipping those already in the workspace.
+- Keeps jobs, done queries, leads and in-flight tasks in Postgres: a restart resumes without paying twice.
+- Stops each job at its target or at `max_queries` (hard budget, about 0.16 $ per query).
 
-## Important targeting note
-
-The headcount rule is strict: records with no employee-count evidence are skipped, not assumed to meet the threshold. The final count may therefore be below 10,000 if Outscraper cannot enrich enough businesses with firmographic data.
+Built-in niches `paramedical` and `coach` (terms, campaign, sequence variables) are in `worker/niches.py`.
 
 ## Vercel deployment
 
@@ -31,7 +27,7 @@ This project uses Vercel Services + Daemons. Daemons are long-running pull worke
    - `SCRAPER_API_TOKEN` and `WORKER_TOKEN`: two different long random secrets.
 4. Redeploy after setting the variables.
 
-The Daemon is configured for `sin1` (Singapore). Change it if your Vercel account does not support that region for Daemons.
+The Daemon runs in `iad1`, next to the API, with 1 GiB of memory. On the Hobby plan an always-on 1 GiB instance uses the monthly quota in about 17 days; scale it to zero between runs with `vercel daemons scale scraper iad1=0`.
 
 ## Start a job
 
@@ -39,7 +35,7 @@ The Daemon is configured for `sin1` (Singapore). Change it if your Vercel accoun
 curl -X POST "https://YOUR-PROJECT.vercel.app/jobs" \
   -H "Authorization: Bearer $SCRAPER_API_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"target_count":10000,"target_list_id":"b4704c64-52ae-49d6-9e2b-ee854845dd0e"}'
+  -d '{"niche":"coach","target_count":500,"max_queries":100}'
 ```
 
 ## Check progress
@@ -48,17 +44,6 @@ curl -X POST "https://YOUR-PROJECT.vercel.app/jobs" \
 curl "https://YOUR-PROJECT.vercel.app/jobs/JOB_ID" \
   -H "Authorization: Bearer $SCRAPER_API_TOKEN"
 ```
-
-## Outscraper API usage
-
-The worker calls Outscraper's documented `/businesses` endpoint directly because it supports both `company_insights` (employee count) and `contacts_n_leads` (emails/contacts) enrichments. The API key is sent in the `X-API-KEY` header. See:
-- https://docs.outscraper.com/endpoints/businesses/
-- https://github.com/outscraper/outscraper-python
-
-## Instantly API usage
-
-Bulk import uses the Instantly API v2 `/api/v2/leads` endpoint with `list_id`, `leads`, and `skip_if_in_workspace`.
-The destination list defaults to `b4704c64-52ae-49d6-9e2b-ee854845dd0e`.
 
 ## Safety
 

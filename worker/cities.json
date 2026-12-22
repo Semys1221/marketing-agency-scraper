@@ -1,0 +1,11142 @@
+[
+{
+"city": "Paris",
+"pop": 2103778,
+"dep": "75"
+},
+{
+"city": "Paris 1er arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 2e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 3e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 4e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 5e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 6e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 7e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 8e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 9e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 10e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 11e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 12e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 13e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 14e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 15e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 16e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 17e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 18e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 19e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 20e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Marseille",
+"pop": 886040,
+"dep": "13"
+},
+{
+"city": "Marseille 1er arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 2e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 3e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 4e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 5e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 6e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 7e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 8e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 9e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 10e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 11e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 12e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 13e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 14e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 15e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Marseille 16e arrondissement",
+"pop": 55377,
+"dep": "13"
+},
+{
+"city": "Lyon",
+"pop": 519127,
+"dep": "69"
+},
+{
+"city": "Lyon 1er arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 2e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 3e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 4e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 5e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 6e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 7e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 8e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Lyon 9e arrondissement",
+"pop": 57680,
+"dep": "69"
+},
+{
+"city": "Toulouse",
+"pop": 514819,
+"dep": "31"
+},
+{
+"city": "Nice",
+"pop": 357737,
+"dep": "06"
+},
+{
+"city": "Nantes",
+"pop": 327734,
+"dep": "44"
+},
+{
+"city": "Montpellier",
+"pop": 310240,
+"dep": "34"
+},
+{
+"city": "Strasbourg",
+"pop": 293771,
+"dep": "67"
+},
+{
+"city": "Bordeaux",
+"pop": 267991,
+"dep": "33"
+},
+{
+"city": "Lille",
+"pop": 238246,
+"dep": "59"
+},
+{
+"city": "Rennes",
+"pop": 230890,
+"dep": "35"
+},
+{
+"city": "Toulon",
+"pop": 179116,
+"dep": "83"
+},
+{
+"city": "Reims",
+"pop": 177674,
+"dep": "51"
+},
+{
+"city": "Saint-Étienne",
+"pop": 173136,
+"dep": "42"
+},
+{
+"city": "Le Havre",
+"pop": 166687,
+"dep": "76"
+},
+{
+"city": "Villeurbanne",
+"pop": 163684,
+"dep": "69"
+},
+{
+"city": "Dijon",
+"pop": 161830,
+"dep": "21"
+},
+{
+"city": "Angers",
+"pop": 159022,
+"dep": "49"
+},
+{
+"city": "Grenoble",
+"pop": 156140,
+"dep": "38"
+},
+{
+"city": "Nîmes",
+"pop": 151839,
+"dep": "30"
+},
+{
+"city": "Aix-en-Provence",
+"pop": 149695,
+"dep": "13"
+},
+{
+"city": "Saint-Denis",
+"pop": 149077,
+"dep": "93"
+},
+{
+"city": "Clermont-Ferrand",
+"pop": 146351,
+"dep": "63"
+},
+{
+"city": "Le Mans",
+"pop": 146249,
+"dep": "72"
+},
+{
+"city": "Brest",
+"pop": 142346,
+"dep": "29"
+},
+{
+"city": "Tours",
+"pop": 139259,
+"dep": "37"
+},
+{
+"city": "Amiens",
+"pop": 136449,
+"dep": "80"
+},
+{
+"city": "Annecy",
+"pop": 132117,
+"dep": "74"
+},
+{
+"city": "Limoges",
+"pop": 129937,
+"dep": "87"
+},
+{
+"city": "Metz",
+"pop": 122572,
+"dep": "57"
+},
+{
+"city": "Perpignan",
+"pop": 121616,
+"dep": "66"
+},
+{
+"city": "Boulogne-Billancourt",
+"pop": 119019,
+"dep": "92"
+},
+{
+"city": "Besançon",
+"pop": 118489,
+"dep": "25"
+},
+{
+"city": "Rouen",
+"pop": 117662,
+"dep": "76"
+},
+{
+"city": "Orléans",
+"pop": 116357,
+"dep": "45"
+},
+{
+"city": "Montreuil",
+"pop": 111934,
+"dep": "93"
+},
+{
+"city": "Caen",
+"pop": 109400,
+"dep": "14"
+},
+{
+"city": "Argenteuil",
+"pop": 106130,
+"dep": "95"
+},
+{
+"city": "Mulhouse",
+"pop": 104978,
+"dep": "68"
+},
+{
+"city": "Nancy",
+"pop": 103671,
+"dep": "54"
+},
+{
+"city": "Tourcoing",
+"pop": 98772,
+"dep": "59"
+},
+{
+"city": "Roubaix",
+"pop": 98286,
+"dep": "59"
+},
+{
+"city": "Nanterre",
+"pop": 97783,
+"dep": "92"
+},
+{
+"city": "Vitry-sur-Seine",
+"pop": 93963,
+"dep": "94"
+},
+{
+"city": "Asnières-sur-Seine",
+"pop": 93941,
+"dep": "92"
+},
+{
+"city": "Créteil",
+"pop": 93397,
+"dep": "94"
+},
+{
+"city": "Avignon",
+"pop": 92188,
+"dep": "84"
+},
+{
+"city": "Colombes",
+"pop": 91053,
+"dep": "92"
+},
+{
+"city": "Poitiers",
+"pop": 89916,
+"dep": "86"
+},
+{
+"city": "Aubervilliers",
+"pop": 88365,
+"dep": "93"
+},
+{
+"city": "Aulnay-sous-Bois",
+"pop": 87599,
+"dep": "93"
+},
+{
+"city": "Dunkerque",
+"pop": 86263,
+"dep": "59"
+},
+{
+"city": "Nouméa",
+"pop": 85976,
+"dep": "988"
+},
+{
+"city": "Versailles",
+"pop": 84095,
+"dep": "78"
+},
+{
+"city": "Courbevoie",
+"pop": 82902,
+"dep": "92"
+},
+{
+"city": "Rueil-Malmaison",
+"pop": 82874,
+"dep": "92"
+},
+{
+"city": "Béziers",
+"pop": 81545,
+"dep": "34"
+},
+{
+"city": "Pau",
+"pop": 80441,
+"dep": "64"
+},
+{
+"city": "La Rochelle",
+"pop": 79851,
+"dep": "17"
+},
+{
+"city": "Cherbourg-en-Cotentin",
+"pop": 78258,
+"dep": "50"
+},
+{
+"city": "Mérignac",
+"pop": 78090,
+"dep": "33"
+},
+{
+"city": "Champigny-sur-Marne",
+"pop": 78072,
+"dep": "94"
+},
+{
+"city": "Antibes",
+"pop": 77637,
+"dep": "06"
+},
+{
+"city": "Saint-Maur-des-Fossés",
+"pop": 76572,
+"dep": "94"
+},
+{
+"city": "Ajaccio",
+"pop": 76320,
+"dep": "2A"
+},
+{
+"city": "Saint-Nazaire",
+"pop": 74568,
+"dep": "44"
+},
+{
+"city": "Cannes",
+"pop": 74350,
+"dep": "06"
+},
+{
+"city": "Noisy-le-Grand",
+"pop": 72978,
+"dep": "93"
+},
+{
+"city": "Drancy",
+"pop": 72390,
+"dep": "93"
+},
+{
+"city": "Cergy",
+"pop": 70906,
+"dep": "95"
+},
+{
+"city": "Levallois-Perret",
+"pop": 68092,
+"dep": "92"
+},
+{
+"city": "Issy-les-Moulineaux",
+"pop": 67669,
+"dep": "92"
+},
+{
+"city": "Calais",
+"pop": 67571,
+"dep": "62"
+},
+{
+"city": "Pessac",
+"pop": 67339,
+"dep": "33"
+},
+{
+"city": "Colmar",
+"pop": 66970,
+"dep": "68"
+},
+{
+"city": "Évry-Courcouronnes",
+"pop": 66919,
+"dep": "91"
+},
+{
+"city": "Vénissieux",
+"pop": 65502,
+"dep": "69"
+},
+{
+"city": "Ivry-sur-Seine",
+"pop": 65064,
+"dep": "94"
+},
+{
+"city": "Valence",
+"pop": 64458,
+"dep": "26"
+},
+{
+"city": "Clichy",
+"pop": 64410,
+"dep": "92"
+},
+{
+"city": "Quimper",
+"pop": 64385,
+"dep": "29"
+},
+{
+"city": "Antony",
+"pop": 64263,
+"dep": "92"
+},
+{
+"city": "Bourges",
+"pop": 64186,
+"dep": "18"
+},
+{
+"city": "La Seyne-sur-Mer",
+"pop": 63732,
+"dep": "83"
+},
+{
+"city": "Montauban",
+"pop": 62945,
+"dep": "82"
+},
+{
+"city": "Villeneuve-d'Ascq",
+"pop": 62868,
+"dep": "59"
+},
+{
+"city": "Le Blanc-Mesnil",
+"pop": 62376,
+"dep": "93"
+},
+{
+"city": "Troyes",
+"pop": 62088,
+"dep": "10"
+},
+{
+"city": "Pantin",
+"pop": 61929,
+"dep": "93"
+},
+{
+"city": "Villejuif",
+"pop": 60183,
+"dep": "94"
+},
+{
+"city": "Chambéry",
+"pop": 59964,
+"dep": "73"
+},
+{
+"city": "Niort",
+"pop": 59854,
+"dep": "79"
+},
+{
+"city": "Fréjus",
+"pop": 59719,
+"dep": "83"
+},
+{
+"city": "Neuilly-sur-Seine",
+"pop": 59538,
+"dep": "92"
+},
+{
+"city": "Sarcelles",
+"pop": 59173,
+"dep": "95"
+},
+{
+"city": "Clamart",
+"pop": 58576,
+"dep": "92"
+},
+{
+"city": "Lorient",
+"pop": 58329,
+"dep": "56"
+},
+{
+"city": "Narbonne",
+"pop": 57587,
+"dep": "11"
+},
+{
+"city": "Bobigny",
+"pop": 56927,
+"dep": "93"
+},
+{
+"city": "Meaux",
+"pop": 56905,
+"dep": "77"
+},
+{
+"city": "Maisons-Alfort",
+"pop": 56799,
+"dep": "94"
+},
+{
+"city": "Hyères",
+"pop": 55858,
+"dep": "83"
+},
+{
+"city": "Vannes",
+"pop": 55790,
+"dep": "56"
+},
+{
+"city": "Beauvais",
+"pop": 55550,
+"dep": "60"
+},
+{
+"city": "La Roche-sur-Yon",
+"pop": 54849,
+"dep": "85"
+},
+{
+"city": "Chelles",
+"pop": 54620,
+"dep": "77"
+},
+{
+"city": "Corbeil-Essonnes",
+"pop": 54471,
+"dep": "91"
+},
+{
+"city": "Cholet",
+"pop": 54404,
+"dep": "49"
+},
+{
+"city": "Bayonne",
+"pop": 54306,
+"dep": "64"
+},
+{
+"city": "Fontenay-sous-Bois",
+"pop": 53757,
+"dep": "94"
+},
+{
+"city": "Saint-Ouen-sur-Seine",
+"pop": 53615,
+"dep": "93"
+},
+{
+"city": "Cagnes-sur-Mer",
+"pop": 53354,
+"dep": "06"
+},
+{
+"city": "Vaulx-en-Velin",
+"pop": 53069,
+"dep": "69"
+},
+{
+"city": "Épinay-sur-Seine",
+"pop": 52833,
+"dep": "93"
+},
+{
+"city": "Saint-Quentin",
+"pop": 52813,
+"dep": "02"
+},
+{
+"city": "Sartrouville",
+"pop": 52763,
+"dep": "78"
+},
+{
+"city": "Sevran",
+"pop": 52535,
+"dep": "93"
+},
+{
+"city": "Arles",
+"pop": 51811,
+"dep": "13"
+},
+{
+"city": "Massy",
+"pop": 51729,
+"dep": "91"
+},
+{
+"city": "Albi",
+"pop": 51290,
+"dep": "81"
+},
+{
+"city": "Gennevilliers",
+"pop": 50979,
+"dep": "92"
+},
+{
+"city": "Saint-Herblain",
+"pop": 50973,
+"dep": "44"
+},
+{
+"city": "Grasse",
+"pop": 50970,
+"dep": "06"
+},
+{
+"city": "Bondy",
+"pop": 50595,
+"dep": "93"
+},
+{
+"city": "Les Sables-d'Olonne",
+"pop": 49603,
+"dep": "85"
+},
+{
+"city": "Laval",
+"pop": 49400,
+"dep": "53"
+},
+{
+"city": "Évreux",
+"pop": 49360,
+"dep": "27"
+},
+{
+"city": "Saint-Priest",
+"pop": 49229,
+"dep": "69"
+},
+{
+"city": "Suresnes",
+"pop": 48956,
+"dep": "92"
+},
+{
+"city": "Martigues",
+"pop": 48298,
+"dep": "13"
+},
+{
+"city": "Vincennes",
+"pop": 48193,
+"dep": "94"
+},
+{
+"city": "Aubagne",
+"pop": 47529,
+"dep": "13"
+},
+{
+"city": "Saint-Malo",
+"pop": 47439,
+"dep": "35"
+},
+{
+"city": "Livry-Gargan",
+"pop": 47228,
+"dep": "93"
+},
+{
+"city": "Blois",
+"pop": 47219,
+"dep": "41"
+},
+{
+"city": "Rosny-sous-Bois",
+"pop": 47180,
+"dep": "93"
+},
+{
+"city": "La Courneuve",
+"pop": 47167,
+"dep": "93"
+},
+{
+"city": "Brive-la-Gaillarde",
+"pop": 47095,
+"dep": "19"
+},
+{
+"city": "Bastia",
+"pop": 46867,
+"dep": "2B"
+},
+{
+"city": "Talence",
+"pop": 46338,
+"dep": "33"
+},
+{
+"city": "Meudon",
+"pop": 46334,
+"dep": "92"
+},
+{
+"city": "Montrouge",
+"pop": 46324,
+"dep": "92"
+},
+{
+"city": "Alès",
+"pop": 46125,
+"dep": "30"
+},
+{
+"city": "Carcassonne",
+"pop": 46080,
+"dep": "11"
+},
+{
+"city": "Melun",
+"pop": 45995,
+"dep": "77"
+},
+{
+"city": "Choisy-le-Roi",
+"pop": 45946,
+"dep": "94"
+},
+{
+"city": "Saint-Germain-en-Laye",
+"pop": 45931,
+"dep": "78"
+},
+{
+"city": "Belfort",
+"pop": 45912,
+"dep": "90"
+},
+{
+"city": "Charleville-Mézières",
+"pop": 45560,
+"dep": "08"
+},
+{
+"city": "Alfortville",
+"pop": 45531,
+"dep": "94"
+},
+{
+"city": "Noisy-le-Sec",
+"pop": 45510,
+"dep": "93"
+},
+{
+"city": "Sète",
+"pop": 45337,
+"dep": "34"
+},
+{
+"city": "Chalon-sur-Saône",
+"pop": 45102,
+"dep": "71"
+},
+{
+"city": "Bagneux",
+"pop": 44572,
+"dep": "92"
+},
+{
+"city": "Tarbes",
+"pop": 44399,
+"dep": "65"
+},
+{
+"city": "Saint-Brieuc",
+"pop": 44364,
+"dep": "22"
+},
+{
+"city": "Istres",
+"pop": 44292,
+"dep": "13"
+},
+{
+"city": "Salon-de-Provence",
+"pop": 44194,
+"dep": "13"
+},
+{
+"city": "Puteaux",
+"pop": 44002,
+"dep": "92"
+},
+{
+"city": "Caluire-et-Cuire",
+"pop": 43597,
+"dep": "69"
+},
+{
+"city": "Rezé",
+"pop": 43556,
+"dep": "44"
+},
+{
+"city": "Mantes-la-Jolie",
+"pop": 43526,
+"dep": "78"
+},
+{
+"city": "Valenciennes",
+"pop": 43468,
+"dep": "59"
+},
+{
+"city": "Anglet",
+"pop": 43271,
+"dep": "64"
+},
+{
+"city": "Bagnolet",
+"pop": 43086,
+"dep": "93"
+},
+{
+"city": "Bron",
+"pop": 42982,
+"dep": "69"
+},
+{
+"city": "Châlons-en-Champagne",
+"pop": 42971,
+"dep": "51"
+},
+{
+"city": "Châteauroux",
+"pop": 42963,
+"dep": "36"
+},
+{
+"city": "Arras",
+"pop": 42875,
+"dep": "62"
+},
+{
+"city": "Thionville",
+"pop": 42658,
+"dep": "57"
+},
+{
+"city": "Villenave-d'Ornon",
+"pop": 42545,
+"dep": "33"
+},
+{
+"city": "Castres",
+"pop": 42505,
+"dep": "81"
+},
+{
+"city": "Bourg-en-Bresse",
+"pop": 42372,
+"dep": "01"
+},
+{
+"city": "Gagny",
+"pop": 42313,
+"dep": "93"
+},
+{
+"city": "Le Cannet",
+"pop": 41938,
+"dep": "06"
+},
+{
+"city": "Angoulême",
+"pop": 41908,
+"dep": "16"
+},
+{
+"city": "Garges-lès-Gonesse",
+"pop": 41791,
+"dep": "95"
+},
+{
+"city": "Villepinte",
+"pop": 41470,
+"dep": "93"
+},
+{
+"city": "Stains",
+"pop": 41388,
+"dep": "93"
+},
+{
+"city": "Gap",
+"pop": 41293,
+"dep": "05"
+},
+{
+"city": "Poissy",
+"pop": 40983,
+"dep": "78"
+},
+{
+"city": "Colomiers",
+"pop": 40882,
+"dep": "31"
+},
+{
+"city": "Wattrelos",
+"pop": 40847,
+"dep": "59"
+},
+{
+"city": "Draguignan",
+"pop": 40826,
+"dep": "83"
+},
+{
+"city": "Compiègne",
+"pop": 40761,
+"dep": "60"
+},
+{
+"city": "Montélimar",
+"pop": 40595,
+"dep": "26"
+},
+{
+"city": "Boulogne-sur-Mer",
+"pop": 40539,
+"dep": "62"
+},
+{
+"city": "Douai",
+"pop": 40250,
+"dep": "59"
+},
+{
+"city": "Marcq-en-Barœul",
+"pop": 40184,
+"dep": "59"
+},
+{
+"city": "Neuilly-sur-Marne",
+"pop": 39800,
+"dep": "93"
+},
+{
+"city": "Pontault-Combault",
+"pop": 39096,
+"dep": "77"
+},
+{
+"city": "La Ciotat",
+"pop": 38477,
+"dep": "13"
+},
+{
+"city": "Joué-lès-Tours",
+"pop": 38423,
+"dep": "37"
+},
+{
+"city": "Tremblay-en-France",
+"pop": 38348,
+"dep": "93"
+},
+{
+"city": "Chartres",
+"pop": 38324,
+"dep": "28"
+},
+{
+"city": "Oullins-Pierre-Bénite",
+"pop": 38168,
+"dep": "69"
+},
+{
+"city": "Thonon-les-Bains",
+"pop": 37928,
+"dep": "74"
+},
+{
+"city": "Franconville",
+"pop": 37754,
+"dep": "95"
+},
+{
+"city": "Saint-Martin-d'Hères",
+"pop": 37695,
+"dep": "38"
+},
+{
+"city": "Annemasse",
+"pop": 37628,
+"dep": "74"
+},
+{
+"city": "Savigny-sur-Orge",
+"pop": 37601,
+"dep": "91"
+},
+{
+"city": "Échirolles",
+"pop": 37491,
+"dep": "38"
+},
+{
+"city": "Palaiseau",
+"pop": 37471,
+"dep": "91"
+},
+{
+"city": "Romainville",
+"pop": 37152,
+"dep": "93"
+},
+{
+"city": "Saint-Raphaël",
+"pop": 37113,
+"dep": "83"
+},
+{
+"city": "Six-Fours-les-Plages",
+"pop": 37109,
+"dep": "83"
+},
+{
+"city": "Conflans-Sainte-Honorine",
+"pop": 36958,
+"dep": "78"
+},
+{
+"city": "Vitrolles",
+"pop": 36758,
+"dep": "13"
+},
+{
+"city": "Châtillon",
+"pop": 36705,
+"dep": "92"
+},
+{
+"city": "Meyzieu",
+"pop": 36687,
+"dep": "69"
+},
+{
+"city": "Athis-Mons",
+"pop": 36613,
+"dep": "91"
+},
+{
+"city": "Bezons",
+"pop": 36434,
+"dep": "95"
+},
+{
+"city": "Haguenau",
+"pop": 36391,
+"dep": "67"
+},
+{
+"city": "Creil",
+"pop": 36301,
+"dep": "60"
+},
+{
+"city": "Villeneuve-Saint-Georges",
+"pop": 36221,
+"dep": "94"
+},
+{
+"city": "Villefranche-sur-Saône",
+"pop": 36172,
+"dep": "69"
+},
+{
+"city": "Châtenay-Malabry",
+"pop": 35825,
+"dep": "92"
+},
+{
+"city": "Saint-Chamond",
+"pop": 35646,
+"dep": "42"
+},
+{
+"city": "Sainte-Geneviève-des-Bois",
+"pop": 35438,
+"dep": "91"
+},
+{
+"city": "Roanne",
+"pop": 35409,
+"dep": "42"
+},
+{
+"city": "Le Perreux-sur-Marne",
+"pop": 35260,
+"dep": "94"
+},
+{
+"city": "Mâcon",
+"pop": 35177,
+"dep": "71"
+},
+{
+"city": "Auxerre",
+"pop": 35097,
+"dep": "89"
+},
+{
+"city": "Dumbéa",
+"pop": 34926,
+"dep": "988"
+},
+{
+"city": "Schiltigheim",
+"pop": 34708,
+"dep": "67"
+},
+{
+"city": "Trappes",
+"pop": 34689,
+"dep": "78"
+},
+{
+"city": "Les Mureaux",
+"pop": 34632,
+"dep": "78"
+},
+{
+"city": "Houilles",
+"pop": 33983,
+"dep": "78"
+},
+{
+"city": "Marignane",
+"pop": 33692,
+"dep": "13"
+},
+{
+"city": "Romans-sur-Isère",
+"pop": 33464,
+"dep": "26"
+},
+{
+"city": "Villiers-sur-Marne",
+"pop": 33162,
+"dep": "94"
+},
+{
+"city": "Montluçon",
+"pop": 33147,
+"dep": "03"
+},
+{
+"city": "Nevers",
+"pop": 33085,
+"dep": "58"
+},
+{
+"city": "Lens",
+"pop": 32920,
+"dep": "62"
+},
+{
+"city": "Thiais",
+"pop": 32918,
+"dep": "94"
+},
+{
+"city": "Saint-Médard-en-Jalles",
+"pop": 32910,
+"dep": "33"
+},
+{
+"city": "Agen",
+"pop": 32801,
+"dep": "47"
+},
+{
+"city": "Montigny-le-Bretonneux",
+"pop": 32465,
+"dep": "78"
+},
+{
+"city": "Nogent-sur-Marne",
+"pop": 32455,
+"dep": "94"
+},
+{
+"city": "Aix-les-Bains",
+"pop": 32406,
+"dep": "73"
+},
+{
+"city": "Épinal",
+"pop": 32251,
+"dep": "88"
+},
+{
+"city": "Saint-Laurent-du-Var",
+"pop": 32172,
+"dep": "06"
+},
+{
+"city": "Pontoise",
+"pop": 31970,
+"dep": "95"
+},
+{
+"city": "Bègles",
+"pop": 31831,
+"dep": "33"
+},
+{
+"city": "Plaisir",
+"pop": 31811,
+"dep": "78"
+},
+{
+"city": "Herblay-sur-Seine",
+"pop": 31779,
+"dep": "95"
+},
+{
+"city": "Vienne",
+"pop": 31778,
+"dep": "38"
+},
+{
+"city": "Carpentras",
+"pop": 31619,
+"dep": "84"
+},
+{
+"city": "Mont-de-Marsan",
+"pop": 31592,
+"dep": "40"
+},
+{
+"city": "Dreux",
+"pop": 31543,
+"dep": "28"
+},
+{
+"city": "Vigneux-sur-Seine",
+"pop": 31466,
+"dep": "91"
+},
+{
+"city": "Rillieux-la-Pape",
+"pop": 31389,
+"dep": "69"
+},
+{
+"city": "Goussainville",
+"pop": 31301,
+"dep": "95"
+},
+{
+"city": "Ris-Orangis",
+"pop": 31189,
+"dep": "91"
+},
+{
+"city": "L'Haÿ-les-Roses",
+"pop": 31188,
+"dep": "94"
+},
+{
+"city": "Savigny-le-Temple",
+"pop": 31148,
+"dep": "77"
+},
+{
+"city": "Cambrai",
+"pop": 31134,
+"dep": "59"
+},
+{
+"city": "Cachan",
+"pop": 31103,
+"dep": "94"
+},
+{
+"city": "Châtellerault",
+"pop": 31003,
+"dep": "86"
+},
+{
+"city": "Viry-Châtillon",
+"pop": 30838,
+"dep": "91"
+},
+{
+"city": "Le Chesnay-Rocquencourt",
+"pop": 30689,
+"dep": "78"
+},
+{
+"city": "Menton",
+"pop": 30604,
+"dep": "06"
+},
+{
+"city": "Chatou",
+"pop": 30598,
+"dep": "78"
+},
+{
+"city": "Malakoff",
+"pop": 30557,
+"dep": "92"
+},
+{
+"city": "La Garenne-Colombes",
+"pop": 30197,
+"dep": "92"
+},
+{
+"city": "Tournefeuille",
+"pop": 30168,
+"dep": "31"
+},
+{
+"city": "Bourgoin-Jallieu",
+"pop": 30151,
+"dep": "38"
+},
+{
+"city": "Draveil",
+"pop": 30098,
+"dep": "91"
+},
+{
+"city": "Liévin",
+"pop": 30063,
+"dep": "62"
+},
+{
+"city": "Villiers-le-Bel",
+"pop": 30053,
+"dep": "95"
+},
+{
+"city": "Vandœuvre-lès-Nancy",
+"pop": 29942,
+"dep": "54"
+},
+{
+"city": "Agde",
+"pop": 29939,
+"dep": "34"
+},
+{
+"city": "Décines-Charpieu",
+"pop": 29877,
+"dep": "69"
+},
+{
+"city": "Saint-Cloud",
+"pop": 29855,
+"dep": "92"
+},
+{
+"city": "Faaa",
+"pop": 29826,
+"dep": "987"
+},
+{
+"city": "Villemomble",
+"pop": 29795,
+"dep": "93"
+},
+{
+"city": "Guyancourt",
+"pop": 29778,
+"dep": "78"
+},
+{
+"city": "Orange",
+"pop": 29706,
+"dep": "84"
+},
+{
+"city": "Fresnes",
+"pop": 29528,
+"dep": "94"
+},
+{
+"city": "Saint-Étienne-du-Rouvray",
+"pop": 29518,
+"dep": "76"
+},
+{
+"city": "Ermont",
+"pop": 29489,
+"dep": "95"
+},
+{
+"city": "Clichy-sous-Bois",
+"pop": 29354,
+"dep": "93"
+},
+{
+"city": "Vallauris",
+"pop": 29259,
+"dep": "06"
+},
+{
+"city": "Périgueux",
+"pop": 29055,
+"dep": "24"
+},
+{
+"city": "Sotteville-lès-Rouen",
+"pop": 29003,
+"dep": "76"
+},
+{
+"city": "Bois-Colombes",
+"pop": 28909,
+"dep": "92"
+},
+{
+"city": "Le Plessis-Robinson",
+"pop": 28848,
+"dep": "92"
+},
+{
+"city": "Charenton-le-Pont",
+"pop": 28830,
+"dep": "94"
+},
+{
+"city": "Punaauia",
+"pop": 28781,
+"dep": "987"
+},
+{
+"city": "Maubeuge",
+"pop": 28767,
+"dep": "59"
+},
+{
+"city": "Montfermeil",
+"pop": 28703,
+"dep": "93"
+},
+{
+"city": "Vanves",
+"pop": 28622,
+"dep": "92"
+},
+{
+"city": "Saint-Sébastien-sur-Loire",
+"pop": 28596,
+"dep": "44"
+},
+{
+"city": "Orvault",
+"pop": 28534,
+"dep": "44"
+},
+{
+"city": "Dieppe",
+"pop": 28496,
+"dep": "76"
+},
+{
+"city": "Soissons",
+"pop": 28046,
+"dep": "02"
+},
+{
+"city": "Yerres",
+"pop": 27906,
+"dep": "91"
+},
+{
+"city": "Illkirch-Graffenstaden",
+"pop": 27872,
+"dep": "67"
+},
+{
+"city": "Sucy-en-Brie",
+"pop": 27764,
+"dep": "94"
+},
+{
+"city": "Rambouillet",
+"pop": 27724,
+"dep": "78"
+},
+{
+"city": "Gonesse",
+"pop": 27707,
+"dep": "95"
+},
+{
+"city": "Païta",
+"pop": 27609,
+"dep": "988"
+},
+{
+"city": "Blagnac",
+"pop": 27604,
+"dep": "31"
+},
+{
+"city": "Taverny",
+"pop": 27593,
+"dep": "95"
+},
+{
+"city": "La Teste-de-Buch",
+"pop": 27566,
+"dep": "33"
+},
+{
+"city": "Bussy-Saint-Georges",
+"pop": 27498,
+"dep": "77"
+},
+{
+"city": "Champs-sur-Marne",
+"pop": 27451,
+"dep": "77"
+},
+{
+"city": "Limeil-Brévannes",
+"pop": 27406,
+"dep": "94"
+},
+{
+"city": "Cormeilles-en-Parisis",
+"pop": 27292,
+"dep": "95"
+},
+{
+"city": "Bergerac",
+"pop": 27110,
+"dep": "24"
+},
+{
+"city": "Sens",
+"pop": 27106,
+"dep": "89"
+},
+{
+"city": "Lambersart",
+"pop": 27090,
+"dep": "59"
+},
+{
+"city": "Armentières",
+"pop": 26998,
+"dep": "59"
+},
+{
+"city": "Gradignan",
+"pop": 26952,
+"dep": "33"
+},
+{
+"city": "Villeparisis",
+"pop": 26946,
+"dep": "77"
+},
+{
+"city": "Sannois",
+"pop": 26924,
+"dep": "95"
+},
+{
+"city": "Étampes",
+"pop": 26857,
+"dep": "91"
+},
+{
+"city": "Grigny",
+"pop": 26842,
+"dep": "91"
+},
+{
+"city": "Cenon",
+"pop": 26834,
+"dep": "33"
+},
+{
+"city": "Brétigny-sur-Orge",
+"pop": 26658,
+"dep": "91"
+},
+{
+"city": "Papeete",
+"pop": 26654,
+"dep": "987"
+},
+{
+"city": "Lunel",
+"pop": 26623,
+"dep": "34"
+},
+{
+"city": "La Garde",
+"pop": 26476,
+"dep": "83"
+},
+{
+"city": "Élancourt",
+"pop": 26365,
+"dep": "78"
+},
+{
+"city": "Saumur",
+"pop": 26241,
+"dep": "49"
+},
+{
+"city": "Vertou",
+"pop": 26227,
+"dep": "44"
+},
+{
+"city": "Aurillac",
+"pop": 26214,
+"dep": "15"
+},
+{
+"city": "Eaubonne",
+"pop": 26211,
+"dep": "95"
+},
+{
+"city": "Biarritz",
+"pop": 26206,
+"dep": "64"
+},
+{
+"city": "Miramas",
+"pop": 26203,
+"dep": "13"
+},
+{
+"city": "Muret",
+"pop": 26079,
+"dep": "31"
+},
+{
+"city": "Castelnau-le-Lez",
+"pop": 26058,
+"dep": "34"
+},
+{
+"city": "Villeneuve-la-Garenne",
+"pop": 26021,
+"dep": "92"
+},
+{
+"city": "Les Ulis",
+"pop": 25886,
+"dep": "91"
+},
+{
+"city": "Les Pavillons-sous-Bois",
+"pop": 25804,
+"dep": "93"
+},
+{
+"city": "Sèvremoine",
+"pop": 25797,
+"dep": "49"
+},
+{
+"city": "Le Grand-Quevilly",
+"pop": 25789,
+"dep": "76"
+},
+{
+"city": "Lormont",
+"pop": 25769,
+"dep": "33"
+},
+{
+"city": "Hénin-Beaumont",
+"pop": 25688,
+"dep": "62"
+},
+{
+"city": "Brunoy",
+"pop": 25643,
+"dep": "91"
+},
+{
+"city": "Cavaillon",
+"pop": 25636,
+"dep": "84"
+},
+{
+"city": "Saint-Ouen-l'Aumône",
+"pop": 25578,
+"dep": "95"
+},
+{
+"city": "Alençon",
+"pop": 25490,
+"dep": "61"
+},
+{
+"city": "Saintes",
+"pop": 25363,
+"dep": "17"
+},
+{
+"city": "Le Mont-Dore",
+"pop": 25303,
+"dep": "988"
+},
+{
+"city": "Vernon",
+"pop": 25290,
+"dep": "27"
+},
+{
+"city": "Béthune",
+"pop": 25224,
+"dep": "62"
+},
+{
+"city": "Vichy",
+"pop": 25115,
+"dep": "03"
+},
+{
+"city": "Le Bouscat",
+"pop": 25081,
+"dep": "33"
+},
+{
+"city": "Vierzon",
+"pop": 25068,
+"dep": "18"
+},
+{
+"city": "Libourne",
+"pop": 25036,
+"dep": "33"
+},
+{
+"city": "Eysines",
+"pop": 24825,
+"dep": "33"
+},
+{
+"city": "Montbéliard",
+"pop": 24672,
+"dep": "25"
+},
+{
+"city": "Orly",
+"pop": 24658,
+"dep": "94"
+},
+{
+"city": "Laon",
+"pop": 24220,
+"dep": "02"
+},
+{
+"city": "Frontignan",
+"pop": 24136,
+"dep": "34"
+},
+{
+"city": "Le Kremlin-Bicêtre",
+"pop": 24110,
+"dep": "94"
+},
+{
+"city": "Couëron",
+"pop": 24103,
+"dep": "44"
+},
+{
+"city": "Fontenay-aux-Roses",
+"pop": 24070,
+"dep": "92"
+},
+{
+"city": "Montgeron",
+"pop": 24022,
+"dep": "91"
+},
+{
+"city": "Beaupréau-en-Mauges",
+"pop": 23989,
+"dep": "49"
+},
+{
+"city": "Rodez",
+"pop": 23981,
+"dep": "12"
+},
+{
+"city": "Les Lilas",
+"pop": 23843,
+"dep": "93"
+},
+{
+"city": "Dole",
+"pop": 23840,
+"dep": "39"
+},
+{
+"city": "La Valette-du-Var",
+"pop": 23719,
+"dep": "83"
+},
+{
+"city": "Dammarie-les-Lys",
+"pop": 23559,
+"dep": "77"
+},
+{
+"city": "Olivet",
+"pop": 23507,
+"dep": "45"
+},
+{
+"city": "Hérouville-Saint-Clair",
+"pop": 23470,
+"dep": "14"
+},
+{
+"city": "Rochefort",
+"pop": 23460,
+"dep": "17"
+},
+{
+"city": "Combs-la-Ville",
+"pop": 23350,
+"dep": "77"
+},
+{
+"city": "Lanester",
+"pop": 23263,
+"dep": "56"
+},
+{
+"city": "Roissy-en-Brie",
+"pop": 23229,
+"dep": "77"
+},
+{
+"city": "Tassin-la-Demi-Lune",
+"pop": 23200,
+"dep": "69"
+},
+{
+"city": "Saint-Jean-de-Braye",
+"pop": 23147,
+"dep": "45"
+},
+{
+"city": "Deuil-la-Barre",
+"pop": 23099,
+"dep": "95"
+},
+{
+"city": "Maisons-Laffitte",
+"pop": 23093,
+"dep": "78"
+},
+{
+"city": "Vélizy-Villacoublay",
+"pop": 23011,
+"dep": "78"
+},
+{
+"city": "Challans",
+"pop": 22943,
+"dep": "85"
+},
+{
+"city": "Saint-Dizier",
+"pop": 22858,
+"dep": "52"
+},
+{
+"city": "Torcy",
+"pop": 22810,
+"dep": "77"
+},
+{
+"city": "Saint-Louis",
+"pop": 22805,
+"dep": "68"
+},
+{
+"city": "Manosque",
+"pop": 22718,
+"dep": "04"
+},
+{
+"city": "Loos",
+"pop": 22567,
+"dep": "59"
+},
+{
+"city": "Gif-sur-Yvette",
+"pop": 22544,
+"dep": "91"
+},
+{
+"city": "Les Pennes-Mirabeau",
+"pop": 22537,
+"dep": "13"
+},
+{
+"city": "Oyonnax",
+"pop": 22480,
+"dep": "01"
+},
+{
+"city": "Montigny-lès-Cormeilles",
+"pop": 22457,
+"dep": "95"
+},
+{
+"city": "Auch",
+"pop": 22428,
+"dep": "32"
+},
+{
+"city": "Abbeville",
+"pop": 22395,
+"dep": "80"
+},
+{
+"city": "Villeneuve-sur-Lot",
+"pop": 22350,
+"dep": "47"
+},
+{
+"city": "Mantes-la-Ville",
+"pop": 22332,
+"dep": "78"
+},
+{
+"city": "Sèvres",
+"pop": 22303,
+"dep": "92"
+},
+{
+"city": "Montereau-Fault-Yonne",
+"pop": 22279,
+"dep": "77"
+},
+{
+"city": "Achères",
+"pop": 22241,
+"dep": "78"
+},
+{
+"city": "Le Petit-Quevilly",
+"pop": 22208,
+"dep": "76"
+},
+{
+"city": "Arcueil",
+"pop": 22200,
+"dep": "94"
+},
+{
+"city": "Épernay",
+"pop": 22174,
+"dep": "51"
+},
+{
+"city": "Gujan-Mestras",
+"pop": 22153,
+"dep": "33"
+},
+{
+"city": "Dax",
+"pop": 22109,
+"dep": "40"
+},
+{
+"city": "Millau",
+"pop": 22044,
+"dep": "12"
+},
+{
+"city": "Fontaine",
+"pop": 22020,
+"dep": "38"
+},
+{
+"city": "Chemillé-en-Anjou",
+"pop": 21999,
+"dep": "49"
+},
+{
+"city": "Longjumeau",
+"pop": 21996,
+"dep": "91"
+},
+{
+"city": "Neuilly-Plaisance",
+"pop": 21941,
+"dep": "93"
+},
+{
+"city": "Hazebrouck",
+"pop": 21912,
+"dep": "59"
+},
+{
+"city": "Nogent-sur-Oise",
+"pop": 21907,
+"dep": "60"
+},
+{
+"city": "Voiron",
+"pop": 21847,
+"dep": "38"
+},
+{
+"city": "Fleury-les-Aubrais",
+"pop": 21804,
+"dep": "45"
+},
+{
+"city": "La Madeleine",
+"pop": 21790,
+"dep": "59"
+},
+{
+"city": "Saint-Michel-sur-Orge",
+"pop": 21776,
+"dep": "91"
+},
+{
+"city": "Montmorency",
+"pop": 21763,
+"dep": "95"
+},
+{
+"city": "Montigny-lès-Metz",
+"pop": 21718,
+"dep": "57"
+},
+{
+"city": "Sainte-Foy-lès-Lyon",
+"pop": 21692,
+"dep": "69"
+},
+{
+"city": "Morsang-sur-Orge",
+"pop": 21667,
+"dep": "91"
+},
+{
+"city": "Mandelieu-la-Napoule",
+"pop": 21640,
+"dep": "06"
+},
+{
+"city": "Gardanne",
+"pop": 21597,
+"dep": "13"
+},
+{
+"city": "Lagny-sur-Marne",
+"pop": 21461,
+"dep": "77"
+},
+{
+"city": "Allauch",
+"pop": 21443,
+"dep": "13"
+},
+{
+"city": "Bruay-la-Buissière",
+"pop": 21424,
+"dep": "62"
+},
+{
+"city": "Givors",
+"pop": 21379,
+"dep": "69"
+},
+{
+"city": "Saint-Gratien",
+"pop": 21336,
+"dep": "95"
+},
+{
+"city": "Saint-Cyr-l'École",
+"pop": 21268,
+"dep": "78"
+},
+{
+"city": "Ozoir-la-Ferrière",
+"pop": 21238,
+"dep": "77"
+},
+{
+"city": "Saint-Genis-Laval",
+"pop": 21212,
+"dep": "69"
+},
+{
+"city": "Montaigu-Vendée",
+"pop": 21134,
+"dep": "85"
+},
+{
+"city": "Le Plessis-Trévise",
+"pop": 21112,
+"dep": "94"
+},
+{
+"city": "Mons-en-Barœul",
+"pop": 21105,
+"dep": "59"
+},
+{
+"city": "Plaisance-du-Touch",
+"pop": 21079,
+"dep": "31"
+},
+{
+"city": "Saint-Mandé",
+"pop": 21071,
+"dep": "94"
+},
+{
+"city": "Bourg-la-Reine",
+"pop": 21019,
+"dep": "92"
+},
+{
+"city": "Villeneuve-le-Roi",
+"pop": 21000,
+"dep": "94"
+},
+{
+"city": "Carquefou",
+"pop": 20921,
+"dep": "44"
+},
+{
+"city": "Sceaux",
+"pop": 20884,
+"dep": "92"
+},
+{
+"city": "Concarneau",
+"pop": 20845,
+"dep": "29"
+},
+{
+"city": "Chaumont",
+"pop": 20827,
+"dep": "52"
+},
+{
+"city": "Lingolsheim",
+"pop": 20826,
+"dep": "67"
+},
+{
+"city": "Carrières-sous-Poissy",
+"pop": 20825,
+"dep": "78"
+},
+{
+"city": "Coudekerque-Branche",
+"pop": 20787,
+"dep": "59"
+},
+{
+"city": "Wasquehal",
+"pop": 20726,
+"dep": "59"
+},
+{
+"city": "Halluin",
+"pop": 20715,
+"dep": "59"
+},
+{
+"city": "La Chapelle-sur-Erdre",
+"pop": 20690,
+"dep": "44"
+},
+{
+"city": "Denain",
+"pop": 20665,
+"dep": "59"
+},
+{
+"city": "Cugnaux",
+"pop": 20662,
+"dep": "31"
+},
+{
+"city": "Maurepas",
+"pop": 20629,
+"dep": "78"
+},
+{
+"city": "Chaville",
+"pop": 20594,
+"dep": "92"
+},
+{
+"city": "Croix",
+"pop": 20566,
+"dep": "59"
+},
+{
+"city": "Bouguenais",
+"pop": 20530,
+"dep": "44"
+},
+{
+"city": "Joinville-le-Pont",
+"pop": 20525,
+"dep": "94"
+},
+{
+"city": "Le Creusot",
+"pop": 20509,
+"dep": "71"
+},
+{
+"city": "Forbach",
+"pop": 20493,
+"dep": "57"
+},
+{
+"city": "La Celle-Saint-Cloud",
+"pop": 20460,
+"dep": "78"
+},
+{
+"city": "Mitry-Mory",
+"pop": 20456,
+"dep": "77"
+},
+{
+"city": "Chilly-Mazarin",
+"pop": 20443,
+"dep": "91"
+},
+{
+"city": "Beaune",
+"pop": 20352,
+"dep": "21"
+},
+{
+"city": "Lannion",
+"pop": 20315,
+"dep": "22"
+},
+{
+"city": "Fougères",
+"pop": 20307,
+"dep": "35"
+},
+{
+"city": "L'Isle-sur-la-Sorgue",
+"pop": 20244,
+"dep": "84"
+},
+{
+"city": "Grande-Synthe",
+"pop": 20239,
+"dep": "59"
+},
+{
+"city": "Mont-Saint-Aignan",
+"pop": 20165,
+"dep": "76"
+},
+{
+"city": "Sarreguemines",
+"pop": 20143,
+"dep": "57"
+},
+{
+"city": "Cahors",
+"pop": 20050,
+"dep": "46"
+},
+{
+"city": "Bruges",
+"pop": 20020,
+"dep": "33"
+},
+{
+"city": "Bourg-lès-Valence",
+"pop": 19992,
+"dep": "26"
+},
+{
+"city": "Albertville",
+"pop": 19978,
+"dep": "73"
+},
+{
+"city": "Bressuire",
+"pop": 19970,
+"dep": "79"
+},
+{
+"city": "Gentilly",
+"pop": 19963,
+"dep": "94"
+},
+{
+"city": "Cournon-d'Auvergne",
+"pop": 19951,
+"dep": "63"
+},
+{
+"city": "Vence",
+"pop": 19917,
+"dep": "06"
+},
+{
+"city": "Chevilly-Larue",
+"pop": 19826,
+"dep": "94"
+},
+{
+"city": "Ronchin",
+"pop": 19787,
+"dep": "59"
+},
+{
+"city": "Mougins",
+"pop": 19782,
+"dep": "06"
+},
+{
+"city": "Bruz",
+"pop": 19683,
+"dep": "35"
+},
+{
+"city": "Lisieux",
+"pop": 19645,
+"dep": "14"
+},
+{
+"city": "Sélestat",
+"pop": 19589,
+"dep": "67"
+},
+{
+"city": "La Crau",
+"pop": 19556,
+"dep": "83"
+},
+{
+"city": "Pertuis",
+"pop": 19548,
+"dep": "84"
+},
+{
+"city": "Le Mée-sur-Seine",
+"pop": 19527,
+"dep": "77"
+},
+{
+"city": "Saint-Lô",
+"pop": 19471,
+"dep": "50"
+},
+{
+"city": "Villefontaine",
+"pop": 19445,
+"dep": "38"
+},
+{
+"city": "Royan",
+"pop": 19425,
+"dep": "17"
+},
+{
+"city": "Vitré",
+"pop": 19365,
+"dep": "35"
+},
+{
+"city": "Juvisy-sur-Orge",
+"pop": 19292,
+"dep": "91"
+},
+{
+"city": "Saint-Fons",
+"pop": 19285,
+"dep": "69"
+},
+{
+"city": "Saint-Dié-des-Vosges",
+"pop": 19251,
+"dep": "88"
+},
+{
+"city": "Moulins",
+"pop": 19206,
+"dep": "03"
+},
+{
+"city": "Sorgues",
+"pop": 19006,
+"dep": "84"
+},
+{
+"city": "Brie-Comte-Robert",
+"pop": 19003,
+"dep": "77"
+},
+{
+"city": "Ploemeur",
+"pop": 18872,
+"dep": "56"
+},
+{
+"city": "Riom",
+"pop": 18820,
+"dep": "63"
+},
+{
+"city": "Meylan",
+"pop": 18770,
+"dep": "38"
+},
+{
+"city": "Cesson-Sévigné",
+"pop": 18761,
+"dep": "35"
+},
+{
+"city": "Pornic",
+"pop": 18745,
+"dep": "44"
+},
+{
+"city": "Chennevières-sur-Marne",
+"pop": 18710,
+"dep": "94"
+},
+{
+"city": "Louviers",
+"pop": 18705,
+"dep": "27"
+},
+{
+"city": "Mauges-sur-Loire",
+"pop": 18695,
+"dep": "49"
+},
+{
+"city": "Faches-Thumesnil",
+"pop": 18619,
+"dep": "59"
+},
+{
+"city": "Hem",
+"pop": 18582,
+"dep": "59"
+},
+{
+"city": "Bischheim",
+"pop": 18558,
+"dep": "67"
+},
+{
+"city": "Le Puy-en-Velay",
+"pop": 18540,
+"dep": "43"
+},
+{
+"city": "Sanary-sur-Mer",
+"pop": 18538,
+"dep": "83"
+},
+{
+"city": "Cognac",
+"pop": 18532,
+"dep": "16"
+},
+{
+"city": "Moissy-Cramayel",
+"pop": 18511,
+"dep": "77"
+},
+{
+"city": "Bry-sur-Marne",
+"pop": 18503,
+"dep": "94"
+},
+{
+"city": "Châteauneuf-les-Martigues",
+"pop": 18455,
+"dep": "13"
+},
+{
+"city": "Éragny-sur-Oise",
+"pop": 18436,
+"dep": "95"
+},
+{
+"city": "Le Pontet",
+"pop": 18386,
+"dep": "84"
+},
+{
+"city": "Romorantin-Lanthenay",
+"pop": 18373,
+"dep": "41"
+},
+{
+"city": "Floirac",
+"pop": 18300,
+"dep": "33"
+},
+{
+"city": "Bonneuil-sur-Marne",
+"pop": 18270,
+"dep": "94"
+},
+{
+"city": "Lunéville",
+"pop": 18262,
+"dep": "54"
+},
+{
+"city": "Moorea-Maiao",
+"pop": 18201,
+"dep": "987"
+},
+{
+"city": "Bagnols-sur-Cèze",
+"pop": 18112,
+"dep": "30"
+},
+{
+"city": "Hendaye",
+"pop": 18102,
+"dep": "64"
+},
+{
+"city": "Pontarlier",
+"pop": 18067,
+"dep": "25"
+},
+{
+"city": "Soisy-sous-Montmorency",
+"pop": 18008,
+"dep": "95"
+},
+{
+"city": "Saint-Égrève",
+"pop": 17986,
+"dep": "38"
+},
+{
+"city": "Digne-les-Bains",
+"pop": 17979,
+"dep": "04"
+},
+{
+"city": "Osny",
+"pop": 17954,
+"dep": "95"
+},
+{
+"city": "Écully",
+"pop": 17944,
+"dep": "69"
+},
+{
+"city": "Carvin",
+"pop": 17909,
+"dep": "62"
+},
+{
+"city": "Saint-Maximin-la-Sainte-Baume",
+"pop": 17896,
+"dep": "83"
+},
+{
+"city": "Limay",
+"pop": 17885,
+"dep": "78"
+},
+{
+"city": "Jouy-le-Moutier",
+"pop": 17854,
+"dep": "95"
+},
+{
+"city": "Brignoles",
+"pop": 17850,
+"dep": "83"
+},
+{
+"city": "Cluses",
+"pop": 17795,
+"dep": "74"
+},
+{
+"city": "Balma",
+"pop": 17772,
+"dep": "31"
+},
+{
+"city": "Garches",
+"pop": 17743,
+"dep": "92"
+},
+{
+"city": "Segré-en-Anjou Bleu",
+"pop": 17667,
+"dep": "49"
+},
+{
+"city": "Ambarès-et-Lagrave",
+"pop": 17644,
+"dep": "33"
+},
+{
+"city": "Villeneuve-Loubet",
+"pop": 17548,
+"dep": "06"
+},
+{
+"city": "L'Isle-d'Abeau",
+"pop": 17515,
+"dep": "38"
+},
+{
+"city": "Chamalières",
+"pop": 17509,
+"dep": "63"
+},
+{
+"city": "Vire Normandie",
+"pop": 17457,
+"dep": "14"
+},
+{
+"city": "Avion",
+"pop": 17435,
+"dep": "62"
+},
+{
+"city": "Yutz",
+"pop": 17391,
+"dep": "57"
+},
+{
+"city": "Lattes",
+"pop": 17351,
+"dep": "34"
+},
+{
+"city": "Marmande",
+"pop": 17328,
+"dep": "47"
+},
+{
+"city": "Boissy-Saint-Léger",
+"pop": 17325,
+"dep": "94"
+},
+{
+"city": "Sallanches",
+"pop": 17319,
+"dep": "74"
+},
+{
+"city": "Saran",
+"pop": 17316,
+"dep": "45"
+},
+{
+"city": "Fécamp",
+"pop": 17313,
+"dep": "76"
+},
+{
+"city": "Annonay",
+"pop": 17274,
+"dep": "07"
+},
+{
+"city": "Lamballe-Armor",
+"pop": 17241,
+"dep": "22"
+},
+{
+"city": "Viroflay",
+"pop": 17237,
+"dep": "78"
+},
+{
+"city": "Blanquefort",
+"pop": 17215,
+"dep": "33"
+},
+{
+"city": "Orée d'Anjou",
+"pop": 17162,
+"dep": "49"
+},
+{
+"city": "Montceau-les-Mines",
+"pop": 17064,
+"dep": "71"
+},
+{
+"city": "Firminy",
+"pop": 17060,
+"dep": "42"
+},
+{
+"city": "Saint-Cyr-sur-Loire",
+"pop": 17029,
+"dep": "37"
+},
+{
+"city": "Le Pré-Saint-Gervais",
+"pop": 16993,
+"dep": "93"
+},
+{
+"city": "La Baule-Escoublac",
+"pop": 16912,
+"dep": "44"
+},
+{
+"city": "Verdun",
+"pop": 16890,
+"dep": "55"
+},
+{
+"city": "Guérande",
+"pop": 16804,
+"dep": "44"
+},
+{
+"city": "Les Clayes-sous-Bois",
+"pop": 16804,
+"dep": "78"
+},
+{
+"city": "Saint-Jean-de-la-Ruelle",
+"pop": 16768,
+"dep": "45"
+},
+{
+"city": "Loire-Authion",
+"pop": 16765,
+"dep": "49"
+},
+{
+"city": "Marly-le-Roi",
+"pop": 16756,
+"dep": "78"
+},
+{
+"city": "Valserhône",
+"pop": 16712,
+"dep": "01"
+},
+{
+"city": "Sedan",
+"pop": 16667,
+"dep": "08"
+},
+{
+"city": "Cestas",
+"pop": 16666,
+"dep": "33"
+},
+{
+"city": "Lons-le-Saunier",
+"pop": 16618,
+"dep": "39"
+},
+{
+"city": "Bois-d'Arcy",
+"pop": 16586,
+"dep": "78"
+},
+{
+"city": "Château-Gontier-sur-Mayenne",
+"pop": 16584,
+"dep": "53"
+},
+{
+"city": "Châteaurenard",
+"pop": 16545,
+"dep": "13"
+},
+{
+"city": "Mauguio",
+"pop": 16522,
+"dep": "34"
+},
+{
+"city": "Les Herbiers",
+"pop": 16521,
+"dep": "85"
+},
+{
+"city": "Orsay",
+"pop": 16498,
+"dep": "91"
+},
+{
+"city": "Pamiers",
+"pop": 16473,
+"dep": "09"
+},
+{
+"city": "Rumilly",
+"pop": 16442,
+"dep": "74"
+},
+{
+"city": "Mennecy",
+"pop": 16433,
+"dep": "91"
+},
+{
+"city": "Sainte-Luce-sur-Loire",
+"pop": 16400,
+"dep": "44"
+},
+{
+"city": "Coulommiers",
+"pop": 16374,
+"dep": "77"
+},
+{
+"city": "Landerneau",
+"pop": 16363,
+"dep": "29"
+},
+{
+"city": "Trélazé",
+"pop": 16333,
+"dep": "49"
+},
+{
+"city": "Verneuil-sur-Seine",
+"pop": 16280,
+"dep": "78"
+},
+{
+"city": "Saint-Julien-en-Genevois",
+"pop": 16222,
+"dep": "74"
+},
+{
+"city": "Gaillac",
+"pop": 16162,
+"dep": "81"
+},
+{
+"city": "Saint-Leu-la-Forêt",
+"pop": 16138,
+"dep": "95"
+},
+{
+"city": "Montbrison",
+"pop": 16123,
+"dep": "42"
+},
+{
+"city": "Vauréal",
+"pop": 16079,
+"dep": "95"
+},
+{
+"city": "Sin-le-Noble",
+"pop": 16076,
+"dep": "59"
+},
+{
+"city": "Domont",
+"pop": 16065,
+"dep": "95"
+},
+{
+"city": "Le Pecq",
+"pop": 16059,
+"dep": "78"
+},
+{
+"city": "Noisiel",
+"pop": 16053,
+"dep": "77"
+},
+{
+"city": "Saint-Amand-les-Eaux",
+"pop": 15974,
+"dep": "59"
+},
+{
+"city": "Ambérieu-en-Bugey",
+"pop": 15934,
+"dep": "01"
+},
+{
+"city": "Le Bourget",
+"pop": 15925,
+"dep": "93"
+},
+{
+"city": "Lucé",
+"pop": 15921,
+"dep": "28"
+},
+{
+"city": "Hennebont",
+"pop": 15910,
+"dep": "56"
+},
+{
+"city": "Saint-Pierre-des-Corps",
+"pop": 15898,
+"dep": "37"
+},
+{
+"city": "Fos-sur-Mer",
+"pop": 15862,
+"dep": "13"
+},
+{
+"city": "Biscarrosse",
+"pop": 15836,
+"dep": "40"
+},
+{
+"city": "Hayange",
+"pop": 15806,
+"dep": "57"
+},
+{
+"city": "Port-de-Bouc",
+"pop": 15802,
+"dep": "13"
+},
+{
+"city": "Toul",
+"pop": 15768,
+"dep": "54"
+},
+{
+"city": "Saint-Just-Saint-Rambert",
+"pop": 15764,
+"dep": "42"
+},
+{
+"city": "Vendôme",
+"pop": 15758,
+"dep": "41"
+},
+{
+"city": "Montrevault-sur-Èvre",
+"pop": 15726,
+"dep": "49"
+},
+{
+"city": "Saint-Fargeau-Ponthierry",
+"pop": 15724,
+"dep": "77"
+},
+{
+"city": "Beaucaire",
+"pop": 15692,
+"dep": "30"
+},
+{
+"city": "Montévrain",
+"pop": 15687,
+"dep": "77"
+},
+{
+"city": "Longwy",
+"pop": 15679,
+"dep": "54"
+},
+{
+"city": "Francheville",
+"pop": 15604,
+"dep": "69"
+},
+{
+"city": "Fontainebleau",
+"pop": 15583,
+"dep": "77"
+},
+{
+"city": "Le Vésinet",
+"pop": 15554,
+"dep": "78"
+},
+{
+"city": "Wittenheim",
+"pop": 15553,
+"dep": "68"
+},
+{
+"city": "Guipavas",
+"pop": 15538,
+"dep": "29"
+},
+{
+"city": "Wattignies",
+"pop": 15525,
+"dep": "59"
+},
+{
+"city": "Montivilliers",
+"pop": 15478,
+"dep": "76"
+},
+{
+"city": "Elbeuf",
+"pop": 15474,
+"dep": "76"
+},
+{
+"city": "Roquebrune-sur-Argens",
+"pop": 15442,
+"dep": "83"
+},
+{
+"city": "Tarascon",
+"pop": 15396,
+"dep": "13"
+},
+{
+"city": "Bouc-Bel-Air",
+"pop": 15381,
+"dep": "13"
+},
+{
+"city": "Castanet-Tolosan",
+"pop": 15317,
+"dep": "31"
+},
+{
+"city": "Avrillé",
+"pop": 15251,
+"dep": "49"
+},
+{
+"city": "Rive-de-Gier",
+"pop": 15242,
+"dep": "42"
+},
+{
+"city": "Morlaix",
+"pop": 15194,
+"dep": "29"
+},
+{
+"city": "Ramonville-Saint-Agne",
+"pop": 15158,
+"dep": "31"
+},
+{
+"city": "Senlis",
+"pop": 15157,
+"dep": "60"
+},
+{
+"city": "Issoire",
+"pop": 15115,
+"dep": "63"
+},
+{
+"city": "Montmagny",
+"pop": 15105,
+"dep": "95"
+},
+{
+"city": "Château-Thierry",
+"pop": 15097,
+"dep": "02"
+},
+{
+"city": "Vesoul",
+"pop": 15078,
+"dep": "70"
+},
+{
+"city": "Haubourdin",
+"pop": 15074,
+"dep": "59"
+},
+{
+"city": "Lognes",
+"pop": 15074,
+"dep": "77"
+},
+{
+"city": "Saint-Brice-sous-Forêt",
+"pop": 15063,
+"dep": "95"
+},
+{
+"city": "Verrières-le-Buisson",
+"pop": 15057,
+"dep": "91"
+},
+{
+"city": "Arnouville",
+"pop": 15023,
+"dep": "95"
+},
+{
+"city": "Saint-Avertin",
+"pop": 14999,
+"dep": "37"
+},
+{
+"city": "Woippy",
+"pop": 14967,
+"dep": "57"
+},
+{
+"city": "Romilly-sur-Seine",
+"pop": 14959,
+"dep": "10"
+},
+{
+"city": "La Flèche",
+"pop": 14947,
+"dep": "72"
+},
+{
+"city": "Illzach",
+"pop": 14923,
+"dep": "68"
+},
+{
+"city": "Saint-Jean-de-Luz",
+"pop": 14857,
+"dep": "64"
+},
+{
+"city": "Montargis",
+"pop": 14825,
+"dep": "45"
+},
+{
+"city": "Carrières-sur-Seine",
+"pop": 14791,
+"dep": "78"
+},
+{
+"city": "Fameck",
+"pop": 14788,
+"dep": "57"
+},
+{
+"city": "Laxou",
+"pop": 14771,
+"dep": "54"
+},
+{
+"city": "Dinan",
+"pop": 14764,
+"dep": "22"
+},
+{
+"city": "Saint-Avold",
+"pop": 14755,
+"dep": "57"
+},
+{
+"city": "Le Raincy",
+"pop": 14735,
+"dep": "93"
+},
+{
+"city": "Saint-Gilles",
+"pop": 14734,
+"dep": "30"
+},
+{
+"city": "Bailleul",
+"pop": 14732,
+"dep": "59"
+},
+{
+"city": "Villers-lès-Nancy",
+"pop": 14718,
+"dep": "54"
+},
+{
+"city": "Saint-Orens-de-Gameville",
+"pop": 14646,
+"dep": "31"
+},
+{
+"city": "Pontivy",
+"pop": 14640,
+"dep": "56"
+},
+{
+"city": "Mahina",
+"pop": 14623,
+"dep": "987"
+},
+{
+"city": "Bar-le-Duc",
+"pop": 14607,
+"dep": "55"
+},
+{
+"city": "Ollioules",
+"pop": 14568,
+"dep": "83"
+},
+{
+"city": "Montesson",
+"pop": 14549,
+"dep": "78"
+},
+{
+"city": "Saint-Brevin-les-Pins",
+"pop": 14541,
+"dep": "44"
+},
+{
+"city": "Bois-Guillaume",
+"pop": 14539,
+"dep": "76"
+},
+{
+"city": "Saint-Maurice",
+"pop": 14506,
+"dep": "94"
+},
+{
+"city": "Saint-Paul-lès-Dax",
+"pop": 14481,
+"dep": "40"
+},
+{
+"city": "Saint-Genis-Pouilly",
+"pop": 14432,
+"dep": "01"
+},
+{
+"city": "Flers",
+"pop": 14432,
+"dep": "61"
+},
+{
+"city": "Plérin",
+"pop": 14425,
+"dep": "22"
+},
+{
+"city": "Valenton",
+"pop": 14406,
+"dep": "94"
+},
+{
+"city": "Canteleu",
+"pop": 14402,
+"dep": "76"
+},
+{
+"city": "Billère",
+"pop": 14384,
+"dep": "64"
+},
+{
+"city": "Saint-Omer",
+"pop": 14382,
+"dep": "62"
+},
+{
+"city": "Rixheim",
+"pop": 14380,
+"dep": "68"
+},
+{
+"city": "Persan",
+"pop": 14359,
+"dep": "95"
+},
+{
+"city": "Crépy-en-Valois",
+"pop": 14351,
+"dep": "60"
+},
+{
+"city": "Castelsarrasin",
+"pop": 14343,
+"dep": "82"
+},
+{
+"city": "Montataire",
+"pop": 14257,
+"dep": "60"
+},
+{
+"city": "Chenôve",
+"pop": 14244,
+"dep": "21"
+},
+{
+"city": "Auray",
+"pop": 14207,
+"dep": "56"
+},
+{
+"city": "Pont-à-Mousson",
+"pop": 14190,
+"dep": "54"
+},
+{
+"city": "Hautmont",
+"pop": 14152,
+"dep": "59"
+},
+{
+"city": "Saint-Martin-de-Crau",
+"pop": 14145,
+"dep": "13"
+},
+{
+"city": "Morangis",
+"pop": 14129,
+"dep": "91"
+},
+{
+"city": "Sainte-Maxime",
+"pop": 14118,
+"dep": "83"
+},
+{
+"city": "Roncq",
+"pop": 14075,
+"dep": "59"
+},
+{
+"city": "Audincourt",
+"pop": 14071,
+"dep": "25"
+},
+{
+"city": "Douarnenez",
+"pop": 14068,
+"dep": "29"
+},
+{
+"city": "Pirae",
+"pop": 14068,
+"dep": "987"
+},
+{
+"city": "Fontenay-le-Comte",
+"pop": 14059,
+"dep": "85"
+},
+{
+"city": "Juvignac",
+"pop": 14055,
+"dep": "34"
+},
+{
+"city": "Lys-lez-Lannoy",
+"pop": 14050,
+"dep": "59"
+},
+{
+"city": "Bollène",
+"pop": 14024,
+"dep": "84"
+},
+{
+"city": "Lieusaint",
+"pop": 14017,
+"dep": "77"
+},
+{
+"city": "Belleville-en-Beaujolais",
+"pop": 14016,
+"dep": "69"
+},
+{
+"city": "Ostwald",
+"pop": 13946,
+"dep": "67"
+},
+{
+"city": "Vaires-sur-Marne",
+"pop": 13931,
+"dep": "77"
+},
+{
+"city": "Méru",
+"pop": 13897,
+"dep": "60"
+},
+{
+"city": "Thouars",
+"pop": 13891,
+"dep": "79"
+},
+{
+"city": "Mions",
+"pop": 13843,
+"dep": "69"
+},
+{
+"city": "Andrésy",
+"pop": 13834,
+"dep": "78"
+},
+{
+"city": "Caudry",
+"pop": 13833,
+"dep": "59"
+},
+{
+"city": "Berre-l'Étang",
+"pop": 13832,
+"dep": "13"
+},
+{
+"city": "Carros",
+"pop": 13803,
+"dep": "06"
+},
+{
+"city": "Saint-Jacques-de-la-Lande",
+"pop": 13800,
+"dep": "35"
+},
+{
+"city": "Pierrelatte",
+"pop": 13756,
+"dep": "26"
+},
+{
+"city": "Fleury-Mérogis",
+"pop": 13721,
+"dep": "91"
+},
+{
+"city": "Fontenay-le-Fleury",
+"pop": 13680,
+"dep": "78"
+},
+{
+"city": "Avon",
+"pop": 13651,
+"dep": "77"
+},
+{
+"city": "Gex",
+"pop": 13627,
+"dep": "01"
+},
+{
+"city": "Lons",
+"pop": 13606,
+"dep": "64"
+},
+{
+"city": "Taiarapu-Est",
+"pop": 13602,
+"dep": "987"
+},
+{
+"city": "Amilly",
+"pop": 13582,
+"dep": "45"
+},
+{
+"city": "Plouzané",
+"pop": 13567,
+"dep": "29"
+},
+{
+"city": "Argentan",
+"pop": 13527,
+"dep": "61"
+},
+{
+"city": "Gien",
+"pop": 13459,
+"dep": "45"
+},
+{
+"city": "Plougastel-Daoulas",
+"pop": 13434,
+"dep": "29"
+},
+{
+"city": "Genas",
+"pop": 13421,
+"dep": "69"
+},
+{
+"city": "Moissac",
+"pop": 13419,
+"dep": "82"
+},
+{
+"city": "Tulle",
+"pop": 13401,
+"dep": "19"
+},
+{
+"city": "Mouvaux",
+"pop": 13369,
+"dep": "59"
+},
+{
+"city": "Kingersheim",
+"pop": 13354,
+"dep": "68"
+},
+{
+"city": "Claye-Souilly",
+"pop": 13353,
+"dep": "77"
+},
+{
+"city": "Bonneville",
+"pop": 13335,
+"dep": "74"
+},
+{
+"city": "Saint-Jean-de-Védas",
+"pop": 13328,
+"dep": "34"
+},
+{
+"city": "Cusset",
+"pop": 13316,
+"dep": "03"
+},
+{
+"city": "Monteux",
+"pop": 13301,
+"dep": "84"
+},
+{
+"city": "Cuers",
+"pop": 13271,
+"dep": "83"
+},
+{
+"city": "Freyming-Merlebach",
+"pop": 13266,
+"dep": "57"
+},
+{
+"city": "Lourdes",
+"pop": 13266,
+"dep": "65"
+},
+{
+"city": "Seclin",
+"pop": 13261,
+"dep": "59"
+},
+{
+"city": "Val-de-Reuil",
+"pop": 13245,
+"dep": "27"
+},
+{
+"city": "Saint-André-lez-Lille",
+"pop": 13233,
+"dep": "59"
+},
+{
+"city": "Canet-en-Roussillon",
+"pop": 13227,
+"dep": "66"
+},
+{
+"city": "Anzin",
+"pop": 13183,
+"dep": "59"
+},
+{
+"city": "Autun",
+"pop": 13172,
+"dep": "71"
+},
+{
+"city": "Les Ponts-de-Cé",
+"pop": 13149,
+"dep": "49"
+},
+{
+"city": "Villeneuve-lès-Avignon",
+"pop": 13148,
+"dep": "30"
+},
+{
+"city": "Outreau",
+"pop": 13138,
+"dep": "62"
+},
+{
+"city": "Graulhet",
+"pop": 13129,
+"dep": "81"
+},
+{
+"city": "Saint-Hilaire-de-Riez",
+"pop": 13074,
+"dep": "85"
+},
+{
+"city": "Tergnier",
+"pop": 13045,
+"dep": "02"
+},
+{
+"city": "Auriol",
+"pop": 13037,
+"dep": "13"
+},
+{
+"city": "Noyon",
+"pop": 12971,
+"dep": "60"
+},
+{
+"city": "Betton",
+"pop": 12964,
+"dep": "35"
+},
+{
+"city": "Tarnos",
+"pop": 12957,
+"dep": "40"
+},
+{
+"city": "Guéret",
+"pop": 12955,
+"dep": "23"
+},
+{
+"city": "Fonsorbes",
+"pop": 12954,
+"dep": "31"
+},
+{
+"city": "Berck",
+"pop": 12951,
+"dep": "62"
+},
+{
+"city": "Amboise",
+"pop": 12937,
+"dep": "37"
+},
+{
+"city": "Yzeure",
+"pop": 12897,
+"dep": "03"
+},
+{
+"city": "Nemours",
+"pop": 12889,
+"dep": "77"
+},
+{
+"city": "Mayenne",
+"pop": 12883,
+"dep": "53"
+},
+{
+"city": "Châteaudun",
+"pop": 12830,
+"dep": "28"
+},
+{
+"city": "Moret-Loing-et-Orvanne",
+"pop": 12810,
+"dep": "77"
+},
+{
+"city": "Saint-André-les-Vergers",
+"pop": 12806,
+"dep": "10"
+},
+{
+"city": "Pornichet",
+"pop": 12800,
+"dep": "44"
+},
+{
+"city": "Paea",
+"pop": 12756,
+"dep": "987"
+},
+{
+"city": "Comines",
+"pop": 12731,
+"dep": "59"
+},
+{
+"city": "Aubergenville",
+"pop": 12723,
+"dep": "78"
+},
+{
+"city": "Chambray-lès-Tours",
+"pop": 12720,
+"dep": "37"
+},
+{
+"city": "Andernos-les-Bains",
+"pop": 12710,
+"dep": "33"
+},
+{
+"city": "Châlette-sur-Loing",
+"pop": 12677,
+"dep": "45"
+},
+{
+"city": "Mèze",
+"pop": 12669,
+"dep": "34"
+},
+{
+"city": "Bayeux",
+"pop": 12659,
+"dep": "14"
+},
+{
+"city": "La Chapelle-Saint-Luc",
+"pop": 12648,
+"dep": "10"
+},
+{
+"city": "L'Union",
+"pop": 12638,
+"dep": "31"
+},
+{
+"city": "Saint-André-de-Cubzac",
+"pop": 12626,
+"dep": "33"
+},
+{
+"city": "Marquette-lez-Lille",
+"pop": 12622,
+"dep": "59"
+},
+{
+"city": "Vidauban",
+"pop": 12608,
+"dep": "83"
+},
+{
+"city": "Obernai",
+"pop": 12587,
+"dep": "67"
+},
+{
+"city": "Rognac",
+"pop": 12576,
+"dep": "13"
+},
+{
+"city": "Louvres",
+"pop": 12560,
+"dep": "95"
+},
+{
+"city": "Villetaneuse",
+"pop": 12530,
+"dep": "93"
+},
+{
+"city": "Solliès-Pont",
+"pop": 12521,
+"dep": "83"
+},
+{
+"city": "Granville",
+"pop": 12510,
+"dep": "50"
+},
+{
+"city": "Brignais",
+"pop": 12503,
+"dep": "69"
+},
+{
+"city": "L'Isle-Adam",
+"pop": 12493,
+"dep": "95"
+},
+{
+"city": "Saint-Avé",
+"pop": 12470,
+"dep": "56"
+},
+{
+"city": "Quimperlé",
+"pop": 12469,
+"dep": "29"
+},
+{
+"city": "Mende",
+"pop": 12464,
+"dep": "48"
+},
+{
+"city": "Aubenas",
+"pop": 12416,
+"dep": "07"
+},
+{
+"city": "Pont-du-Château",
+"pop": 12412,
+"dep": "63"
+},
+{
+"city": "Gisors",
+"pop": 12410,
+"dep": "27"
+},
+{
+"city": "Pont-Sainte-Maxence",
+"pop": 12361,
+"dep": "60"
+},
+{
+"city": "Guidel",
+"pop": 12338,
+"dep": "56"
+},
+{
+"city": "Sablé-sur-Sarthe",
+"pop": 12326,
+"dep": "72"
+},
+{
+"city": "Oissel-sur-Seine",
+"pop": 12317,
+"dep": "76"
+},
+{
+"city": "Le Chambon-Feugerolles",
+"pop": 12314,
+"dep": "42"
+},
+{
+"city": "Vernouillet",
+"pop": 12310,
+"dep": "28"
+},
+{
+"city": "Cogolin",
+"pop": 12301,
+"dep": "83"
+},
+{
+"city": "Châteaubriant",
+"pop": 12260,
+"dep": "44"
+},
+{
+"city": "Creutzwald",
+"pop": 12254,
+"dep": "57"
+},
+{
+"city": "Harnes",
+"pop": 12247,
+"dep": "62"
+},
+{
+"city": "Bischwiller",
+"pop": 12242,
+"dep": "67"
+},
+{
+"city": "La Queue-en-Brie",
+"pop": 12241,
+"dep": "94"
+},
+{
+"city": "Triel-sur-Seine",
+"pop": 12206,
+"dep": "78"
+},
+{
+"city": "Riedisheim",
+"pop": 12200,
+"dep": "68"
+},
+{
+"city": "Raismes",
+"pop": 12199,
+"dep": "59"
+},
+{
+"city": "Sarrebourg",
+"pop": 12170,
+"dep": "57"
+},
+{
+"city": "Castelnaudary",
+"pop": 12151,
+"dep": "11"
+},
+{
+"city": "Bully-les-Mines",
+"pop": 12146,
+"dep": "62"
+},
+{
+"city": "Saint-Gaudens",
+"pop": 12139,
+"dep": "31"
+},
+{
+"city": "Ferney-Voltaire",
+"pop": 12094,
+"dep": "01"
+},
+{
+"city": "Craponne",
+"pop": 12084,
+"dep": "69"
+},
+{
+"city": "Onet-le-Château",
+"pop": 12080,
+"dep": "12"
+},
+{
+"city": "Saint-Cyprien",
+"pop": 12068,
+"dep": "66"
+},
+{
+"city": "La Motte-Servolex",
+"pop": 12067,
+"dep": "73"
+},
+{
+"city": "Cernay",
+"pop": 12057,
+"dep": "68"
+},
+{
+"city": "Mios",
+"pop": 12043,
+"dep": "33"
+},
+{
+"city": "Roquebrune-Cap-Martin",
+"pop": 12037,
+"dep": "06"
+},
+{
+"city": "Florange",
+"pop": 12035,
+"dep": "57"
+},
+{
+"city": "Barentin",
+"pop": 12022,
+"dep": "76"
+},
+{
+"city": "Septèmes-les-Vallons",
+"pop": 11995,
+"dep": "13"
+},
+{
+"city": "Marly",
+"pop": 11995,
+"dep": "59"
+},
+{
+"city": "Saint-Pierre-du-Perray",
+"pop": 11993,
+"dep": "91"
+},
+{
+"city": "Vedène",
+"pop": 11974,
+"dep": "84"
+},
+{
+"city": "Valbonne",
+"pop": 11939,
+"dep": "06"
+},
+{
+"city": "Ifs",
+"pop": 11937,
+"dep": "14"
+},
+{
+"city": "Beausoleil",
+"pop": 11936,
+"dep": "06"
+},
+{
+"city": "Villepreux",
+"pop": 11931,
+"dep": "78"
+},
+{
+"city": "Dammartin-en-Goële",
+"pop": 11907,
+"dep": "77"
+},
+{
+"city": "Le Relecq-Kerhuon",
+"pop": 11897,
+"dep": "29"
+},
+{
+"city": "Talant",
+"pop": 11896,
+"dep": "21"
+},
+{
+"city": "Somain",
+"pop": 11766,
+"dep": "59"
+},
+{
+"city": "Papara",
+"pop": 11743,
+"dep": "987"
+},
+{
+"city": "Hœnheim",
+"pop": 11742,
+"dep": "67"
+},
+{
+"city": "Seyssinet-Pariset",
+"pop": 11739,
+"dep": "38"
+},
+{
+"city": "Baugé-en-Anjou",
+"pop": 11712,
+"dep": "49"
+},
+{
+"city": "Pacé",
+"pop": 11703,
+"dep": "35"
+},
+{
+"city": "Dugny",
+"pop": 11700,
+"dep": "93"
+},
+{
+"city": "Arpajon",
+"pop": 11698,
+"dep": "91"
+},
+{
+"city": "Vauvert",
+"pop": 11671,
+"dep": "30"
+},
+{
+"city": "Saint-Cyr-sur-Mer",
+"pop": 11658,
+"dep": "83"
+},
+{
+"city": "Villecresnes",
+"pop": 11647,
+"dep": "94"
+},
+{
+"city": "Sassenage",
+"pop": 11646,
+"dep": "38"
+},
+{
+"city": "Bruay-sur-l'Escaut",
+"pop": 11644,
+"dep": "59"
+},
+{
+"city": "Thiers",
+"pop": 11637,
+"dep": "63"
+},
+{
+"city": "Plan-de-Cuques",
+"pop": 11632,
+"dep": "13"
+},
+{
+"city": "Provins",
+"pop": 11632,
+"dep": "77"
+},
+{
+"city": "Saint-Estève",
+"pop": 11630,
+"dep": "66"
+},
+{
+"city": "Saint-Germain-lès-Arpajon",
+"pop": 11623,
+"dep": "91"
+},
+{
+"city": "Méricourt",
+"pop": 11619,
+"dep": "62"
+},
+{
+"city": "Pia",
+"pop": 11615,
+"dep": "66"
+},
+{
+"city": "Épinay-sous-Sénart",
+"pop": 11611,
+"dep": "91"
+},
+{
+"city": "Ancenis-Saint-Géréon",
+"pop": 11600,
+"dep": "44"
+},
+{
+"city": "Chauny",
+"pop": 11596,
+"dep": "02"
+},
+{
+"city": "Nœux-les-Mines",
+"pop": 11590,
+"dep": "62"
+},
+{
+"city": "Bolbec",
+"pop": 11590,
+"dep": "76"
+},
+{
+"city": "Maizières-lès-Metz",
+"pop": 11580,
+"dep": "57"
+},
+{
+"city": "Ploufragan",
+"pop": 11507,
+"dep": "22"
+},
+{
+"city": "La Hague",
+"pop": 11484,
+"dep": "50"
+},
+{
+"city": "Pontchâteau",
+"pop": 11474,
+"dep": "44"
+},
+{
+"city": "Vaux-le-Pénil",
+"pop": 11474,
+"dep": "77"
+},
+{
+"city": "Saverne",
+"pop": 11460,
+"dep": "67"
+},
+{
+"city": "Fourmies",
+"pop": 11449,
+"dep": "59"
+},
+{
+"city": "Yvetot",
+"pop": 11438,
+"dep": "76"
+},
+{
+"city": "Enghien-les-Bains",
+"pop": 11432,
+"dep": "95"
+},
+{
+"city": "Biganos",
+"pop": 11431,
+"dep": "33"
+},
+{
+"city": "Gravelines",
+"pop": 11430,
+"dep": "59"
+},
+{
+"city": "Gaillard",
+"pop": 11423,
+"dep": "74"
+},
+{
+"city": "Saint-Junien",
+"pop": 11415,
+"dep": "87"
+},
+{
+"city": "Dourdan",
+"pop": 11415,
+"dep": "91"
+},
+{
+"city": "Briançon",
+"pop": 11411,
+"dep": "05"
+},
+{
+"city": "Le Haillan",
+"pop": 11392,
+"dep": "33"
+},
+{
+"city": "La Roche-sur-Foron",
+"pop": 11348,
+"dep": "74"
+},
+{
+"city": "Panazol",
+"pop": 11342,
+"dep": "87"
+},
+{
+"city": "Montlouis-sur-Loire",
+"pop": 11335,
+"dep": "37"
+},
+{
+"city": "Corbas",
+"pop": 11315,
+"dep": "69"
+},
+{
+"city": "Le Luc",
+"pop": 11310,
+"dep": "83"
+},
+{
+"city": "Tournon-sur-Rhône",
+"pop": 11279,
+"dep": "07"
+},
+{
+"city": "Villefranche-de-Rouergue",
+"pop": 11271,
+"dep": "12"
+},
+{
+"city": "Castelginest",
+"pop": 11271,
+"dep": "31"
+},
+{
+"city": "Saint-Jean",
+"pop": 11261,
+"dep": "31"
+},
+{
+"city": "Guebwiller",
+"pop": 11243,
+"dep": "68"
+},
+{
+"city": "Guilherand-Granges",
+"pop": 11235,
+"dep": "07"
+},
+{
+"city": "Cesson",
+"pop": 11222,
+"dep": "77"
+},
+{
+"city": "Chassieu",
+"pop": 11208,
+"dep": "69"
+},
+{
+"city": "Porto-Vecchio",
+"pop": 11198,
+"dep": "2A"
+},
+{
+"city": "Issoudun",
+"pop": 11159,
+"dep": "36"
+},
+{
+"city": "Riorges",
+"pop": 11139,
+"dep": "42"
+},
+{
+"city": "Chevigny-Saint-Sauveur",
+"pop": 11108,
+"dep": "21"
+},
+{
+"city": "Arcachon",
+"pop": 11092,
+"dep": "33"
+},
+{
+"city": "Ville-d'Avray",
+"pop": 11089,
+"dep": "92"
+},
+{
+"city": "Pélissanne",
+"pop": 11085,
+"dep": "13"
+},
+{
+"city": "Le Taillan-Médoc",
+"pop": 11073,
+"dep": "33"
+},
+{
+"city": "Villeneuve-Tolosane",
+"pop": 11044,
+"dep": "31"
+},
+{
+"city": "Doué-en-Anjou",
+"pop": 11029,
+"dep": "49"
+},
+{
+"city": "La Chapelle-Saint-Mesmin",
+"pop": 11017,
+"dep": "45"
+},
+{
+"city": "Mouans-Sartoux",
+"pop": 11015,
+"dep": "06"
+},
+{
+"city": "Croissy-sur-Seine",
+"pop": 11013,
+"dep": "78"
+},
+{
+"city": "Wambrechies",
+"pop": 11012,
+"dep": "59"
+},
+{
+"city": "Thouaré-sur-Loire",
+"pop": 11004,
+"dep": "44"
+},
+{
+"city": "Vitry-le-François",
+"pop": 10996,
+"dep": "51"
+},
+{
+"city": "Ormesson-sur-Marne",
+"pop": 10977,
+"dep": "94"
+},
+{
+"city": "Lavaur",
+"pop": 10965,
+"dep": "81"
+},
+{
+"city": "Pont-Saint-Esprit",
+"pop": 10958,
+"dep": "30"
+},
+{
+"city": "Maromme",
+"pop": 10957,
+"dep": "76"
+},
+{
+"city": "Le Pont-de-Claix",
+"pop": 10956,
+"dep": "38"
+},
+{
+"city": "Stiring-Wendel",
+"pop": 10956,
+"dep": "57"
+},
+{
+"city": "Fondettes",
+"pop": 10954,
+"dep": "37"
+},
+{
+"city": "Vétraz-Monthoux",
+"pop": 10949,
+"dep": "74"
+},
+{
+"city": "Saint-Saulve",
+"pop": 10947,
+"dep": "59"
+},
+{
+"city": "Trets",
+"pop": 10946,
+"dep": "13"
+},
+{
+"city": "Le Pradet",
+"pop": 10933,
+"dep": "83"
+},
+{
+"city": "Tarare",
+"pop": 10893,
+"dep": "69"
+},
+{
+"city": "Saint-Martin-Boulogne",
+"pop": 10888,
+"dep": "62"
+},
+{
+"city": "Orthez",
+"pop": 10881,
+"dep": "64"
+},
+{
+"city": "Brissac Loire Aubance",
+"pop": 10878,
+"dep": "49"
+},
+{
+"city": "Amnéville",
+"pop": 10875,
+"dep": "57"
+},
+{
+"city": "Villeneuve-lès-Maguelone",
+"pop": 10872,
+"dep": "34"
+},
+{
+"city": "Chanteloup-les-Vignes",
+"pop": 10861,
+"dep": "78"
+},
+{
+"city": "Passy",
+"pop": 10856,
+"dep": "74"
+},
+{
+"city": "Annœullin",
+"pop": 10847,
+"dep": "59"
+},
+{
+"city": "Châteaugiron",
+"pop": 10845,
+"dep": "35"
+},
+{
+"city": "Teva I Uta",
+"pop": 10837,
+"dep": "987"
+},
+{
+"city": "Igny",
+"pop": 10833,
+"dep": "91"
+},
+{
+"city": "Déville-lès-Rouen",
+"pop": 10802,
+"dep": "76"
+},
+{
+"city": "Erstein",
+"pop": 10790,
+"dep": "67"
+},
+{
+"city": "Dinard",
+"pop": 10772,
+"dep": "35"
+},
+{
+"city": "Tinqueux",
+"pop": 10771,
+"dep": "51"
+},
+{
+"city": "Bondoufle",
+"pop": 10767,
+"dep": "91"
+},
+{
+"city": "Boulazac Isle Manoire",
+"pop": 10759,
+"dep": "24"
+},
+{
+"city": "Bora-Bora",
+"pop": 10758,
+"dep": "987"
+},
+{
+"city": "Allonnes",
+"pop": 10739,
+"dep": "72"
+},
+{
+"city": "Beaumont",
+"pop": 10728,
+"dep": "63"
+},
+{
+"city": "Épinay-sur-Orge",
+"pop": 10722,
+"dep": "91"
+},
+{
+"city": "Étaples",
+"pop": 10710,
+"dep": "62"
+},
+{
+"city": "Oloron-Sainte-Marie",
+"pop": 10684,
+"dep": "64"
+},
+{
+"city": "Parempuyre",
+"pop": 10672,
+"dep": "33"
+},
+{
+"city": "Léognan",
+"pop": 10670,
+"dep": "33"
+},
+{
+"city": "Chantepie",
+"pop": 10670,
+"dep": "35"
+},
+{
+"city": "Urrugne",
+"pop": 10661,
+"dep": "64"
+},
+{
+"city": "Wittelsheim",
+"pop": 10645,
+"dep": "68"
+},
+{
+"city": "Mainvilliers",
+"pop": 10629,
+"dep": "28"
+},
+{
+"city": "Voisins-le-Bretonneux",
+"pop": 10624,
+"dep": "78"
+},
+{
+"city": "Héricourt",
+"pop": 10621,
+"dep": "70"
+},
+{
+"city": "Vieux-Condé",
+"pop": 10617,
+"dep": "59"
+},
+{
+"city": "Port-Jérôme-sur-Seine",
+"pop": 10617,
+"dep": "76"
+},
+{
+"city": "Argelès-sur-Mer",
+"pop": 10616,
+"dep": "66"
+},
+{
+"city": "La Trinité",
+"pop": 10602,
+"dep": "06"
+},
+{
+"city": "Treillières",
+"pop": 10600,
+"dep": "44"
+},
+{
+"city": "Chantilly",
+"pop": 10591,
+"dep": "60"
+},
+{
+"city": "La Londe-les-Maures",
+"pop": 10584,
+"dep": "83"
+},
+{
+"city": "Fosses",
+"pop": 10570,
+"dep": "95"
+},
+{
+"city": "Clermont",
+"pop": 10564,
+"dep": "60"
+},
+{
+"city": "Longuenesse",
+"pop": 10548,
+"dep": "62"
+},
+{
+"city": "Charvieu-Chavagneux",
+"pop": 10547,
+"dep": "38"
+},
+{
+"city": "Seysses",
+"pop": 10539,
+"dep": "31"
+},
+{
+"city": "Limoux",
+"pop": 10532,
+"dep": "11"
+},
+{
+"city": "Biot",
+"pop": 10511,
+"dep": "06"
+},
+{
+"city": "Pernes-les-Fontaines",
+"pop": 10504,
+"dep": "84"
+},
+{
+"city": "Valentigney",
+"pop": 10501,
+"dep": "25"
+},
+{
+"city": "Brumath",
+"pop": 10499,
+"dep": "67"
+},
+{
+"city": "Eybens",
+"pop": 10493,
+"dep": "38"
+},
+{
+"city": "Villers-Cotterêts",
+"pop": 10489,
+"dep": "02"
+},
+{
+"city": "La Riche",
+"pop": 10487,
+"dep": "37"
+},
+{
+"city": "Portes-lès-Valence",
+"pop": 10477,
+"dep": "26"
+},
+{
+"city": "Caudebec-lès-Elbeuf",
+"pop": 10476,
+"dep": "76"
+},
+{
+"city": "Saint-Gély-du-Fesc",
+"pop": 10472,
+"dep": "34"
+},
+{
+"city": "Marck",
+"pop": 10467,
+"dep": "62"
+},
+{
+"city": "Cabestany",
+"pop": 10465,
+"dep": "66"
+},
+{
+"city": "Divonne-les-Bains",
+"pop": 10464,
+"dep": "01"
+},
+{
+"city": "Aubière",
+"pop": 10459,
+"dep": "63"
+},
+{
+"city": "Auterive",
+"pop": 10456,
+"dep": "31"
+},
+{
+"city": "Thorigny-sur-Marne",
+"pop": 10440,
+"dep": "77"
+},
+{
+"city": "Fouesnant",
+"pop": 10436,
+"dep": "29"
+},
+{
+"city": "Andrézieux-Bouthéon",
+"pop": 10425,
+"dep": "42"
+},
+{
+"city": "Miribel",
+"pop": 10395,
+"dep": "01"
+},
+{
+"city": "Blain",
+"pop": 10376,
+"dep": "44"
+},
+{
+"city": "Aizenay",
+"pop": 10365,
+"dep": "85"
+},
+{
+"city": "Lézignan-Corbières",
+"pop": 10343,
+"dep": "11"
+},
+{
+"city": "Gignac-la-Nerthe",
+"pop": 10343,
+"dep": "13"
+},
+{
+"city": "Fuveau",
+"pop": 10337,
+"dep": "13"
+},
+{
+"city": "Gerzat",
+"pop": 10335,
+"dep": "63"
+},
+{
+"city": "Mondeville",
+"pop": 10331,
+"dep": "14"
+},
+{
+"city": "Serris",
+"pop": 10326,
+"dep": "77"
+},
+{
+"city": "Oignies",
+"pop": 10323,
+"dep": "62"
+},
+{
+"city": "Arue",
+"pop": 10322,
+"dep": "987"
+},
+{
+"city": "Pfastatt",
+"pop": 10314,
+"dep": "68"
+},
+{
+"city": "Borgo",
+"pop": 10311,
+"dep": "2B"
+},
+{
+"city": "Feyzin",
+"pop": 10304,
+"dep": "69"
+},
+{
+"city": "Villebon-sur-Yvette",
+"pop": 10291,
+"dep": "91"
+},
+{
+"city": "Sainte-Savine",
+"pop": 10289,
+"dep": "10"
+},
+{
+"city": "Buxerolles",
+"pop": 10289,
+"dep": "86"
+},
+{
+"city": "Marly",
+"pop": 10286,
+"dep": "57"
+},
+{
+"city": "La Ferté-sous-Jouarre",
+"pop": 10254,
+"dep": "77"
+},
+{
+"city": "Cabriès",
+"pop": 10240,
+"dep": "13"
+},
+{
+"city": "Beaumont-sur-Oise",
+"pop": 10232,
+"dep": "95"
+},
+{
+"city": "Le Beausset",
+"pop": 10219,
+"dep": "83"
+},
+{
+"city": "Carentan-les-Marais",
+"pop": 10218,
+"dep": "50"
+},
+{
+"city": "Hitiaa O Te Ra",
+"pop": 10196,
+"dep": "987"
+},
+{
+"city": "Couzeix",
+"pop": 10195,
+"dep": "87"
+},
+{
+"city": "Lillers",
+"pop": 10193,
+"dep": "62"
+},
+{
+"city": "Courrières",
+"pop": 10176,
+"dep": "62"
+},
+{
+"city": "Ploërmel",
+"pop": 10163,
+"dep": "56"
+},
+{
+"city": "Jeumont",
+"pop": 10160,
+"dep": "59"
+},
+{
+"city": "Avranches",
+"pop": 10143,
+"dep": "50"
+},
+{
+"city": "Apt",
+"pop": 10143,
+"dep": "84"
+},
+{
+"city": "Parthenay",
+"pop": 10140,
+"dep": "79"
+},
+{
+"city": "Pierrelaye",
+"pop": 10130,
+"dep": "95"
+},
+{
+"city": "Le Muy",
+"pop": 10118,
+"dep": "83"
+},
+{
+"city": "Douchy-les-Mines",
+"pop": 10109,
+"dep": "59"
+},
+{
+"city": "Villerupt",
+"pop": 10102,
+"dep": "54"
+},
+{
+"city": "Saint-Pierre-du-Mont",
+"pop": 10092,
+"dep": "40"
+},
+{
+"city": "Maxéville",
+"pop": 10090,
+"dep": "54"
+},
+{
+"city": "Soyaux",
+"pop": 10087,
+"dep": "16"
+},
+{
+"city": "Mazamet",
+"pop": 10085,
+"dep": "81"
+},
+{
+"city": "Fillière",
+"pop": 10075,
+"dep": "74"
+},
+{
+"city": "Ingré",
+"pop": 10062,
+"dep": "45"
+},
+{
+"city": "Auchel",
+"pop": 10051,
+"dep": "62"
+},
+{
+"city": "Grigny-sur-Rhône",
+"pop": 10030,
+"dep": "69"
+},
+{
+"city": "Saint-Loubès",
+"pop": 10027,
+"dep": "33"
+},
+{
+"city": "Lambesc",
+"pop": 10024,
+"dep": "13"
+},
+{
+"city": "Pont-Audemer",
+"pop": 10023,
+"dep": "27"
+},
+{
+"city": "La Farlède",
+"pop": 10014,
+"dep": "83"
+},
+{
+"city": "Neuville-en-Ferrain",
+"pop": 10002,
+"dep": "59"
+},
+{
+"city": "Loudéac",
+"pop": 9987,
+"dep": "22"
+},
+{
+"city": "Méry-sur-Oise",
+"pop": 9983,
+"dep": "95"
+},
+{
+"city": "Aniche",
+"pop": 9963,
+"dep": "59"
+},
+{
+"city": "Chambly",
+"pop": 9959,
+"dep": "60"
+},
+{
+"city": "Saint-Grégoire",
+"pop": 9957,
+"dep": "35"
+},
+{
+"city": "Léguevin",
+"pop": 9945,
+"dep": "31"
+},
+{
+"city": "Foix",
+"pop": 9934,
+"dep": "09"
+},
+{
+"city": "Voreppe",
+"pop": 9922,
+"dep": "38"
+},
+{
+"city": "Bourg-de-Péage",
+"pop": 9921,
+"dep": "26"
+},
+{
+"city": "Lançon-Provence",
+"pop": 9915,
+"dep": "13"
+},
+{
+"city": "Saint-Max",
+"pop": 9913,
+"dep": "54"
+},
+{
+"city": "Saint-Amand-Montrond",
+"pop": 9899,
+"dep": "18"
+},
+{
+"city": "Saint-Laurent-de-la-Salanque",
+"pop": 9898,
+"dep": "66"
+},
+{
+"city": "Saint-Lys",
+"pop": 9892,
+"dep": "31"
+},
+{
+"city": "Carmaux",
+"pop": 9872,
+"dep": "81"
+},
+{
+"city": "Ézanville",
+"pop": 9858,
+"dep": "95"
+},
+{
+"city": "Lorgues",
+"pop": 9849,
+"dep": "83"
+},
+{
+"city": "Beauchamp",
+"pop": 9849,
+"dep": "95"
+},
+{
+"city": "Roche-la-Molière",
+"pop": 9843,
+"dep": "42"
+},
+{
+"city": "Le Rheu",
+"pop": 9839,
+"dep": "35"
+},
+{
+"city": "Merville",
+"pop": 9808,
+"dep": "59"
+},
+{
+"city": "Frouzins",
+"pop": 9805,
+"dep": "31"
+},
+{
+"city": "Figeac",
+"pop": 9793,
+"dep": "46"
+},
+{
+"city": "Portet-sur-Garonne",
+"pop": 9782,
+"dep": "31"
+},
+{
+"city": "Montlhéry",
+"pop": 9772,
+"dep": "91"
+},
+{
+"city": "Grand-Couronne",
+"pop": 9768,
+"dep": "76"
+},
+{
+"city": "Mézidon Vallée d'Auge",
+"pop": 9766,
+"dep": "14"
+},
+{
+"city": "Bernay",
+"pop": 9765,
+"dep": "27"
+},
+{
+"city": "Revel",
+"pop": 9762,
+"dep": "31"
+},
+{
+"city": "Bondues",
+"pop": 9747,
+"dep": "59"
+},
+{
+"city": "Aytré",
+"pop": 9746,
+"dep": "17"
+},
+{
+"city": "Montigny-en-Gohelle",
+"pop": 9743,
+"dep": "62"
+},
+{
+"city": "Cosne-Cours-sur-Loire",
+"pop": 9733,
+"dep": "58"
+},
+{
+"city": "Saint-Barthélemy-d'Anjou",
+"pop": 9720,
+"dep": "49"
+},
+{
+"city": "Saint-Sulpice-la-Pointe",
+"pop": 9719,
+"dep": "81"
+},
+{
+"city": "Vernouillet",
+"pop": 9699,
+"dep": "78"
+},
+{
+"city": "Basse-Goulaine",
+"pop": 9679,
+"dep": "44"
+},
+{
+"city": "Saint-Doulchard",
+"pop": 9647,
+"dep": "18"
+},
+{
+"city": "Aucamville",
+"pop": 9623,
+"dep": "31"
+},
+{
+"city": "Saint-Jean-d'Illac",
+"pop": 9616,
+"dep": "33"
+},
+{
+"city": "Pérols",
+"pop": 9615,
+"dep": "34"
+},
+{
+"city": "Crosne",
+"pop": 9610,
+"dep": "91"
+},
+{
+"city": "Lesquin",
+"pop": 9600,
+"dep": "59"
+},
+{
+"city": "Saint-Rémy-de-Provence",
+"pop": 9599,
+"dep": "13"
+},
+{
+"city": "Aire-sur-la-Lys",
+"pop": 9598,
+"dep": "62"
+},
+{
+"city": "Audenge",
+"pop": 9596,
+"dep": "33"
+},
+{
+"city": "Nort-sur-Erdre",
+"pop": 9570,
+"dep": "44"
+},
+{
+"city": "Darnétal",
+"pop": 9566,
+"dep": "76"
+},
+{
+"city": "Saint-Jean-le-Blanc",
+"pop": 9562,
+"dep": "45"
+},
+{
+"city": "Séné",
+"pop": 9554,
+"dep": "56"
+},
+{
+"city": "Bures-sur-Yvette",
+"pop": 9548,
+"dep": "91"
+},
+{
+"city": "Savenay",
+"pop": 9543,
+"dep": "44"
+},
+{
+"city": "Redon",
+"pop": 9542,
+"dep": "35"
+},
+{
+"city": "L'Isle-Jourdain",
+"pop": 9537,
+"dep": "32"
+},
+{
+"city": "Leers",
+"pop": 9521,
+"dep": "59"
+},
+{
+"city": "Albert",
+"pop": 9521,
+"dep": "80"
+},
+{
+"city": "Ville-la-Grand",
+"pop": 9514,
+"dep": "74"
+},
+{
+"city": "Petit-Caux",
+"pop": 9513,
+"dep": "76"
+},
+{
+"city": "Elne",
+"pop": 9511,
+"dep": "66"
+},
+{
+"city": "Vallet",
+"pop": 9495,
+"dep": "44"
+},
+{
+"city": "Quincy-sous-Sénart",
+"pop": 9477,
+"dep": "91"
+},
+{
+"city": "Clermont-l'Hérault",
+"pop": 9461,
+"dep": "34"
+},
+{
+"city": "Tonneins",
+"pop": 9459,
+"dep": "47"
+},
+{
+"city": "Lescar",
+"pop": 9455,
+"dep": "64"
+},
+{
+"city": "Arques",
+"pop": 9431,
+"dep": "62"
+},
+{
+"city": "Landivisiau",
+"pop": 9426,
+"dep": "29"
+},
+{
+"city": "Dombasle-sur-Meurthe",
+"pop": 9424,
+"dep": "54"
+},
+{
+"city": "Luçon",
+"pop": 9417,
+"dep": "85"
+},
+{
+"city": "Sallaumines",
+"pop": 9414,
+"dep": "62"
+},
+{
+"city": "Guichen",
+"pop": 9412,
+"dep": "35"
+},
+{
+"city": "Carqueiranne",
+"pop": 9408,
+"dep": "83"
+},
+{
+"city": "Saint-Philbert-de-Grand-Lieu",
+"pop": 9400,
+"dep": "44"
+},
+{
+"city": "Belley",
+"pop": 9388,
+"dep": "01"
+},
+{
+"city": "Magny-les-Hameaux",
+"pop": 9386,
+"dep": "78"
+},
+{
+"city": "Chaponost",
+"pop": 9382,
+"dep": "69"
+},
+{
+"city": "Rombas",
+"pop": 9371,
+"dep": "57"
+},
+{
+"city": "Mont-Saint-Martin",
+"pop": 9361,
+"dep": "54"
+},
+{
+"city": "Jarville-la-Malgrange",
+"pop": 9356,
+"dep": "54"
+},
+{
+"city": "Liffré",
+"pop": 9339,
+"dep": "35"
+},
+{
+"city": "La Ravoire",
+"pop": 9332,
+"dep": "73"
+},
+{
+"city": "Livron-sur-Drôme",
+"pop": 9329,
+"dep": "26"
+},
+{
+"city": "Le Passage",
+"pop": 9326,
+"dep": "47"
+},
+{
+"city": "Molsheim",
+"pop": 9318,
+"dep": "67"
+},
+{
+"city": "Nogent-le-Rotrou",
+"pop": 9292,
+"dep": "28"
+},
+{
+"city": "Paray-le-Monial",
+"pop": 9291,
+"dep": "71"
+},
+{
+"city": "Poisy",
+"pop": 9291,
+"dep": "74"
+},
+{
+"city": "Vert-Saint-Denis",
+"pop": 9291,
+"dep": "77"
+},
+{
+"city": "Hagondange",
+"pop": 9278,
+"dep": "57"
+},
+{
+"city": "Les Sorinières",
+"pop": 9275,
+"dep": "44"
+},
+{
+"city": "Rivesaltes",
+"pop": 9270,
+"dep": "66"
+},
+{
+"city": "Évian-les-Bains",
+"pop": 9267,
+"dep": "74"
+},
+{
+"city": "Condé-sur-l'Escaut",
+"pop": 9253,
+"dep": "59"
+},
+{
+"city": "Fontaine-lès-Dijon",
+"pop": 9252,
+"dep": "21"
+},
+{
+"city": "Le Crès",
+"pop": 9226,
+"dep": "34"
+},
+{
+"city": "Lifou",
+"pop": 9225,
+"dep": "988"
+},
+{
+"city": "Valréas",
+"pop": 9224,
+"dep": "84"
+},
+{
+"city": "Dardilly",
+"pop": 9221,
+"dep": "69"
+},
+{
+"city": "Ouistreham",
+"pop": 9212,
+"dep": "14"
+},
+{
+"city": "Sarzeau",
+"pop": 9212,
+"dep": "56"
+},
+{
+"city": "Beuvry",
+"pop": 9189,
+"dep": "62"
+},
+{
+"city": "Ussel",
+"pop": 9187,
+"dep": "19"
+},
+{
+"city": "Capbreton",
+"pop": 9184,
+"dep": "40"
+},
+{
+"city": "Le Teich",
+"pop": 9180,
+"dep": "33"
+},
+{
+"city": "Launaguet",
+"pop": 9173,
+"dep": "31"
+},
+{
+"city": "Scionzier",
+"pop": 9162,
+"dep": "74"
+},
+{
+"city": "Breuillet",
+"pop": 9157,
+"dep": "91"
+},
+{
+"city": "Prévessin-Moëns",
+"pop": 9153,
+"dep": "01"
+},
+{
+"city": "Varennes-Vauzelles",
+"pop": 9146,
+"dep": "58"
+},
+{
+"city": "Bougival",
+"pop": 9134,
+"dep": "78"
+},
+{
+"city": "Tomblaine",
+"pop": 9117,
+"dep": "54"
+},
+{
+"city": "Grabels",
+"pop": 9092,
+"dep": "34"
+},
+{
+"city": "Chécy",
+"pop": 9083,
+"dep": "45"
+},
+{
+"city": "Lamorlaye",
+"pop": 9082,
+"dep": "60"
+},
+{
+"city": "Grenade",
+"pop": 9062,
+"dep": "31"
+},
+{
+"city": "Magny-le-Hongre",
+"pop": 9060,
+"dep": "77"
+},
+{
+"city": "La Fare-les-Oliviers",
+"pop": 9039,
+"dep": "13"
+},
+{
+"city": "Escaudain",
+"pop": 9039,
+"dep": "59"
+},
+{
+"city": "Irigny",
+"pop": 9034,
+"dep": "69"
+},
+{
+"city": "Morières-lès-Avignon",
+"pop": 9019,
+"dep": "84"
+},
+{
+"city": "Joigny",
+"pop": 9016,
+"dep": "89"
+},
+{
+"city": "Quéven",
+"pop": 8991,
+"dep": "56"
+},
+{
+"city": "Saint-Paul-Trois-Châteaux",
+"pop": 8981,
+"dep": "26"
+},
+{
+"city": "Cornebarrieu",
+"pop": 8978,
+"dep": "31"
+},
+{
+"city": "Pibrac",
+"pop": 8977,
+"dep": "31"
+},
+{
+"city": "Veauche",
+"pop": 8975,
+"dep": "42"
+},
+{
+"city": "Quetigny",
+"pop": 8971,
+"dep": "21"
+},
+{
+"city": "Boucau",
+"pop": 8968,
+"dep": "64"
+},
+{
+"city": "Cébazat",
+"pop": 8953,
+"dep": "63"
+},
+{
+"city": "Meulan-en-Yvelines",
+"pop": 8950,
+"dep": "78"
+},
+{
+"city": "Bellerive-sur-Allier",
+"pop": 8943,
+"dep": "03"
+},
+{
+"city": "Velaux",
+"pop": 8941,
+"dep": "13"
+},
+{
+"city": "Epagny Metz-Tessy",
+"pop": 8925,
+"dep": "74"
+},
+{
+"city": "Gonfreville-l'Orcher",
+"pop": 8916,
+"dep": "76"
+},
+{
+"city": "Roquevaire",
+"pop": 8915,
+"dep": "13"
+},
+{
+"city": "Entraigues-sur-la-Sorgue",
+"pop": 8913,
+"dep": "84"
+},
+{
+"city": "Les Angles",
+"pop": 8908,
+"dep": "30"
+},
+{
+"city": "Longvic",
+"pop": 8896,
+"dep": "21"
+},
+{
+"city": "Le Thor",
+"pop": 8882,
+"dep": "84"
+},
+{
+"city": "Chartres-de-Bretagne",
+"pop": 8880,
+"dep": "35"
+},
+{
+"city": "Périgny",
+"pop": 8877,
+"dep": "17"
+},
+{
+"city": "Bessancourt",
+"pop": 8869,
+"dep": "95"
+},
+{
+"city": "Saint-Jean-de-Monts",
+"pop": 8868,
+"dep": "85"
+},
+{
+"city": "Gouvieux",
+"pop": 8867,
+"dep": "60"
+},
+{
+"city": "Nangis",
+"pop": 8867,
+"dep": "77"
+},
+{
+"city": "Pithiviers",
+"pop": 8856,
+"dep": "45"
+},
+{
+"city": "Golbey",
+"pop": 8832,
+"dep": "88"
+},
+{
+"city": "Gretz-Armainvilliers",
+"pop": 8825,
+"dep": "77"
+},
+{
+"city": "Monistrol-sur-Loire",
+"pop": 8823,
+"dep": "43"
+},
+{
+"city": "Ombrée d'Anjou",
+"pop": 8813,
+"dep": "49"
+},
+{
+"city": "Le Portel",
+"pop": 8768,
+"dep": "62"
+},
+{
+"city": "Sarlat-la-Canéda",
+"pop": 8763,
+"dep": "24"
+},
+{
+"city": "La Chapelle-d'Armentières",
+"pop": 8754,
+"dep": "59"
+},
+{
+"city": "Les Hauts-d'Anjou",
+"pop": 8751,
+"dep": "49"
+},
+{
+"city": "La Ferté-Bernard",
+"pop": 8740,
+"dep": "72"
+},
+{
+"city": "Le Teil",
+"pop": 8726,
+"dep": "07"
+},
+{
+"city": "Wingles",
+"pop": 8720,
+"dep": "62"
+},
+{
+"city": "Beauzelle",
+"pop": 8713,
+"dep": "31"
+},
+{
+"city": "Lempdes",
+"pop": 8709,
+"dep": "63"
+},
+{
+"city": "Chamonix-Mont-Blanc",
+"pop": 8705,
+"dep": "74"
+},
+{
+"city": "Soustons",
+"pop": 8701,
+"dep": "40"
+},
+{
+"city": "Aigues-Mortes",
+"pop": 8699,
+"dep": "30"
+},
+{
+"city": "L'Île-Saint-Denis",
+"pop": 8696,
+"dep": "93"
+},
+{
+"city": "Artigues-près-Bordeaux",
+"pop": 8687,
+"dep": "33"
+},
+{
+"city": "Plabennec",
+"pop": 8686,
+"dep": "29"
+},
+{
+"city": "Petit-Couronne",
+"pop": 8683,
+"dep": "76"
+},
+{
+"city": "Coutras",
+"pop": 8678,
+"dep": "33"
+},
+{
+"city": "Margny-lès-Compiègne",
+"pop": 8677,
+"dep": "60"
+},
+{
+"city": "Saint-Chamas",
+"pop": 8676,
+"dep": "13"
+},
+{
+"city": "Essey-lès-Nancy",
+"pop": 8670,
+"dep": "54"
+},
+{
+"city": "Thorigné-Fouillard",
+"pop": 8667,
+"dep": "35"
+},
+{
+"city": "Saint-Jory",
+"pop": 8662,
+"dep": "31"
+},
+{
+"city": "Crest",
+"pop": 8658,
+"dep": "26"
+},
+{
+"city": "Isbergues",
+"pop": 8650,
+"dep": "62"
+},
+{
+"city": "Janzé",
+"pop": 8649,
+"dep": "35"
+},
+{
+"city": "Le Poiré-sur-Vie",
+"pop": 8649,
+"dep": "85"
+},
+{
+"city": "Souleuvre en Bocage",
+"pop": 8629,
+"dep": "14"
+},
+{
+"city": "Domérat",
+"pop": 8622,
+"dep": "03"
+},
+{
+"city": "Marcoussis",
+"pop": 8618,
+"dep": "91"
+},
+{
+"city": "Aulnoye-Aymeries",
+"pop": 8612,
+"dep": "59"
+},
+{
+"city": "Crolles",
+"pop": 8609,
+"dep": "38"
+},
+{
+"city": "Ergué-Gabéric",
+"pop": 8606,
+"dep": "29"
+},
+{
+"city": "Puget-sur-Argens",
+"pop": 8602,
+"dep": "83"
+},
+{
+"city": "Roussillon",
+"pop": 8595,
+"dep": "38"
+},
+{
+"city": "Le Grau-du-Roi",
+"pop": 8588,
+"dep": "30"
+},
+{
+"city": "Sérignan",
+"pop": 8588,
+"dep": "34"
+},
+{
+"city": "Saint-Renan",
+"pop": 8577,
+"dep": "29"
+},
+{
+"city": "Port-Saint-Louis-du-Rhône",
+"pop": 8573,
+"dep": "13"
+},
+{
+"city": "Mauléon",
+"pop": 8573,
+"dep": "79"
+},
+{
+"city": "Chantonnay",
+"pop": 8557,
+"dep": "85"
+},
+{
+"city": "Sautron",
+"pop": 8555,
+"dep": "44"
+},
+{
+"city": "Le Loroux-Bottereau",
+"pop": 8552,
+"dep": "44"
+},
+{
+"city": "Rouvroy",
+"pop": 8552,
+"dep": "62"
+},
+{
+"city": "Thaon-les-Vosges",
+"pop": 8547,
+"dep": "88"
+},
+{
+"city": "Châteauneuf-sur-Loire",
+"pop": 8546,
+"dep": "45"
+},
+{
+"city": "Bormes-les-Mimosas",
+"pop": 8545,
+"dep": "83"
+},
+{
+"city": "Varces-Allières-et-Risset",
+"pop": 8542,
+"dep": "38"
+},
+{
+"city": "Lillebonne",
+"pop": 8541,
+"dep": "76"
+},
+{
+"city": "Privas",
+"pop": 8538,
+"dep": "07"
+},
+{
+"city": "Vendin-le-Vieil",
+"pop": 8536,
+"dep": "62"
+},
+{
+"city": "Vif",
+"pop": 8530,
+"dep": "38"
+},
+{
+"city": "Uzès",
+"pop": 8519,
+"dep": "30"
+},
+{
+"city": "Le Plessis-Bouchard",
+"pop": 8518,
+"dep": "95"
+},
+{
+"city": "Peymeinade",
+"pop": 8514,
+"dep": "06"
+},
+{
+"city": "Unieux",
+"pop": 8514,
+"dep": "42"
+},
+{
+"city": "La Salvetat-Saint-Gilles",
+"pop": 8511,
+"dep": "31"
+},
+{
+"city": "Saint-Vallier",
+"pop": 8508,
+"dep": "71"
+},
+{
+"city": "Theix-Noyalo",
+"pop": 8500,
+"dep": "56"
+},
+{
+"city": "Talmont-Saint-Hilaire",
+"pop": 8492,
+"dep": "85"
+},
+{
+"city": "Pont-l'Abbé",
+"pop": 8484,
+"dep": "29"
+},
+{
+"city": "Éguilles",
+"pop": 8479,
+"dep": "13"
+},
+{
+"city": "Onnaing",
+"pop": 8479,
+"dep": "59"
+},
+{
+"city": "Ballan-Miré",
+"pop": 8477,
+"dep": "37"
+},
+{
+"city": "Hirson",
+"pop": 8469,
+"dep": "02"
+},
+{
+"city": "Reignier-Ésery",
+"pop": 8464,
+"dep": "74"
+},
+{
+"city": "Pérenchies",
+"pop": 8455,
+"dep": "59"
+},
+{
+"city": "Groslay",
+"pop": 8453,
+"dep": "95"
+},
+{
+"city": "Trégueux",
+"pop": 8450,
+"dep": "22"
+},
+{
+"city": "Saint-Aubin-lès-Elbeuf",
+"pop": 8443,
+"dep": "76"
+},
+{
+"city": "La Grande-Motte",
+"pop": 8440,
+"dep": "34"
+},
+{
+"city": "Bassens",
+"pop": 8435,
+"dep": "33"
+},
+{
+"city": "Vaucresson",
+"pop": 8432,
+"dep": "92"
+},
+{
+"city": "Pignan",
+"pop": 8431,
+"dep": "34"
+},
+{
+"city": "Gennes-Val-de-Loire",
+"pop": 8429,
+"dep": "49"
+},
+{
+"city": "Venelles",
+"pop": 8418,
+"dep": "13"
+},
+{
+"city": "Larmor-Plage",
+"pop": 8418,
+"dep": "56"
+},
+{
+"city": "Marseillan",
+"pop": 8414,
+"dep": "34"
+},
+{
+"city": "Trignac",
+"pop": 8397,
+"dep": "44"
+},
+{
+"city": "Orchies",
+"pop": 8396,
+"dep": "59"
+},
+{
+"city": "Saint-Claude",
+"pop": 8386,
+"dep": "39"
+},
+{
+"city": "Taiarapu-Ouest",
+"pop": 8371,
+"dep": "987"
+},
+{
+"city": "Feurs",
+"pop": 8367,
+"dep": "42"
+},
+{
+"city": "Noyal-Châtillon-sur-Seiche",
+"pop": 8359,
+"dep": "35"
+},
+{
+"city": "Marguerittes",
+"pop": 8346,
+"dep": "30"
+},
+{
+"city": "Bouaye",
+"pop": 8343,
+"dep": "44"
+},
+{
+"city": "Saint-Gilles-Croix-de-Vie",
+"pop": 8333,
+"dep": "85"
+},
+{
+"city": "Carbon-Blanc",
+"pop": 8331,
+"dep": "33"
+},
+{
+"city": "Coutances",
+"pop": 8321,
+"dep": "50"
+},
+{
+"city": "Bihorel",
+"pop": 8316,
+"dep": "76"
+},
+{
+"city": "Saint-Pierre-lès-Elbeuf",
+"pop": 8306,
+"dep": "76"
+},
+{
+"city": "Tonnay-Charente",
+"pop": 8289,
+"dep": "17"
+},
+{
+"city": "Harfleur",
+"pop": 8289,
+"dep": "76"
+},
+{
+"city": "Tournan-en-Brie",
+"pop": 8274,
+"dep": "77"
+},
+{
+"city": "Guilers",
+"pop": 8268,
+"dep": "29"
+},
+{
+"city": "Bandol",
+"pop": 8267,
+"dep": "83"
+},
+{
+"city": "Brunstatt-Didenheim",
+"pop": 8259,
+"dep": "68"
+},
+{
+"city": "Évron",
+"pop": 8252,
+"dep": "53"
+},
+{
+"city": "Meximieux",
+"pop": 8247,
+"dep": "01"
+},
+{
+"city": "Téteghem-Coudekerque-Village",
+"pop": 8247,
+"dep": "59"
+},
+{
+"city": "Thuir",
+"pop": 8243,
+"dep": "66"
+},
+{
+"city": "Pégomas",
+"pop": 8240,
+"dep": "06"
+},
+{
+"city": "Malemort",
+"pop": 8239,
+"dep": "19"
+},
+{
+"city": "Souffelweyersheim",
+"pop": 8239,
+"dep": "67"
+},
+{
+"city": "Charnay-lès-Mâcon",
+"pop": 8227,
+"dep": "71"
+},
+{
+"city": "Donges",
+"pop": 8219,
+"dep": "44"
+},
+{
+"city": "Mazingarbe",
+"pop": 8217,
+"dep": "62"
+},
+{
+"city": "Salles",
+"pop": 8208,
+"dep": "33"
+},
+{
+"city": "Vern-sur-Seiche",
+"pop": 8207,
+"dep": "35"
+},
+{
+"city": "Anse",
+"pop": 8206,
+"dep": "69"
+},
+{
+"city": "La Colle-sur-Loup",
+"pop": 8202,
+"dep": "06"
+},
+{
+"city": "Paray-Vieille-Poste",
+"pop": 8202,
+"dep": "91"
+},
+{
+"city": "Ballancourt-sur-Essonne",
+"pop": 8191,
+"dep": "91"
+},
+{
+"city": "Le Mesnil-Esnard",
+"pop": 8177,
+"dep": "76"
+},
+{
+"city": "Linselles",
+"pop": 8161,
+"dep": "59"
+},
+{
+"city": "La Ville-du-Bois",
+"pop": 8161,
+"dep": "91"
+},
+{
+"city": "Chinon",
+"pop": 8144,
+"dep": "37"
+},
+{
+"city": "Questembert",
+"pop": 8133,
+"dep": "56"
+},
+{
+"city": "Val de Briey",
+"pop": 8130,
+"dep": "54"
+},
+{
+"city": "Coulaines",
+"pop": 8121,
+"dep": "72"
+},
+{
+"city": "Cavalaire-sur-Mer",
+"pop": 8121,
+"dep": "83"
+},
+{
+"city": "Talange",
+"pop": 8120,
+"dep": "57"
+},
+{
+"city": "Rochefort-du-Gard",
+"pop": 8117,
+"dep": "30"
+},
+{
+"city": "Sorbiers",
+"pop": 8116,
+"dep": "42"
+},
+{
+"city": "Verrières-en-Anjou",
+"pop": 8116,
+"dep": "49"
+},
+{
+"city": "La Tour-du-Pin",
+"pop": 8111,
+"dep": "38"
+},
+{
+"city": "Les Arcs",
+"pop": 8109,
+"dep": "83"
+},
+{
+"city": "Boussy-Saint-Antoine",
+"pop": 8097,
+"dep": "91"
+},
+{
+"city": "Seyssins",
+"pop": 8092,
+"dep": "38"
+},
+{
+"city": "Uvea",
+"pop": 8088,
+"dep": "986"
+},
+{
+"city": "Guénange",
+"pop": 8083,
+"dep": "57"
+},
+{
+"city": "Monts",
+"pop": 8080,
+"dep": "37"
+},
+{
+"city": "Vineuil",
+"pop": 8064,
+"dep": "41"
+},
+{
+"city": "Wintzenheim",
+"pop": 8059,
+"dep": "68"
+},
+{
+"city": "Martignas-sur-Jalle",
+"pop": 8056,
+"dep": "33"
+},
+{
+"city": "Jarny",
+"pop": 8050,
+"dep": "54"
+},
+{
+"city": "Koné",
+"pop": 8048,
+"dep": "988"
+},
+{
+"city": "Languidic",
+"pop": 8042,
+"dep": "56"
+},
+{
+"city": "La Ricamarie",
+"pop": 8039,
+"dep": "42"
+},
+{
+"city": "Champagnole",
+"pop": 8036,
+"dep": "39"
+},
+{
+"city": "Bellegarde",
+"pop": 8035,
+"dep": "30"
+},
+{
+"city": "Gleizé",
+"pop": 8035,
+"dep": "69"
+},
+{
+"city": "Tignieu-Jameyzieu",
+"pop": 8031,
+"dep": "38"
+},
+{
+"city": "Aureilhan",
+"pop": 8031,
+"dep": "65"
+},
+{
+"city": "Beaugency",
+"pop": 8024,
+"dep": "45"
+},
+{
+"city": "Le Malesherbois",
+"pop": 8016,
+"dep": "45"
+},
+{
+"city": "Saint-Vincent-de-Tyrosse",
+"pop": 8014,
+"dep": "40"
+},
+{
+"city": "Vaujours",
+"pop": 8007,
+"dep": "93"
+},
+{
+"city": "Aussonne",
+"pop": 7997,
+"dep": "31"
+},
+{
+"city": "Isle",
+"pop": 7995,
+"dep": "87"
+},
+{
+"city": "Louveciennes",
+"pop": 7990,
+"dep": "78"
+},
+{
+"city": "Linas",
+"pop": 7987,
+"dep": "91"
+},
+{
+"city": "Jouy-en-Josas",
+"pop": 7981,
+"dep": "78"
+},
+{
+"city": "Libercourt",
+"pop": 7973,
+"dep": "62"
+},
+{
+"city": "Le Soler",
+"pop": 7942,
+"dep": "66"
+},
+{
+"city": "Saint-Affrique",
+"pop": 7941,
+"dep": "12"
+},
+{
+"city": "Langueux",
+"pop": 7939,
+"dep": "22"
+},
+{
+"city": "Billy-Montigny",
+"pop": 7937,
+"dep": "62"
+},
+{
+"city": "Houplines",
+"pop": 7921,
+"dep": "59"
+},
+{
+"city": "Geispolsheim",
+"pop": 7919,
+"dep": "67"
+},
+{
+"city": "Mordelles",
+"pop": 7911,
+"dep": "35"
+},
+{
+"city": "Lège-Cap-Ferret",
+"pop": 7909,
+"dep": "33"
+},
+{
+"city": "Contes",
+"pop": 7897,
+"dep": "06"
+},
+{
+"city": "Ustaritz",
+"pop": 7897,
+"dep": "64"
+},
+{
+"city": "Romagnat",
+"pop": 7894,
+"dep": "63"
+},
+{
+"city": "Saint-Julien-de-Concelles",
+"pop": 7883,
+"dep": "44"
+},
+{
+"city": "Lure",
+"pop": 7877,
+"dep": "70"
+},
+{
+"city": "Achicourt",
+"pop": 7873,
+"dep": "62"
+},
+{
+"city": "Gargenville",
+"pop": 7869,
+"dep": "78"
+},
+{
+"city": "Saint-Pierre-en-Faucigny",
+"pop": 7865,
+"dep": "74"
+},
+{
+"city": "Publier",
+"pop": 7864,
+"dep": "74"
+},
+{
+"city": "Sisteron",
+"pop": 7850,
+"dep": "04"
+},
+{
+"city": "Cappelle-la-Grande",
+"pop": 7839,
+"dep": "59"
+},
+{
+"city": "Claix",
+"pop": 7836,
+"dep": "38"
+},
+{
+"city": "Coulounieix-Chamiers",
+"pop": 7832,
+"dep": "24"
+},
+{
+"city": "Bompas",
+"pop": 7832,
+"dep": "66"
+},
+{
+"city": "Courcelles-lès-Lens",
+"pop": 7830,
+"dep": "62"
+},
+{
+"city": "Baillargues",
+"pop": 7829,
+"dep": "34"
+},
+{
+"city": "Malzéville",
+"pop": 7820,
+"dep": "54"
+},
+{
+"city": "Corte",
+"pop": 7819,
+"dep": "2B"
+},
+{
+"city": "Moirans",
+"pop": 7818,
+"dep": "38"
+},
+{
+"city": "Neuville-sur-Saône",
+"pop": 7812,
+"dep": "69"
+},
+{
+"city": "Montreuil-Juigné",
+"pop": 7808,
+"dep": "49"
+},
+{
+"city": "Lagord",
+"pop": 7802,
+"dep": "17"
+},
+{
+"city": "Terville",
+"pop": 7801,
+"dep": "57"
+},
+{
+"city": "Pézenas",
+"pop": 7797,
+"dep": "34"
+},
+{
+"city": "La Verpillière",
+"pop": 7786,
+"dep": "38"
+},
+{
+"city": "Saint-Étienne-de-Montluc",
+"pop": 7780,
+"dep": "44"
+},
+{
+"city": "Hettange-Grande",
+"pop": 7772,
+"dep": "57"
+},
+{
+"city": "Chessy",
+"pop": 7771,
+"dep": "77"
+},
+{
+"city": "Saint-Aubin-de-Médoc",
+"pop": 7769,
+"dep": "33"
+},
+{
+"city": "Saint-Denis-en-Val",
+"pop": 7766,
+"dep": "45"
+},
+{
+"city": "La Couronne",
+"pop": 7765,
+"dep": "16"
+},
+{
+"city": "Nieppe",
+"pop": 7764,
+"dep": "59"
+},
+{
+"city": "Thann",
+"pop": 7762,
+"dep": "68"
+},
+{
+"city": "Cranves-Sales",
+"pop": 7762,
+"dep": "74"
+},
+{
+"city": "Wavrin",
+"pop": 7758,
+"dep": "59"
+},
+{
+"city": "Lys-Haut-Layon",
+"pop": 7748,
+"dep": "49"
+},
+{
+"city": "Saint-Rémy-lès-Chevreuse",
+"pop": 7747,
+"dep": "78"
+},
+{
+"city": "Noisy-le-Roi",
+"pop": 7713,
+"dep": "78"
+},
+{
+"city": "Les Andelys",
+"pop": 7706,
+"dep": "27"
+},
+{
+"city": "Beynes",
+"pop": 7704,
+"dep": "78"
+},
+{
+"city": "Saint-Marcellin",
+"pop": 7700,
+"dep": "38"
+},
+{
+"city": "Les Avenières Veyrins-Thuellin",
+"pop": 7698,
+"dep": "38"
+},
+{
+"city": "Émerainville",
+"pop": 7690,
+"dep": "77"
+},
+{
+"city": "Machecoul-Saint-Même",
+"pop": 7689,
+"dep": "44"
+},
+{
+"city": "Bidart",
+"pop": 7689,
+"dep": "64"
+},
+{
+"city": "Pluvigner",
+"pop": 7682,
+"dep": "56"
+},
+{
+"city": "Falaise",
+"pop": 7680,
+"dep": "14"
+},
+{
+"city": "Langon",
+"pop": 7674,
+"dep": "33"
+},
+{
+"city": "Bain-de-Bretagne",
+"pop": 7674,
+"dep": "35"
+},
+{
+"city": "Mimizan",
+"pop": 7673,
+"dep": "40"
+},
+{
+"city": "Villars",
+"pop": 7664,
+"dep": "42"
+},
+{
+"city": "L'Aigle",
+"pop": 7663,
+"dep": "61"
+},
+{
+"city": "Bourg-Saint-Andéol",
+"pop": 7661,
+"dep": "07"
+},
+{
+"city": "Biguglia",
+"pop": 7642,
+"dep": "2B"
+},
+{
+"city": "Hasparren",
+"pop": 7626,
+"dep": "64"
+},
+{
+"city": "Tullins",
+"pop": 7624,
+"dep": "38"
+},
+{
+"city": "Saint-Prix",
+"pop": 7612,
+"dep": "95"
+},
+{
+"city": "Déols",
+"pop": 7600,
+"dep": "36"
+},
+{
+"city": "Saint-Maixent-l'École",
+"pop": 7595,
+"dep": "79"
+},
+{
+"city": "Loireauxence",
+"pop": 7587,
+"dep": "44"
+},
+{
+"city": "Parentis-en-Born",
+"pop": 7586,
+"dep": "40"
+},
+{
+"city": "Auxonne",
+"pop": 7581,
+"dep": "21"
+},
+{
+"city": "Gérardmer",
+"pop": 7581,
+"dep": "88"
+},
+{
+"city": "Saint-Péray",
+"pop": 7580,
+"dep": "07"
+},
+{
+"city": "Sausset-les-Pins",
+"pop": 7574,
+"dep": "13"
+},
+{
+"city": "Lesneven",
+"pop": 7566,
+"dep": "29"
+},
+{
+"city": "Wissembourg",
+"pop": 7566,
+"dep": "67"
+},
+{
+"city": "Rosporden",
+"pop": 7550,
+"dep": "29"
+},
+{
+"city": "Faverges-Seythenex",
+"pop": 7545,
+"dep": "74"
+},
+{
+"city": "Saint-Apollinaire",
+"pop": 7544,
+"dep": "21"
+},
+{
+"city": "Melesse",
+"pop": 7541,
+"dep": "35"
+},
+{
+"city": "Saint-Yrieix-sur-Charente",
+"pop": 7539,
+"dep": "16"
+},
+{
+"city": "Sucé-sur-Erdre",
+"pop": 7539,
+"dep": "44"
+},
+{
+"city": "Châteaubourg",
+"pop": 7533,
+"dep": "35"
+},
+{
+"city": "Jaunay-Marigny",
+"pop": 7528,
+"dep": "86"
+},
+{
+"city": "Saint-Jean-de-Maurienne",
+"pop": 7524,
+"dep": "73"
+},
+{
+"city": "Céret",
+"pop": 7521,
+"dep": "66"
+},
+{
+"city": "Villard-Bonnot",
+"pop": 7509,
+"dep": "38"
+},
+{
+"city": "Crozon",
+"pop": 7499,
+"dep": "29"
+},
+{
+"city": "Huningue",
+"pop": 7487,
+"dep": "68"
+},
+{
+"city": "Saint-Berthevin",
+"pop": 7479,
+"dep": "53"
+},
+{
+"city": "Saint-Germain-lès-Corbeil",
+"pop": 7469,
+"dep": "91"
+},
+{
+"city": "Pordic",
+"pop": 7454,
+"dep": "22"
+},
+{
+"city": "Clisson",
+"pop": 7452,
+"dep": "44"
+},
+{
+"city": "Toulouges",
+"pop": 7450,
+"dep": "66"
+},
+{
+"city": "Fabrègues",
+"pop": 7447,
+"dep": "34"
+},
+{
+"city": "Rethel",
+"pop": 7444,
+"dep": "08"
+},
+{
+"city": "Saujon",
+"pop": 7440,
+"dep": "17"
+},
+{
+"city": "Chaumes-en-Retz",
+"pop": 7440,
+"dep": "44"
+},
+{
+"city": "Saint-Didier-au-Mont-d'Or",
+"pop": 7435,
+"dep": "69"
+},
+{
+"city": "Langres",
+"pop": 7421,
+"dep": "52"
+},
+{
+"city": "Soisy-sur-Seine",
+"pop": 7418,
+"dep": "91"
+},
+{
+"city": "Yssingeaux",
+"pop": 7415,
+"dep": "43"
+},
+{
+"city": "Carhaix-Plouguer",
+"pop": 7412,
+"dep": "29"
+},
+{
+"city": "Lagnieu",
+"pop": 7411,
+"dep": "01"
+},
+{
+"city": "Ruelle-sur-Touvre",
+"pop": 7408,
+"dep": "16"
+},
+{
+"city": "Remiremont",
+"pop": 7388,
+"dep": "88"
+},
+{
+"city": "Gières",
+"pop": 7376,
+"dep": "38"
+},
+{
+"city": "Saint-Benoît",
+"pop": 7375,
+"dep": "86"
+},
+{
+"city": "Lisses",
+"pop": 7373,
+"dep": "91"
+},
+{
+"city": "Trélissac",
+"pop": 7372,
+"dep": "24"
+},
+{
+"city": "Cournonterral",
+"pop": 7359,
+"dep": "34"
+},
+{
+"city": "Saint-Nicolas-de-Port",
+"pop": 7359,
+"dep": "54"
+},
+{
+"city": "Audun-le-Tiche",
+"pop": 7356,
+"dep": "57"
+},
+{
+"city": "Guipry-Messac",
+"pop": 7354,
+"dep": "35"
+},
+{
+"city": "Fresnes-sur-Escaut",
+"pop": 7354,
+"dep": "59"
+},
+{
+"city": "Digoin",
+"pop": 7353,
+"dep": "71"
+},
+{
+"city": "Pontcharra",
+"pop": 7350,
+"dep": "38"
+},
+{
+"city": "Paimpol",
+"pop": 7341,
+"dep": "22"
+},
+{
+"city": "Lanton",
+"pop": 7337,
+"dep": "33"
+},
+{
+"city": "Perros-Guirec",
+"pop": 7336,
+"dep": "22"
+},
+{
+"city": "Villemoisson-sur-Orge",
+"pop": 7332,
+"dep": "91"
+},
+{
+"city": "Barlin",
+"pop": 7331,
+"dep": "62"
+},
+{
+"city": "Courtry",
+"pop": 7330,
+"dep": "77"
+},
+{
+"city": "Rosny-sur-Seine",
+"pop": 7328,
+"dep": "78"
+},
+{
+"city": "Gournay-sur-Marne",
+"pop": 7320,
+"dep": "93"
+},
+{
+"city": "Moyeuvre-Grande",
+"pop": 7311,
+"dep": "57"
+},
+{
+"city": "Courdimanche",
+"pop": 7311,
+"dep": "95"
+},
+{
+"city": "Saint-Christol-lez-Alès",
+"pop": 7310,
+"dep": "30"
+},
+{
+"city": "Nanteuil-lès-Meaux",
+"pop": 7308,
+"dep": "77"
+},
+{
+"city": "Ensisheim",
+"pop": 7306,
+"dep": "68"
+},
+{
+"city": "Roquefort-les-Pins",
+"pop": 7292,
+"dep": "06"
+},
+{
+"city": "Le Pian-Médoc",
+"pop": 7292,
+"dep": "33"
+},
+{
+"city": "Vizille",
+"pop": 7292,
+"dep": "38"
+},
+{
+"city": "La Ferté-Saint-Aubin",
+"pop": 7284,
+"dep": "45"
+},
+{
+"city": "Montoir-de-Bretagne",
+"pop": 7282,
+"dep": "44"
+},
+{
+"city": "Le Mesnil-Saint-Denis",
+"pop": 7276,
+"dep": "78"
+},
+{
+"city": "Bourg-Saint-Maurice",
+"pop": 7270,
+"dep": "73"
+},
+{
+"city": "Waziers",
+"pop": 7266,
+"dep": "59"
+},
+{
+"city": "La Gaude",
+"pop": 7265,
+"dep": "06"
+},
+{
+"city": "Saint-Pée-sur-Nivelle",
+"pop": 7264,
+"dep": "64"
+},
+{
+"city": "Vendargues",
+"pop": 7262,
+"dep": "34"
+},
+{
+"city": "Divatte-sur-Loire",
+"pop": 7252,
+"dep": "44"
+},
+{
+"city": "Orgeval",
+"pop": 7252,
+"dep": "78"
+},
+{
+"city": "Lodève",
+"pop": 7251,
+"dep": "34"
+},
+{
+"city": "Colombelles",
+"pop": 7243,
+"dep": "14"
+},
+{
+"city": "Mably",
+"pop": 7233,
+"dep": "42"
+},
+{
+"city": "Herbignac",
+"pop": 7224,
+"dep": "44"
+},
+{
+"city": "Chauray",
+"pop": 7221,
+"dep": "79"
+},
+{
+"city": "Caudan",
+"pop": 7206,
+"dep": "56"
+},
+{
+"city": "Kervignac",
+"pop": 7204,
+"dep": "56"
+},
+{
+"city": "Templeuve-en-Pévèle",
+"pop": 7202,
+"dep": "59"
+},
+{
+"city": "Écouen",
+"pop": 7202,
+"dep": "95"
+},
+{
+"city": "Sainte-Pazanne",
+"pop": 7201,
+"dep": "44"
+},
+{
+"city": "Verneuil d'Avre et d'Iton",
+"pop": 7193,
+"dep": "27"
+},
+{
+"city": "Aubigny-Les Clouzeaux",
+"pop": 7191,
+"dep": "85"
+},
+{
+"city": "Labenne",
+"pop": 7183,
+"dep": "40"
+},
+{
+"city": "Montauroux",
+"pop": 7183,
+"dep": "83"
+},
+{
+"city": "Pleurtuit",
+"pop": 7167,
+"dep": "35"
+},
+{
+"city": "Égly",
+"pop": 7166,
+"dep": "91"
+},
+{
+"city": "Saint-Ismier",
+"pop": 7165,
+"dep": "38"
+},
+{
+"city": "Eckbolsheim",
+"pop": 7157,
+"dep": "67"
+},
+{
+"city": "Ugine",
+"pop": 7154,
+"dep": "73"
+},
+{
+"city": "Wissous",
+"pop": 7151,
+"dep": "91"
+},
+{
+"city": "Trégunc",
+"pop": 7148,
+"dep": "29"
+},
+{
+"city": "Balaruc-les-Bains",
+"pop": 7139,
+"dep": "34"
+},
+{
+"city": "La Talaudière",
+"pop": 7133,
+"dep": "42"
+},
+{
+"city": "Eyguières",
+"pop": 7119,
+"dep": "13"
+},
+{
+"city": "Bagnères-de-Bigorre",
+"pop": 7114,
+"dep": "65"
+},
+{
+"city": "Guingamp",
+"pop": 7111,
+"dep": "22"
+},
+{
+"city": "Viriat",
+"pop": 7102,
+"dep": "01"
+},
+{
+"city": "Saint-Pierre-en-Auge",
+"pop": 7100,
+"dep": "14"
+},
+{
+"city": "Pont-Saint-Martin",
+"pop": 7093,
+"dep": "44"
+},
+{
+"city": "Péronne",
+"pop": 7090,
+"dep": "80"
+},
+{
+"city": "Auby",
+"pop": 7083,
+"dep": "59"
+},
+{
+"city": "Aulnoy-lez-Valenciennes",
+"pop": 7080,
+"dep": "59"
+},
+{
+"city": "Villemandeur",
+"pop": 7078,
+"dep": "45"
+},
+{
+"city": "Notre-Dame-de-Bondeville",
+"pop": 7071,
+"dep": "76"
+},
+{
+"city": "Grandchamp-des-Fontaines",
+"pop": 7062,
+"dep": "44"
+},
+{
+"city": "Leforest",
+"pop": 7060,
+"dep": "62"
+},
+{
+"city": "Barr",
+"pop": 7057,
+"dep": "67"
+},
+{
+"city": "Brech",
+"pop": 7052,
+"dep": "56"
+},
+{
+"city": "Manduel",
+"pop": 7044,
+"dep": "30"
+},
+{
+"city": "Binic-Étables-sur-Mer",
+"pop": 7041,
+"dep": "22"
+},
+{
+"city": "Jurançon",
+"pop": 7040,
+"dep": "64"
+},
+{
+"city": "Épône",
+"pop": 7031,
+"dep": "78"
+},
+{
+"city": "Uckange",
+"pop": 7021,
+"dep": "57"
+},
+{
+"city": "Sathonay-Camp",
+"pop": 7019,
+"dep": "69"
+},
+{
+"city": "Trévoux",
+"pop": 7013,
+"dep": "01"
+},
+{
+"city": "Saint-André-des-Eaux",
+"pop": 7013,
+"dep": "44"
+},
+{
+"city": "Soultz-Haut-Rhin",
+"pop": 7012,
+"dep": "68"
+},
+{
+"city": "Chauvigny",
+"pop": 7007,
+"dep": "86"
+},
+{
+"city": "Sainte-Adresse",
+"pop": 7004,
+"dep": "76"
+},
+{
+"city": "Castelnau-d'Estrétefonds",
+"pop": 7003,
+"dep": "31"
+},
+{
+"city": "Saint-Rambert-d'Albon",
+"pop": 7001,
+"dep": "26"
+},
+{
+"city": "Nérac",
+"pop": 6992,
+"dep": "47"
+},
+{
+"city": "Marsillargues",
+"pop": 6988,
+"dep": "34"
+},
+{
+"city": "Étréchy",
+"pop": 6986,
+"dep": "91"
+},
+{
+"city": "Saint-Bonnet-de-Mure",
+"pop": 6984,
+"dep": "69"
+},
+{
+"city": "Bailly-Romainvilliers",
+"pop": 6980,
+"dep": "77"
+},
+{
+"city": "Bétheny",
+"pop": 6975,
+"dep": "51"
+},
+{
+"city": "Valognes",
+"pop": 6969,
+"dep": "50"
+},
+{
+"city": "Fontaines-sur-Saône",
+"pop": 6957,
+"dep": "69"
+},
+{
+"city": "Cognin",
+"pop": 6954,
+"dep": "73"
+},
+{
+"city": "Morteau",
+"pop": 6953,
+"dep": "25"
+},
+{
+"city": "Luisant",
+"pop": 6945,
+"dep": "28"
+},
+{
+"city": "Houdain",
+"pop": 6945,
+"dep": "62"
+},
+{
+"city": "Saint-Pol-de-Léon",
+"pop": 6941,
+"dep": "29"
+},
+{
+"city": "Plédran",
+"pop": 6933,
+"dep": "22"
+},
+{
+"city": "Bourbourg",
+"pop": 6931,
+"dep": "59"
+},
+{
+"city": "Sénas",
+"pop": 6925,
+"dep": "13"
+},
+{
+"city": "Escalquens",
+"pop": 6924,
+"dep": "31"
+},
+{
+"city": "Jacou",
+"pop": 6924,
+"dep": "34"
+},
+{
+"city": "Lucciana",
+"pop": 6923,
+"dep": "2B"
+},
+{
+"city": "Lésigny",
+"pop": 6923,
+"dep": "77"
+},
+{
+"city": "Changé",
+"pop": 6911,
+"dep": "72"
+},
+{
+"city": "Cadaujac",
+"pop": 6909,
+"dep": "33"
+},
+{
+"city": "Trans-en-Provence",
+"pop": 6905,
+"dep": "83"
+},
+{
+"city": "Beaufort-en-Anjou",
+"pop": 6901,
+"dep": "49"
+},
+{
+"city": "Surgères",
+"pop": 6897,
+"dep": "17"
+},
+{
+"city": "Montluel",
+"pop": 6895,
+"dep": "01"
+},
+{
+"city": "Saint-Maurice-l'Exil",
+"pop": 6889,
+"dep": "38"
+},
+{
+"city": "Castries",
+"pop": 6883,
+"dep": "34"
+},
+{
+"city": "Acigné",
+"pop": 6874,
+"dep": "35"
+},
+{
+"city": "Carnoux-en-Provence",
+"pop": 6873,
+"dep": "13"
+},
+{
+"city": "Veigné",
+"pop": 6865,
+"dep": "37"
+},
+{
+"city": "Auvers-sur-Oise",
+"pop": 6863,
+"dep": "95"
+},
+{
+"city": "Le Controis-en-Sologne",
+"pop": 6860,
+"dep": "41"
+},
+{
+"city": "Noyelles-sous-Lens",
+"pop": 6854,
+"dep": "62"
+},
+{
+"city": "Lutterbach",
+"pop": 6851,
+"dep": "68"
+},
+{
+"city": "Essarts-en-Bocage",
+"pop": 6851,
+"dep": "85"
+},
+{
+"city": "Les Abrets en Dauphiné",
+"pop": 6850,
+"dep": "38"
+},
+{
+"city": "Le Coteau",
+"pop": 6845,
+"dep": "42"
+},
+{
+"city": "Loudun",
+"pop": 6839,
+"dep": "86"
+},
+{
+"city": "Laudun-l'Ardoise",
+"pop": 6835,
+"dep": "30"
+},
+{
+"city": "Domène",
+"pop": 6835,
+"dep": "38"
+},
+{
+"city": "Chabeuil",
+"pop": 6833,
+"dep": "26"
+},
+{
+"city": "Saint-Thibault-des-Vignes",
+"pop": 6831,
+"dep": "77"
+},
+{
+"city": "Les Essarts-le-Roi",
+"pop": 6831,
+"dep": "78"
+},
+{
+"city": "Saint-Yrieix-la-Perche",
+"pop": 6830,
+"dep": "87"
+},
+{
+"city": "Nyons",
+"pop": 6816,
+"dep": "26"
+},
+{
+"city": "Montfort-sur-Meu",
+"pop": 6810,
+"dep": "35"
+},
+{
+"city": "Quesnoy-sur-Deûle",
+"pop": 6805,
+"dep": "59"
+},
+{
+"city": "Caussade",
+"pop": 6803,
+"dep": "82"
+},
+{
+"city": "Loos-en-Gohelle",
+"pop": 6799,
+"dep": "62"
+},
+{
+"city": "Poussan",
+"pop": 6797,
+"dep": "34"
+},
+{
+"city": "Beuvrages",
+"pop": 6796,
+"dep": "59"
+},
+{
+"city": "Douvaine",
+"pop": 6796,
+"dep": "74"
+},
+{
+"city": "Ploeren",
+"pop": 6790,
+"dep": "56"
+},
+{
+"city": "Liancourt",
+"pop": 6785,
+"dep": "60"
+},
+{
+"city": "Saint-Jean-d'Angély",
+"pop": 6784,
+"dep": "17"
+},
+{
+"city": "Brindas",
+"pop": 6775,
+"dep": "69"
+},
+{
+"city": "Divion",
+"pop": 6766,
+"dep": "62"
+},
+{
+"city": "Puilboreau",
+"pop": 6765,
+"dep": "17"
+},
+{
+"city": "Le Cateau-Cambrésis",
+"pop": 6764,
+"dep": "59"
+},
+{
+"city": "Saint-Julien-les-Villas",
+"pop": 6760,
+"dep": "10"
+},
+{
+"city": "Merville",
+"pop": 6760,
+"dep": "31"
+},
+{
+"city": "Cambo-les-Bains",
+"pop": 6760,
+"dep": "64"
+},
+{
+"city": "Plouguerneau",
+"pop": 6755,
+"dep": "29"
+},
+{
+"city": "Moëlan-sur-Mer",
+"pop": 6749,
+"dep": "29"
+},
+{
+"city": "Meyreuil",
+"pop": 6747,
+"dep": "13"
+},
+{
+"city": "Gaillon",
+"pop": 6746,
+"dep": "27"
+},
+{
+"city": "Itteville",
+"pop": 6746,
+"dep": "91"
+},
+{
+"city": "Saint-Alban-Leysse",
+"pop": 6734,
+"dep": "73"
+},
+{
+"city": "Saulx-les-Chartreux",
+"pop": 6733,
+"dep": "91"
+},
+{
+"city": "Neufchâteau",
+"pop": 6732,
+"dep": "88"
+},
+{
+"city": "Saint-Victoret",
+"pop": 6730,
+"dep": "13"
+},
+{
+"city": "Le Péage-de-Roussillon",
+"pop": 6718,
+"dep": "38"
+},
+{
+"city": "Othis",
+"pop": 6717,
+"dep": "77"
+},
+{
+"city": "Feignies",
+"pop": 6703,
+"dep": "59"
+},
+{
+"city": "Vallons-de-l'Erdre",
+"pop": 6692,
+"dep": "44"
+},
+{
+"city": "Vigneux-de-Bretagne",
+"pop": 6692,
+"dep": "44"
+},
+{
+"city": "Inzinzac-Lochrist",
+"pop": 6691,
+"dep": "56"
+},
+{
+"city": "Migennes",
+"pop": 6688,
+"dep": "89"
+},
+{
+"city": "Fronton",
+"pop": 6671,
+"dep": "31"
+},
+{
+"city": "Meung-sur-Loire",
+"pop": 6670,
+"dep": "45"
+},
+{
+"city": "Luxeuil-les-Bains",
+"pop": 6663,
+"dep": "70"
+},
+{
+"city": "Montech",
+"pop": 6663,
+"dep": "82"
+},
+{
+"city": "Cassis",
+"pop": 6661,
+"dep": "13"
+},
+{
+"city": "Chalonnes-sur-Loire",
+"pop": 6659,
+"dep": "49"
+},
+{
+"city": "Thônes",
+"pop": 6654,
+"dep": "74"
+},
+{
+"city": "Châtelaillon-Plage",
+"pop": 6653,
+"dep": "17"
+},
+{
+"city": "Gignac",
+"pop": 6651,
+"dep": "34"
+},
+{
+"city": "Elven",
+"pop": 6651,
+"dep": "56"
+},
+{
+"city": "La Bassée",
+"pop": 6650,
+"dep": "59"
+},
+{
+"city": "Le Lavandou",
+"pop": 6646,
+"dep": "83"
+},
+{
+"city": "Grenay",
+"pop": 6644,
+"dep": "62"
+},
+{
+"city": "Honfleur",
+"pop": 6640,
+"dep": "14"
+},
+{
+"city": "Gigean",
+"pop": 6639,
+"dep": "34"
+},
+{
+"city": "Saint-Pierre-d'Oléron",
+"pop": 6633,
+"dep": "17"
+},
+{
+"city": "Laneuveville-devant-Nancy",
+"pop": 6630,
+"dep": "54"
+},
+{
+"city": "Lentilly",
+"pop": 6623,
+"dep": "69"
+},
+{
+"city": "Sury-le-Comtal",
+"pop": 6621,
+"dep": "42"
+},
+{
+"city": "Canohès",
+"pop": 6616,
+"dep": "66"
+},
+{
+"city": "Loriol-sur-Drôme",
+"pop": 6614,
+"dep": "26"
+},
+{
+"city": "La Penne-sur-Huveaune",
+"pop": 6605,
+"dep": "13"
+},
+{
+"city": "Montauban-de-Bretagne",
+"pop": 6597,
+"dep": "35"
+},
+{
+"city": "Bouffémont",
+"pop": 6593,
+"dep": "95"
+},
+{
+"city": "Ceyrat",
+"pop": 6592,
+"dep": "63"
+},
+{
+"city": "Chasse-sur-Rhône",
+"pop": 6588,
+"dep": "38"
+},
+{
+"city": "Furiani",
+"pop": 6585,
+"dep": "2B"
+},
+{
+"city": "Labarthe-sur-Lèze",
+"pop": 6585,
+"dep": "31"
+},
+{
+"city": "Héric",
+"pop": 6585,
+"dep": "44"
+},
+{
+"city": "Labruguière",
+"pop": 6584,
+"dep": "81"
+},
+{
+"city": "Bouchemaine",
+"pop": 6580,
+"dep": "49"
+},
+{
+"city": "Gémenos",
+"pop": 6579,
+"dep": "13"
+},
+{
+"city": "Longuenée-en-Anjou",
+"pop": 6571,
+"dep": "49"
+},
+{
+"city": "Thoiry",
+"pop": 6569,
+"dep": "01"
+},
+{
+"city": "Longué-Jumelles",
+"pop": 6564,
+"dep": "49"
+},
+{
+"city": "Saint-Juéry",
+"pop": 6564,
+"dep": "81"
+},
+{
+"city": "Saint-Jean-Bonnefonds",
+"pop": 6563,
+"dep": "42"
+},
+{
+"city": "Le Mené",
+"pop": 6556,
+"dep": "22"
+},
+{
+"city": "Champigneulles",
+"pop": 6551,
+"dep": "54"
+},
+{
+"city": "Rives",
+"pop": 6549,
+"dep": "38"
+},
+{
+"city": "La Bouilladisse",
+"pop": 6547,
+"dep": "13"
+},
+{
+"city": "Sainte-Livrade-sur-Lot",
+"pop": 6541,
+"dep": "47"
+},
+{
+"city": "Eaunes",
+"pop": 6539,
+"dep": "31"
+},
+{
+"city": "La Chevrolière",
+"pop": 6539,
+"dep": "44"
+},
+{
+"city": "Marange-Silvange",
+"pop": 6539,
+"dep": "57"
+},
+{
+"city": "L'Arbresle",
+"pop": 6537,
+"dep": "69"
+},
+{
+"city": "Saint-Alban",
+"pop": 6534,
+"dep": "31"
+},
+{
+"city": "Cormontreuil",
+"pop": 6534,
+"dep": "51"
+},
+{
+"city": "La Mulatière",
+"pop": 6534,
+"dep": "69"
+},
+{
+"city": "Ondres",
+"pop": 6533,
+"dep": "40"
+},
+{
+"city": "Bon-Encontre",
+"pop": 6530,
+"dep": "47"
+},
+{
+"city": "Lezoux",
+"pop": 6528,
+"dep": "63"
+},
+{
+"city": "Gueugnon",
+"pop": 6528,
+"dep": "71"
+},
+{
+"city": "Brioude",
+"pop": 6527,
+"dep": "43"
+},
+{
+"city": "Estaires",
+"pop": 6525,
+"dep": "59"
+},
+{
+"city": "Neuves-Maisons",
+"pop": 6524,
+"dep": "54"
+},
+{
+"city": "Chatuzange-le-Goubet",
+"pop": 6523,
+"dep": "26"
+},
+{
+"city": "Ploudalmézeau",
+"pop": 6522,
+"dep": "29"
+},
+{
+"city": "Ambert",
+"pop": 6517,
+"dep": "63"
+},
+{
+"city": "Limours",
+"pop": 6517,
+"dep": "91"
+},
+{
+"city": "Marignier",
+"pop": 6507,
+"dep": "74"
+},
+{
+"city": "La Montagne",
+"pop": 6505,
+"dep": "44"
+},
+{
+"city": "Changé",
+"pop": 6502,
+"dep": "53"
+},
+{
+"city": "Gouesnou",
+"pop": 6501,
+"dep": "29"
+},
+{
+"city": "Eu",
+"pop": 6499,
+"dep": "76"
+},
+{
+"city": "Champagne-sur-Seine",
+"pop": 6497,
+"dep": "77"
+},
+{
+"city": "Calvisson",
+"pop": 6486,
+"dep": "30"
+},
+{
+"city": "Arès",
+"pop": 6482,
+"dep": "33"
+},
+{
+"city": "Longpont-sur-Orge",
+"pop": 6482,
+"dep": "91"
+},
+{
+"city": "Villers-Saint-Paul",
+"pop": 6480,
+"dep": "60"
+},
+{
+"city": "Le Perray-en-Yvelines",
+"pop": 6480,
+"dep": "78"
+},
+{
+"city": "Saint-Pathus",
+"pop": 6479,
+"dep": "77"
+},
+{
+"city": "Condom",
+"pop": 6473,
+"dep": "32"
+},
+{
+"city": "Grézieu-la-Varenne",
+"pop": 6472,
+"dep": "69"
+},
+{
+"city": "Vezin-le-Coquet",
+"pop": 6471,
+"dep": "35"
+},
+{
+"city": "Saint-Priest-en-Jarez",
+"pop": 6471,
+"dep": "42"
+},
+{
+"city": "Cuincy",
+"pop": 6467,
+"dep": "59"
+},
+{
+"city": "Saint-Florent-sur-Cher",
+"pop": 6463,
+"dep": "18"
+},
+{
+"city": "Entrelacs",
+"pop": 6461,
+"dep": "73"
+},
+{
+"city": "Saint-Laurent-Blangy",
+"pop": 6459,
+"dep": "62"
+},
+{
+"city": "Plonéour-Lanvern",
+"pop": 6452,
+"dep": "29"
+},
+{
+"city": "Sciez",
+"pop": 6447,
+"dep": "74"
+},
+{
+"city": "Louhans-Châteaurenaud",
+"pop": 6446,
+"dep": "71"
+},
+{
+"city": "Péronnas",
+"pop": 6444,
+"dep": "01"
+},
+{
+"city": "Frouard",
+"pop": 6444,
+"dep": "54"
+},
+{
+"city": "Bonsecours",
+"pop": 6442,
+"dep": "76"
+},
+{
+"city": "Saint-André-de-Sangonis",
+"pop": 6427,
+"dep": "34"
+},
+{
+"city": "Courthézon",
+"pop": 6426,
+"dep": "84"
+},
+{
+"city": "La Tronche",
+"pop": 6424,
+"dep": "38"
+},
+{
+"city": "Auneau-Bleury-Saint-Symphorien",
+"pop": 6419,
+"dep": "28"
+},
+{
+"city": "Embrun",
+"pop": 6412,
+"dep": "05"
+},
+{
+"city": "Combourg",
+"pop": 6411,
+"dep": "35"
+},
+{
+"city": "Saint-Rémy",
+"pop": 6410,
+"dep": "71"
+},
+{
+"city": "Mûrs-Erigné",
+"pop": 6408,
+"dep": "49"
+},
+{
+"city": "Jœuf",
+"pop": 6392,
+"dep": "54"
+},
+{
+"city": "Saint-Flour",
+"pop": 6391,
+"dep": "15"
+},
+{
+"city": "Bréal-sous-Montfort",
+"pop": 6391,
+"dep": "35"
+},
+{
+"city": "Saint-Jorioz",
+"pop": 6390,
+"dep": "74"
+},
+{
+"city": "Sèvremont",
+"pop": 6385,
+"dep": "85"
+},
+{
+"city": "Magnanville",
+"pop": 6383,
+"dep": "78"
+},
+{
+"city": "Mehun-sur-Yèvre",
+"pop": 6380,
+"dep": "18"
+},
+{
+"city": "Izon",
+"pop": 6374,
+"dep": "33"
+},
+{
+"city": "Baud",
+"pop": 6367,
+"dep": "56"
+},
+{
+"city": "Givet",
+"pop": 6364,
+"dep": "08"
+},
+{
+"city": "Plescop",
+"pop": 6362,
+"dep": "56"
+},
+{
+"city": "Arpajon-sur-Cère",
+"pop": 6361,
+"dep": "15"
+},
+{
+"city": "Ambilly",
+"pop": 6355,
+"dep": "74"
+},
+{
+"city": "Nandy",
+"pop": 6350,
+"dep": "77"
+},
+{
+"city": "Villemur-sur-Tarn",
+"pop": 6345,
+"dep": "31"
+},
+{
+"city": "Bons-en-Chablais",
+"pop": 6343,
+"dep": "74"
+},
+{
+"city": "Le Mesnil-le-Roi",
+"pop": 6332,
+"dep": "78"
+},
+{
+"city": "Saint-Cyr-au-Mont-d'Or",
+"pop": 6327,
+"dep": "69"
+},
+{
+"city": "Dompierre-sur-Mer",
+"pop": 6315,
+"dep": "17"
+},
+{
+"city": "Champagne-au-Mont-d'Or",
+"pop": 6311,
+"dep": "69"
+},
+{
+"city": "Thyez",
+"pop": 6309,
+"dep": "74"
+},
+{
+"city": "Avallon",
+"pop": 6305,
+"dep": "89"
+},
+{
+"city": "Vaugneray",
+"pop": 6304,
+"dep": "69"
+},
+{
+"city": "Pont-de-Chéruy",
+"pop": 6302,
+"dep": "38"
+},
+{
+"city": "Bonchamp-lès-Laval",
+"pop": 6302,
+"dep": "53"
+},
+{
+"city": "Châtel-Guyon",
+"pop": 6299,
+"dep": "63"
+},
+{
+"city": "Milhaud",
+"pop": 6297,
+"dep": "30"
+},
+{
+"city": "Esvres",
+"pop": 6294,
+"dep": "37"
+},
+{
+"city": "Louvroil",
+"pop": 6294,
+"dep": "59"
+},
+{
+"city": "Vouneuil-sous-Biard",
+"pop": 6290,
+"dep": "86"
+},
+{
+"city": "Lallaing",
+"pop": 6287,
+"dep": "59"
+},
+{
+"city": "Mazan",
+"pop": 6285,
+"dep": "84"
+},
+{
+"city": "Migné-Auxances",
+"pop": 6285,
+"dep": "86"
+},
+{
+"city": "Maré",
+"pop": 6284,
+"dep": "988"
+},
+{
+"city": "Mornant",
+"pop": 6282,
+"dep": "69"
+},
+{
+"city": "Belin-Béliet",
+"pop": 6275,
+"dep": "33"
+},
+{
+"city": "Noyal-sur-Vilaine",
+"pop": 6269,
+"dep": "35"
+},
+{
+"city": "Solliès-Toucas",
+"pop": 6269,
+"dep": "83"
+},
+{
+"city": "Châtenoy-le-Royal",
+"pop": 6267,
+"dep": "71"
+},
+{
+"city": "Huahine",
+"pop": 6263,
+"dep": "987"
+},
+{
+"city": "Pluneret",
+"pop": 6262,
+"dep": "56"
+},
+{
+"city": "Saint-Pryvé-Saint-Mesmin",
+"pop": 6256,
+"dep": "45"
+},
+{
+"city": "Wimereux",
+"pop": 6256,
+"dep": "62"
+},
+{
+"city": "Homécourt",
+"pop": 6254,
+"dep": "54"
+},
+{
+"city": "Mer",
+"pop": 6250,
+"dep": "41"
+},
+{
+"city": "Jassans-Riottier",
+"pop": 6247,
+"dep": "01"
+},
+{
+"city": "Fleurance",
+"pop": 6247,
+"dep": "32"
+},
+{
+"city": "Bellevigny",
+"pop": 6240,
+"dep": "85"
+},
+{
+"city": "Saint-Martin-de-Seignanx",
+"pop": 6238,
+"dep": "40"
+},
+{
+"city": "Cuges-les-Pins",
+"pop": 6236,
+"dep": "13"
+},
+{
+"city": "Loches",
+"pop": 6234,
+"dep": "37"
+},
+{
+"city": "Malaunay",
+"pop": 6221,
+"dep": "76"
+},
+{
+"city": "Terrasson-Lavilledieu",
+"pop": 6218,
+"dep": "24"
+},
+{
+"city": "Pont-Évêque",
+"pop": 6213,
+"dep": "38"
+},
+{
+"city": "Aire-sur-l'Adour",
+"pop": 6211,
+"dep": "40"
+},
+{
+"city": "Saint-Marcel",
+"pop": 6211,
+"dep": "71"
+},
+{
+"city": "Guer",
+"pop": 6208,
+"dep": "56"
+},
+{
+"city": "Livarot-Pays-d'Auge",
+"pop": 6207,
+"dep": "14"
+},
+{
+"city": "Bruguières",
+"pop": 6202,
+"dep": "31"
+},
+{
+"city": "Horbourg-Wihr",
+"pop": 6199,
+"dep": "68"
+},
+{
+"city": "Saint-Quentin-Fallavier",
+"pop": 6189,
+"dep": "38"
+},
+{
+"city": "Saint-Symphorien-d'Ozon",
+"pop": 6186,
+"dep": "69"
+},
+{
+"city": "Prades-le-Lez",
+"pop": 6184,
+"dep": "34"
+},
+{
+"city": "Menucourt",
+"pop": 6184,
+"dep": "95"
+},
+{
+"city": "Thue et Mue",
+"pop": 6182,
+"dep": "14"
+},
+{
+"city": "Saint-Genest-Lerpt",
+"pop": 6181,
+"dep": "42"
+},
+{
+"city": "Saint-Marcel-lès-Valence",
+"pop": 6176,
+"dep": "26"
+},
+{
+"city": "Feytiat",
+"pop": 6176,
+"dep": "87"
+},
+{
+"city": "Saint-Mitre-les-Remparts",
+"pop": 6175,
+"dep": "13"
+},
+{
+"city": "Octeville-sur-Mer",
+"pop": 6172,
+"dep": "76"
+},
+{
+"city": "Petite-Rosselle",
+"pop": 6171,
+"dep": "57"
+},
+{
+"city": "Franqueville-Saint-Pierre",
+"pop": 6171,
+"dep": "76"
+},
+{
+"city": "Mallemort",
+"pop": 6166,
+"dep": "13"
+},
+{
+"city": "Behren-lès-Forbach",
+"pop": 6166,
+"dep": "57"
+},
+{
+"city": "Le Blanc",
+"pop": 6164,
+"dep": "36"
+},
+{
+"city": "Aurec-sur-Loire",
+"pop": 6164,
+"dep": "43"
+},
+{
+"city": "Marennes-Hiers-Brouage",
+"pop": 6163,
+"dep": "17"
+},
+{
+"city": "Saint-Denis-lès-Bourg",
+"pop": 6160,
+"dep": "01"
+},
+{
+"city": "Fayence",
+"pop": 6157,
+"dep": "83"
+},
+{
+"city": "Oraison",
+"pop": 6155,
+"dep": "04"
+},
+{
+"city": "Prades",
+"pop": 6148,
+"dep": "66"
+},
+{
+"city": "Jonage",
+"pop": 6144,
+"dep": "69"
+},
+{
+"city": "Dourges",
+"pop": 6139,
+"dep": "62"
+},
+{
+"city": "Vendenheim",
+"pop": 6137,
+"dep": "67"
+},
+{
+"city": "Quint-Fonsegrives",
+"pop": 6133,
+"dep": "31"
+},
+{
+"city": "Palavas-les-Flots",
+"pop": 6133,
+"dep": "34"
+},
+{
+"city": "Le Barcarès",
+"pop": 6109,
+"dep": "66"
+},
+{
+"city": "Blainville-sur-Orne",
+"pop": 6106,
+"dep": "14"
+},
+{
+"city": "Saint-Cannat",
+"pop": 6097,
+"dep": "13"
+},
+{
+"city": "Sainte-Sigolène",
+"pop": 6097,
+"dep": "43"
+},
+{
+"city": "Ostricourt",
+"pop": 6097,
+"dep": "59"
+},
+{
+"city": "Haute-Goulaine",
+"pop": 6095,
+"dep": "44"
+},
+{
+"city": "Pecquencourt",
+"pop": 6092,
+"dep": "59"
+},
+{
+"city": "Fouquières-lès-Lens",
+"pop": 6087,
+"dep": "62"
+},
+{
+"city": "Mutzig",
+"pop": 6087,
+"dep": "67"
+},
+{
+"city": "Pierrefeu-du-Var",
+"pop": 6084,
+"dep": "83"
+},
+{
+"city": "Maule",
+"pop": 6083,
+"dep": "78"
+},
+{
+"city": "Hersin-Coupigny",
+"pop": 6082,
+"dep": "62"
+},
+{
+"city": "Noves",
+"pop": 6080,
+"dep": "13"
+},
+{
+"city": "Mesnils-sur-Iton",
+"pop": 6078,
+"dep": "27"
+},
+{
+"city": "Saint-Martin-le-Vinoux",
+"pop": 6078,
+"dep": "38"
+},
+{
+"city": "Bois-le-Roi",
+"pop": 6072,
+"dep": "77"
+},
+{
+"city": "Esbly",
+"pop": 6072,
+"dep": "77"
+},
+{
+"city": "Bouillargues",
+"pop": 6070,
+"dep": "30"
+},
+{
+"city": "Saint-Jean-de-Boiseau",
+"pop": 6067,
+"dep": "44"
+},
+{
+"city": "Beauvoisin",
+"pop": 6066,
+"dep": "30"
+},
+{
+"city": "Gévezé",
+"pop": 6061,
+"dep": "35"
+},
+{
+"city": "Mondonville",
+"pop": 6060,
+"dep": "31"
+},
+{
+"city": "Vaison-la-Romaine",
+"pop": 6058,
+"dep": "84"
+},
+{
+"city": "Mortagne-sur-Sèvre",
+"pop": 6057,
+"dep": "85"
+},
+{
+"city": "Luc-la-Primaube",
+"pop": 6046,
+"dep": "12"
+},
+{
+"city": "Le Castellet",
+"pop": 6040,
+"dep": "83"
+},
+{
+"city": "Jouars-Pontchartrain",
+"pop": 6039,
+"dep": "78"
+},
+{
+"city": "Pavilly",
+"pop": 6029,
+"dep": "76"
+},
+{
+"city": "Marly-la-Ville",
+"pop": 6022,
+"dep": "95"
+},
+{
+"city": "Trith-Saint-Léger",
+"pop": 6019,
+"dep": "59"
+},
+{
+"city": "Commentry",
+"pop": 6017,
+"dep": "03"
+},
+{
+"city": "Vexin-sur-Epte",
+"pop": 6015,
+"dep": "27"
+},
+{
+"city": "Saint-Girons",
+"pop": 6008,
+"dep": "09"
+},
+{
+"city": "Donzère",
+"pop": 6008,
+"dep": "26"
+},
+{
+"city": "Clapiers",
+"pop": 6006,
+"dep": "34"
+},
+{
+"city": "Saint-Mandrier-sur-Mer",
+"pop": 6000,
+"dep": "83"
+},
+{
+"city": "Noyelles-Godault",
+"pop": 5994,
+"dep": "62"
+},
+{
+"city": "Fontenay-Trésigny",
+"pop": 5994,
+"dep": "77"
+},
+{
+"city": "La Verrière",
+"pop": 5994,
+"dep": "78"
+},
+{
+"city": "Ablon-sur-Seine",
+"pop": 5988,
+"dep": "94"
+},
+{
+"city": "Lavelanet",
+"pop": 5987,
+"dep": "09"
+},
+{
+"city": "Condé-en-Normandie",
+"pop": 5985,
+"dep": "14"
+},
+{
+"city": "Corbie",
+"pop": 5982,
+"dep": "80"
+},
+{
+"city": "Aubignan",
+"pop": 5981,
+"dep": "84"
+},
+{
+"city": "Hombourg-Haut",
+"pop": 5976,
+"dep": "57"
+},
+{
+"city": "Benfeld",
+"pop": 5973,
+"dep": "67"
+},
+{
+"city": "Marnaz",
+"pop": 5964,
+"dep": "74"
+},
+{
+"city": "Naintré",
+"pop": 5964,
+"dep": "86"
+},
+{
+"city": "Roost-Warendin",
+"pop": 5956,
+"dep": "59"
+},
+{
+"city": "Saint-Denis-de-Pile",
+"pop": 5955,
+"dep": "33"
+},
+{
+"city": "Blanzy",
+"pop": 5955,
+"dep": "71"
+},
+{
+"city": "Vias",
+"pop": 5952,
+"dep": "34"
+},
+{
+"city": "Loon-Plage",
+"pop": 5952,
+"dep": "59"
+},
+{
+"city": "Villennes-sur-Seine",
+"pop": 5952,
+"dep": "78"
+},
+{
+"city": "Ciboure",
+"pop": 5951,
+"dep": "64"
+},
+{
+"city": "Quiévrechain",
+"pop": 5949,
+"dep": "59"
+},
+{
+"city": "Sains-en-Gohelle",
+"pop": 5948,
+"dep": "62"
+},
+{
+"city": "Fleury-sur-Orne",
+"pop": 5941,
+"dep": "14"
+},
+{
+"city": "Le Puy-Sainte-Réparade",
+"pop": 5935,
+"dep": "13"
+},
+{
+"city": "Montdidier",
+"pop": 5935,
+"dep": "80"
+},
+{
+"city": "Grand-Champ",
+"pop": 5929,
+"dep": "56"
+},
+{
+"city": "Bellevigne-en-Layon",
+"pop": 5922,
+"dep": "49"
+},
+{
+"city": "Nègrepelisse",
+"pop": 5917,
+"dep": "82"
+},
+{
+"city": "Tain-l'Hermitage",
+"pop": 5915,
+"dep": "26"
+},
+{
+"city": "Fontenilles",
+"pop": 5906,
+"dep": "31"
+},
+{
+"city": "Saint-Pierre-d'Irube",
+"pop": 5900,
+"dep": "64"
+},
+{
+"city": "Saint-André-de-la-Roche",
+"pop": 5896,
+"dep": "06"
+},
+{
+"city": "Bricquebec-en-Cotentin",
+"pop": 5893,
+"dep": "50"
+},
+{
+"city": "Aixe-sur-Vienne",
+"pop": 5890,
+"dep": "87"
+},
+{
+"city": "Raon-l'Étape",
+"pop": 5886,
+"dep": "88"
+},
+{
+"city": "Saintry-sur-Seine",
+"pop": 5882,
+"dep": "91"
+},
+{
+"city": "Saint-Zacharie",
+"pop": 5879,
+"dep": "83"
+},
+{
+"city": "Eschau",
+"pop": 5878,
+"dep": "67"
+},
+{
+"city": "Saint-Arnoult-en-Yvelines",
+"pop": 5875,
+"dep": "78"
+},
+{
+"city": "Grand-Charmont",
+"pop": 5873,
+"dep": "25"
+},
+{
+"city": "Lesparre-Médoc",
+"pop": 5872,
+"dep": "33"
+},
+{
+"city": "Douvrin",
+"pop": 5867,
+"dep": "62"
+},
+{
+"city": "Rabastens",
+"pop": 5867,
+"dep": "81"
+},
+{
+"city": "Montpon-Ménestérol",
+"pop": 5866,
+"dep": "24"
+},
+{
+"city": "Riantec",
+"pop": 5865,
+"dep": "56"
+},
+{
+"city": "La Wantzenau",
+"pop": 5864,
+"dep": "67"
+},
+{
+"city": "Gond-Pontouvre",
+"pop": 5862,
+"dep": "16"
+},
+{
+"city": "Oberhausbergen",
+"pop": 5857,
+"dep": "67"
+},
+{
+"city": "Le Poinçonnet",
+"pop": 5855,
+"dep": "36"
+},
+{
+"city": "Seloncourt",
+"pop": 5854,
+"dep": "25"
+},
+{
+"city": "Port-la-Nouvelle",
+"pop": 5852,
+"dep": "11"
+},
+{
+"city": "Fismes",
+"pop": 5850,
+"dep": "51"
+},
+{
+"city": "Chambourcy",
+"pop": 5847,
+"dep": "78"
+},
+{
+"city": "Boé",
+"pop": 5846,
+"dep": "47"
+},
+{
+"city": "Ludres",
+"pop": 5843,
+"dep": "54"
+},
+{
+"city": "Saint-Martin-lez-Tatinghem",
+"pop": 5843,
+"dep": "62"
+},
+{
+"city": "Ventabren",
+"pop": 5839,
+"dep": "13"
+},
+{
+"city": "Bessan",
+"pop": 5838,
+"dep": "34"
+},
+{
+"city": "Arradon",
+"pop": 5835,
+"dep": "56"
+},
+{
+"city": "Garéoult",
+"pop": 5835,
+"dep": "83"
+},
+{
+"city": "Kembs",
+"pop": 5834,
+"dep": "68"
+},
+{
+"city": "Roye",
+"pop": 5833,
+"dep": "80"
+},
+{
+"city": "Cessy",
+"pop": 5832,
+"dep": "01"
+},
+{
+"city": "Villabé",
+"pop": 5830,
+"dep": "91"
+},
+{
+"city": "Dol-de-Bretagne",
+"pop": 5829,
+"dep": "35"
+},
+{
+"city": "Saint-Galmier",
+"pop": 5829,
+"dep": "42"
+},
+{
+"city": "Sillingy",
+"pop": 5826,
+"dep": "74"
+},
+{
+"city": "Annezin",
+"pop": 5825,
+"dep": "62"
+},
+{
+"city": "Montmorillon",
+"pop": 5821,
+"dep": "86"
+},
+{
+"city": "Briec",
+"pop": 5816,
+"dep": "29"
+},
+{
+"city": "Buc",
+"pop": 5816,
+"dep": "78"
+},
+{
+"city": "Nieul-sur-Mer",
+"pop": 5811,
+"dep": "17"
+},
+{
+"city": "Lannemezan",
+"pop": 5811,
+"dep": "65"
+},
+{
+"city": "Saint-Just-en-Chaussée",
+"pop": 5810,
+"dep": "60"
+},
+{
+"city": "Mouroux",
+"pop": 5810,
+"dep": "77"
+},
+{
+"city": "Viry",
+"pop": 5809,
+"dep": "74"
+},
+{
+"city": "Le Barp",
+"pop": 5806,
+"dep": "33"
+},
+{
+"city": "Bédarieux",
+"pop": 5804,
+"dep": "34"
+},
+{
+"city": "Algrange",
+"pop": 5802,
+"dep": "57"
+},
+{
+"city": "Roquefort-la-Bédoule",
+"pop": 5798,
+"dep": "13"
+},
+{
+"city": "Sarrians",
+"pop": 5792,
+"dep": "84"
+},
+{
+"city": "Saint-Laurent-de-Mure",
+"pop": 5791,
+"dep": "69"
+},
+{
+"city": "Calvi",
+"pop": 5788,
+"dep": "2B"
+},
+{
+"city": "Vergèze",
+"pop": 5788,
+"dep": "30"
+},
+{
+"city": "Fenouillet",
+"pop": 5784,
+"dep": "31"
+},
+{
+"city": "Simiane-Collongue",
+"pop": 5780,
+"dep": "13"
+},
+{
+"city": "Oye-Plage",
+"pop": 5780,
+"dep": "62"
+},
+{
+"city": "Fegersheim",
+"pop": 5780,
+"dep": "67"
+},
+{
+"city": "Wasselonne",
+"pop": 5780,
+"dep": "67"
+},
+{
+"city": "Magny-en-Vexin",
+"pop": 5779,
+"dep": "95"
+},
+{
+"city": "Le Palais-sur-Vienne",
+"pop": 5775,
+"dep": "87"
+},
+{
+"city": "Peypin",
+"pop": 5771,
+"dep": "13"
+},
+{
+"city": "Erdre-en-Anjou",
+"pop": 5771,
+"dep": "49"
+},
+{
+"city": "Thizy-les-Bourgs",
+"pop": 5771,
+"dep": "69"
+},
+{
+"city": "Saint-Hilaire-du-Harcouët",
+"pop": 5770,
+"dep": "50"
+},
+{
+"city": "Mazé-Milon",
+"pop": 5761,
+"dep": "49"
+},
+{
+"city": "Ensuès-la-Redonne",
+"pop": 5757,
+"dep": "13"
+},
+{
+"city": "Canéjan",
+"pop": 5756,
+"dep": "33"
+},
+{
+"city": "Plouay",
+"pop": 5755,
+"dep": "56"
+},
+{
+"city": "Saint-Gervais-les-Bains",
+"pop": 5755,
+"dep": "74"
+},
+{
+"city": "Melle",
+"pop": 5752,
+"dep": "79"
+},
+{
+"city": "Doullens",
+"pop": 5751,
+"dep": "80"
+},
+{
+"city": "Flines-lez-Raches",
+"pop": 5745,
+"dep": "59"
+},
+{
+"city": "Lacanau",
+"pop": 5739,
+"dep": "33"
+},
+{
+"city": "La Cadière-d'Azur",
+"pop": 5739,
+"dep": "83"
+},
+{
+"city": "Coursan",
+"pop": 5737,
+"dep": "11"
+},
+{
+"city": "Orgères",
+"pop": 5732,
+"dep": "35"
+},
+{
+"city": "Beaucouzé",
+"pop": 5732,
+"dep": "49"
+},
+{
+"city": "Bannalec",
+"pop": 5725,
+"dep": "29"
+},
+{
+"city": "Gournay-en-Bray",
+"pop": 5723,
+"dep": "76"
+},
+{
+"city": "Piolenc",
+"pop": 5718,
+"dep": "84"
+},
+{
+"city": "Revin",
+"pop": 5716,
+"dep": "08"
+},
+{
+"city": "Épernon",
+"pop": 5715,
+"dep": "28"
+},
+{
+"city": "Saint-Michel-Chef-Chef",
+"pop": 5714,
+"dep": "44"
+},
+{
+"city": "Saint-Martin-la-Pallu",
+"pop": 5713,
+"dep": "86"
+},
+{
+"city": "Cugand-la-Bernardière",
+"pop": 5711,
+"dep": "85"
+},
+{
+"city": "Lannilis",
+"pop": 5709,
+"dep": "29"
+},
+{
+"city": "Missillac",
+"pop": 5709,
+"dep": "44"
+},
+{
+"city": "Marolles-en-Hurepoix",
+"pop": 5708,
+"dep": "91"
+},
+{
+"city": "Valdahon",
+"pop": 5705,
+"dep": "25"
+},
+{
+"city": "Aimargues",
+"pop": 5705,
+"dep": "30"
+},
+{
+"city": "Saint-Privat-des-Vieux",
+"pop": 5703,
+"dep": "30"
+},
+{
+"city": "Carry-le-Rouet",
+"pop": 5702,
+"dep": "13"
+},
+{
+"city": "Tournus",
+"pop": 5701,
+"dep": "71"
+},
+{
+"city": "Mondelange",
+"pop": 5699,
+"dep": "57"
+},
+{
+"city": "Montbonnot-Saint-Martin",
+"pop": 5698,
+"dep": "38"
+},
+{
+"city": "Saleilles",
+"pop": 5698,
+"dep": "66"
+},
+{
+"city": "Valdallière",
+"pop": 5696,
+"dep": "14"
+},
+{
+"city": "Marcheprime",
+"pop": 5696,
+"dep": "33"
+},
+{
+"city": "Mourenx",
+"pop": 5695,
+"dep": "64"
+},
+{
+"city": "Ligné",
+"pop": 5693,
+"dep": "44"
+},
+{
+"city": "Altkirch",
+"pop": 5687,
+"dep": "68"
+},
+{
+"city": "Lèves",
+"pop": 5685,
+"dep": "28"
+},
+{
+"city": "Dainville",
+"pop": 5683,
+"dep": "62"
+},
+{
+"city": "L'Isle-d'Espagnac",
+"pop": 5682,
+"dep": "16"
+},
+{
+"city": "Longueau",
+"pop": 5680,
+"dep": "80"
+},
+{
+"city": "Saint-Xandre",
+"pop": 5677,
+"dep": "17"
+},
+{
+"city": "Saint-Georges-d'Orques",
+"pop": 5676,
+"dep": "34"
+},
+{
+"city": "Gan",
+"pop": 5676,
+"dep": "64"
+},
+{
+"city": "Cancale",
+"pop": 5672,
+"dep": "35"
+},
+{
+"city": "Bédarrides",
+"pop": 5671,
+"dep": "84"
+},
+{
+"city": "La Roquette-sur-Siagne",
+"pop": 5669,
+"dep": "06"
+},
+{
+"city": "Pouzauges",
+"pop": 5668,
+"dep": "85"
+},
+{
+"city": "Caumont-sur-Durance",
+"pop": 5667,
+"dep": "84"
+},
+{
+"city": "Sausheim",
+"pop": 5666,
+"dep": "68"
+},
+{
+"city": "La Crèche",
+"pop": 5662,
+"dep": "79"
+},
+{
+"city": "Rocbaron",
+"pop": 5660,
+"dep": "83"
+},
+{
+"city": "Sigean",
+"pop": 5657,
+"dep": "11"
+},
+{
+"city": "Parmain",
+"pop": 5655,
+"dep": "95"
+},
+{
+"city": "Chanverrie",
+"pop": 5653,
+"dep": "85"
+},
+{
+"city": "Montrond-les-Bains",
+"pop": 5652,
+"dep": "42"
+},
+{
+"city": "Santes",
+"pop": 5652,
+"dep": "59"
+},
+{
+"city": "Rives-du-Loir-en-Anjou",
+"pop": 5644,
+"dep": "49"
+},
+{
+"city": "Pourrières",
+"pop": 5642,
+"dep": "83"
+},
+{
+"city": "Montval-sur-Loir",
+"pop": 5641,
+"dep": "72"
+},
+{
+"city": "Sainghin-en-Weppes",
+"pop": 5638,
+"dep": "59"
+},
+{
+"city": "Wallers",
+"pop": 5633,
+"dep": "59"
+},
+{
+"city": "Challes-les-Eaux",
+"pop": 5630,
+"dep": "73"
+},
+{
+"city": "Delle",
+"pop": 5623,
+"dep": "90"
+},
+{
+"city": "La Gorgue",
+"pop": 5616,
+"dep": "59"
+},
+{
+"city": "Rungis",
+"pop": 5611,
+"dep": "94"
+},
+{
+"city": "Gannat",
+"pop": 5610,
+"dep": "03"
+},
+{
+"city": "Sauvian",
+"pop": 5608,
+"dep": "34"
+},
+{
+"city": "Cloyes-les-Trois-Rivières",
+"pop": 5607,
+"dep": "28"
+},
+{
+"city": "La Ville-aux-Dames",
+"pop": 5606,
+"dep": "37"
+},
+{
+"city": "Bohain-en-Vermandois",
+"pop": 5605,
+"dep": "02"
+},
+{
+"city": "Ternay",
+"pop": 5596,
+"dep": "69"
+},
+{
+"city": "Saint-Martin-d'Uriage",
+"pop": 5587,
+"dep": "38"
+},
+{
+"city": "Genay",
+"pop": 5585,
+"dep": "69"
+},
+{
+"city": "Wormhout",
+"pop": 5584,
+"dep": "59"
+},
+{
+"city": "Liverdun",
+"pop": 5580,
+"dep": "54"
+},
+{
+"city": "Ludon-Médoc",
+"pop": 5578,
+"dep": "33"
+},
+{
+"city": "Saint-Gilles",
+"pop": 5576,
+"dep": "35"
+},
+{
+"city": "Bourail",
+"pop": 5575,
+"dep": "988"
+},
+{
+"city": "Carbonne",
+"pop": 5563,
+"dep": "31"
+},
+{
+"city": "Beaurains",
+"pop": 5559,
+"dep": "62"
+},
+{
+"city": "Le Port-Marly",
+"pop": 5559,
+"dep": "78"
+},
+{
+"city": "Viarmes",
+"pop": 5558,
+"dep": "95"
+},
+{
+"city": "Ille-sur-Têt",
+"pop": 5556,
+"dep": "66"
+},
+{
+"city": "Ambazac",
+"pop": 5556,
+"dep": "87"
+},
+{
+"city": "Pollestres",
+"pop": 5548,
+"dep": "66"
+},
+{
+"city": "Quincy-Voisins",
+"pop": 5547,
+"dep": "77"
+},
+{
+"city": "Baisieux",
+"pop": 5545,
+"dep": "59"
+},
+{
+"city": "Chazelles-sur-Lyon",
+"pop": 5543,
+"dep": "42"
+},
+{
+"city": "Nogent-sur-Seine",
+"pop": 5537,
+"dep": "10"
+},
+{
+"city": "Lardy",
+"pop": 5530,
+"dep": "91"
+},
+{
+"city": "Roquemaure",
+"pop": 5529,
+"dep": "30"
+},
+{
+"city": "Aussillon",
+"pop": 5527,
+"dep": "81"
+},
+{
+"city": "Saint-Sébastien-de-Morsent",
+"pop": 5524,
+"dep": "27"
+},
+{
+"city": "Nouzonville",
+"pop": 5523,
+"dep": "08"
+},
+{
+"city": "Saint-Mars-du-Désert",
+"pop": 5523,
+"dep": "44"
+},
+{
+"city": "Coublevie",
+"pop": 5520,
+"dep": "38"
+},
+{
+"city": "Les Achards",
+"pop": 5518,
+"dep": "85"
+},
+{
+"city": "Servian",
+"pop": 5517,
+"dep": "34"
+},
+{
+"city": "La Garnache",
+"pop": 5515,
+"dep": "85"
+},
+{
+"city": "Neuville-de-Poitou",
+"pop": 5513,
+"dep": "86"
+},
+{
+"city": "Penmarch",
+"pop": 5508,
+"dep": "29"
+},
+{
+"city": "Chevreuse",
+"pop": 5502,
+"dep": "78"
+},
+{
+"city": "Ernée",
+"pop": 5499,
+"dep": "53"
+},
+{
+"city": "Grans",
+"pop": 5489,
+"dep": "13"
+},
+{
+"city": "Le Boulou",
+"pop": 5487,
+"dep": "66"
+},
+{
+"city": "Drap",
+"pop": 5484,
+"dep": "06"
+},
+{
+"city": "Nueil-les-Aubiers",
+"pop": 5483,
+"dep": "79"
+},
+{
+"city": "Guînes",
+"pop": 5479,
+"dep": "62"
+},
+{
+"city": "Foulayronnes",
+"pop": 5476,
+"dep": "47"
+},
+{
+"city": "Étoile-sur-Rhône",
+"pop": 5468,
+"dep": "26"
+},
+{
+"city": "La Roque-d'Anthéron",
+"pop": 5459,
+"dep": "13"
+},
+{
+"city": "Rosheim",
+"pop": 5457,
+"dep": "67"
+},
+{
+"city": "Ollainville",
+"pop": 5455,
+"dep": "91"
+},
+{
+"city": "La Ferrière",
+"pop": 5454,
+"dep": "85"
+},
+{
+"city": "Aubigny-sur-Nère",
+"pop": 5451,
+"dep": "18"
+},
+{
+"city": "Noyant-Villages",
+"pop": 5448,
+"dep": "49"
+},
+{
+"city": "Crégy-lès-Meaux",
+"pop": 5446,
+"dep": "77"
+},
+{
+"city": "Arnage",
+"pop": 5445,
+"dep": "72"
+},
+{
+"city": "Châtillon-sur-Seine",
+"pop": 5443,
+"dep": "21"
+},
+{
+"city": "Saint-Memmie",
+"pop": 5441,
+"dep": "51"
+},
+{
+"city": "Fenain",
+"pop": 5441,
+"dep": "59"
+},
+{
+"city": "Saint-Genis-les-Ollières",
+"pop": 5439,
+"dep": "69"
+},
+{
+"city": "Coulogne",
+"pop": 5438,
+"dep": "62"
+},
+{
+"city": "Roques",
+"pop": 5436,
+"dep": "31"
+},
+{
+"city": "Boulay-Moselle",
+"pop": 5434,
+"dep": "57"
+},
+{
+"city": "Marsannay-la-Côte",
+"pop": 5433,
+"dep": "21"
+},
+{
+"city": "Mouguerre",
+"pop": 5428,
+"dep": "64"
+},
+{
+"city": "Wervicq-Sud",
+"pop": 5426,
+"dep": "59"
+},
+{
+"city": "Rousset",
+"pop": 5425,
+"dep": "13"
+},
+{
+"city": "Flers-en-Escrebieux",
+"pop": 5424,
+"dep": "59"
+},
+{
+"city": "Aiffres",
+"pop": 5419,
+"dep": "79"
+},
+{
+"city": "Reichshoffen",
+"pop": 5418,
+"dep": "67"
+},
+{
+"city": "Lacroix-Saint-Ouen",
+"pop": 5415,
+"dep": "60"
+},
+{
+"city": "Le Cendre",
+"pop": 5415,
+"dep": "63"
+},
+{
+"city": "Ploumagoar",
+"pop": 5414,
+"dep": "22"
+},
+{
+"city": "Heillecourt",
+"pop": 5414,
+"dep": "54"
+},
+{
+"city": "Marles-les-Mines",
+"pop": 5411,
+"dep": "62"
+},
+{
+"city": "Peyrolles-en-Provence",
+"pop": 5409,
+"dep": "13"
+},
+{
+"city": "Saint-Pierre-lès-Nemours",
+"pop": 5401,
+"dep": "77"
+},
+{
+"city": "Plouhinec",
+"pop": 5400,
+"dep": "56"
+},
+{
+"city": "Bordères-sur-l'Échez",
+"pop": 5399,
+"dep": "65"
+},
+{
+"city": "Vic-le-Comte",
+"pop": 5396,
+"dep": "63"
+},
+{
+"city": "Le Lion-d'Angers",
+"pop": 5390,
+"dep": "49"
+},
+{
+"city": "Drusenheim",
+"pop": 5388,
+"dep": "67"
+},
+{
+"city": "Charbonnières-les-Bains",
+"pop": 5383,
+"dep": "69"
+},
+{
+"city": "Garons",
+"pop": 5381,
+"dep": "30"
+},
+{
+"city": "Levens",
+"pop": 5377,
+"dep": "06"
+},
+{
+"city": "Cormelles-le-Royal",
+"pop": 5377,
+"dep": "14"
+},
+{
+"city": "Saint-Astier",
+"pop": 5376,
+"dep": "24"
+},
+{
+"city": "Cruseilles",
+"pop": 5376,
+"dep": "74"
+},
+{
+"city": "Calonne-Ricouart",
+"pop": 5369,
+"dep": "62"
+},
+{
+"city": "Gray",
+"pop": 5365,
+"dep": "70"
+},
+{
+"city": "Trèbes",
+"pop": 5361,
+"dep": "11"
+},
+{
+"city": "Reyrieux",
+"pop": 5358,
+"dep": "01"
+},
+{
+"city": "Parigné-l'Évêque",
+"pop": 5358,
+"dep": "72"
+},
+{
+"city": "Bléré",
+"pop": 5352,
+"dep": "37"
+},
+{
+"city": "Commercy",
+"pop": 5350,
+"dep": "55"
+},
+{
+"city": "Chagny",
+"pop": 5350,
+"dep": "71"
+},
+{
+"city": "Mériel",
+"pop": 5347,
+"dep": "95"
+},
+{
+"city": "Bretignolles-sur-Mer",
+"pop": 5344,
+"dep": "85"
+},
+{
+"city": "Erquinghem-Lys",
+"pop": 5341,
+"dep": "59"
+},
+{
+"city": "Idron",
+"pop": 5340,
+"dep": "64"
+},
+{
+"city": "Dechy",
+"pop": 5338,
+"dep": "59"
+},
+{
+"city": "La Balme-de-Sillingy",
+"pop": 5336,
+"dep": "74"
+},
+{
+"city": "Plessé",
+"pop": 5335,
+"dep": "44"
+},
+{
+"city": "Mundolsheim",
+"pop": 5322,
+"dep": "67"
+},
+{
+"city": "Le Pellerin",
+"pop": 5319,
+"dep": "44"
+},
+{
+"city": "Mouy",
+"pop": 5319,
+"dep": "60"
+},
+{
+"city": "Gambsheim",
+"pop": 5312,
+"dep": "67"
+},
+{
+"city": "Audruicq",
+"pop": 5309,
+"dep": "62"
+},
+{
+"city": "Bethoncourt",
+"pop": 5308,
+"dep": "25"
+},
+{
+"city": "Barberaz",
+"pop": 5306,
+"dep": "73"
+},
+{
+"city": "Vindry-sur-Turdine",
+"pop": 5305,
+"dep": "69"
+},
+{
+"city": "Saint-Lyphard",
+"pop": 5304,
+"dep": "44"
+},
+{
+"city": "Tahaa",
+"pop": 5296,
+"dep": "987"
+},
+{
+"city": "Villers-le-Lac",
+"pop": 5292,
+"dep": "25"
+},
+{
+"city": "Tresses",
+"pop": 5290,
+"dep": "33"
+},
+{
+"city": "Valence",
+"pop": 5289,
+"dep": "82"
+},
+{
+"city": "Brebières",
+"pop": 5283,
+"dep": "62"
+},
+{
+"city": "Blotzheim",
+"pop": 5282,
+"dep": "68"
+},
+{
+"city": "Mormant",
+"pop": 5282,
+"dep": "77"
+},
+{
+"city": "Champniers",
+"pop": 5281,
+"dep": "16"
+},
+{
+"city": "Condat-sur-Vienne",
+"pop": 5281,
+"dep": "87"
+},
+{
+"city": "Mouilleron-le-Captif",
+"pop": 5273,
+"dep": "85"
+},
+{
+"city": "Villette-d'Anthon",
+"pop": 5268,
+"dep": "38"
+},
+{
+"city": "Moulins-lès-Metz",
+"pop": 5265,
+"dep": "57"
+},
+{
+"city": "Valleiry",
+"pop": 5264,
+"dep": "74"
+},
+{
+"city": "Cazouls-lès-Béziers",
+"pop": 5261,
+"dep": "34"
+},
+{
+"city": "Florensac",
+"pop": 5254,
+"dep": "34"
+},
+{
+"city": "Châtillon-sur-Chalaronne",
+"pop": 5250,
+"dep": "01"
+},
+{
+"city": "Pont-Sainte-Marie",
+"pop": 5249,
+"dep": "10"
+},
+{
+"city": "Bauvin",
+"pop": 5249,
+"dep": "59"
+},
+{
+"city": "Le Rove",
+"pop": 5246,
+"dep": "13"
+},
+{
+"city": "Mulsanne",
+"pop": 5244,
+"dep": "72"
+},
+{
+"city": "Guémené-Penfao",
+"pop": 5243,
+"dep": "44"
+},
+{
+"city": "Séméac",
+"pop": 5236,
+"dep": "65"
+},
+{
+"city": "Nuits-Saint-Georges",
+"pop": 5235,
+"dep": "21"
+},
+{
+"city": "Mignaloux-Beauvoir",
+"pop": 5229,
+"dep": "86"
+},
+{
+"city": "Laillé",
+"pop": 5225,
+"dep": "35"
+},
+{
+"city": "Farébersviller",
+"pop": 5224,
+"dep": "57"
+},
+{
+"city": "Forcalquier",
+"pop": 5222,
+"dep": "04"
+},
+{
+"city": "Saint-Clément-de-Rivière",
+"pop": 5218,
+"dep": "34"
+},
+{
+"city": "Marquise",
+"pop": 5217,
+"dep": "62"
+},
+{
+"city": "Le Bourget-du-Lac",
+"pop": 5216,
+"dep": "73"
+},
+{
+"city": "Nans-les-Pins",
+"pop": 5215,
+"dep": "83"
+},
+{
+"city": "Surzur",
+"pop": 5211,
+"dep": "56"
+},
+{
+"city": "Vernaison",
+"pop": 5210,
+"dep": "69"
+},
+{
+"city": "Tourves",
+"pop": 5207,
+"dep": "83"
+},
+{
+"city": "Saint-Saturnin-lès-Avignon",
+"pop": 5206,
+"dep": "84"
+},
+{
+"city": "Gorges",
+"pop": 5203,
+"dep": "44"
+},
+{
+"city": "Vaux-sur-Seine",
+"pop": 5202,
+"dep": "78"
+},
+{
+"city": "Jonquières",
+"pop": 5201,
+"dep": "84"
+},
+{
+"city": "Beynost",
+"pop": 5198,
+"dep": "01"
+},
+{
+"city": "Brou-sur-Chantereine",
+"pop": 5196,
+"dep": "77"
+},
+{
+"city": "Pauillac",
+"pop": 5190,
+"dep": "33"
+},
+{
+"city": "Gauchy",
+"pop": 5183,
+"dep": "02"
+},
+{
+"city": "L'Hôpital",
+"pop": 5183,
+"dep": "57"
+},
+{
+"city": "Schweighouse-sur-Moder",
+"pop": 5182,
+"dep": "67"
+},
+{
+"city": "Scaër",
+"pop": 5178,
+"dep": "29"
+},
+{
+"city": "Bassens",
+"pop": 5175,
+"dep": "73"
+},
+{
+"city": "Valdoie",
+"pop": 5175,
+"dep": "90"
+},
+{
+"city": "Coubron",
+"pop": 5175,
+"dep": "93"
+},
+{
+"city": "Villerest",
+"pop": 5172,
+"dep": "42"
+},
+{
+"city": "Loison-sous-Lens",
+"pop": 5169,
+"dep": "62"
+},
+{
+"city": "Seichamps",
+"pop": 5165,
+"dep": "54"
+},
+{
+"city": "Villars-les-Dombes",
+"pop": 5163,
+"dep": "01"
+},
+{
+"city": "L'Étang-la-Ville",
+"pop": 5157,
+"dep": "78"
+},
+{
+"city": "Baume-les-Dames",
+"pop": 5155,
+"dep": "25"
+},
+{
+"city": "Trilport",
+"pop": 5146,
+"dep": "77"
+},
+{
+"city": "Pont-l'Évêque",
+"pop": 5145,
+"dep": "14"
+},
+{
+"city": "Douvres-la-Délivrande",
+"pop": 5143,
+"dep": "14"
+},
+{
+"city": "Le Cannet-des-Maures",
+"pop": 5140,
+"dep": "83"
+},
+{
+"city": "Villeneuve-sur-Yonne",
+"pop": 5135,
+"dep": "89"
+},
+{
+"city": "Longuyon",
+"pop": 5134,
+"dep": "54"
+},
+{
+"city": "Saint-Vit",
+"pop": 5133,
+"dep": "25"
+},
+{
+"city": "Saint-Chéron",
+"pop": 5132,
+"dep": "91"
+},
+{
+"city": "Ferrière-la-Grande",
+"pop": 5131,
+"dep": "59"
+},
+{
+"city": "Locmaria-Plouzané",
+"pop": 5130,
+"dep": "29"
+},
+{
+"city": "Cucq",
+"pop": 5129,
+"dep": "62"
+},
+{
+"city": "Villenoy",
+"pop": 5127,
+"dep": "77"
+},
+{
+"city": "Chavanoz",
+"pop": 5126,
+"dep": "38"
+},
+{
+"city": "Sully-sur-Loire",
+"pop": 5124,
+"dep": "45"
+},
+{
+"city": "Dives-sur-Mer",
+"pop": 5122,
+"dep": "14"
+},
+{
+"city": "Moncoutant-sur-Sèvre",
+"pop": 5121,
+"dep": "79"
+},
+{
+"city": "Villeneuve-en-Retz",
+"pop": 5120,
+"dep": "44"
+},
+{
+"city": "Saint-Marcellin-en-Forez",
+"pop": 5116,
+"dep": "42"
+},
+{
+"city": "Le Val d'Hazey",
+"pop": 5111,
+"dep": "27"
+},
+{
+"city": "Faulquemont",
+"pop": 5109,
+"dep": "57"
+},
+{
+"city": "Château-Arnoux-Saint-Auban",
+"pop": 5107,
+"dep": "04"
+},
+{
+"city": "Aÿ-Champagne",
+"pop": 5103,
+"dep": "51"
+},
+{
+"city": "Val-de-Moder",
+"pop": 5102,
+"dep": "67"
+},
+{
+"city": "Pulnoy",
+"pop": 5099,
+"dep": "54"
+},
+{
+"city": "Genlis",
+"pop": 5093,
+"dep": "21"
+},
+{
+"city": "Billy-Berclau",
+"pop": 5093,
+"dep": "62"
+},
+{
+"city": "Saint-Georges-de-Didonne",
+"pop": 5092,
+"dep": "17"
+},
+{
+"city": "Saint-Pantaléon-de-Larche",
+"pop": 5091,
+"dep": "19"
+},
+{
+"city": "Muzillac",
+"pop": 5089,
+"dep": "56"
+},
+{
+"city": "Maen Roch",
+"pop": 5088,
+"dep": "35"
+},
+{
+"city": "Baden",
+"pop": 5086,
+"dep": "56"
+},
+{
+"city": "Châteaulin",
+"pop": 5085,
+"dep": "29"
+},
+{
+"city": "Ornex",
+"pop": 5082,
+"dep": "01"
+},
+{
+"city": "Giberville",
+"pop": 5077,
+"dep": "14"
+},
+{
+"city": "Habsheim",
+"pop": 5076,
+"dep": "68"
+},
+{
+"city": "Yffiniac",
+"pop": 5074,
+"dep": "22"
+},
+{
+"city": "Sommières",
+"pop": 5073,
+"dep": "30"
+},
+{
+"city": "Villefranche-de-Lauragais",
+"pop": 5072,
+"dep": "31"
+},
+{
+"city": "La Ferté Macé",
+"pop": 5071,
+"dep": "61"
+},
+{
+"city": "Blaye",
+"pop": 5066,
+"dep": "33"
+},
+{
+"city": "Haillicourt",
+"pop": 5064,
+"dep": "62"
+},
+{
+"city": "Bonnières-sur-Seine",
+"pop": 5064,
+"dep": "78"
+},
+{
+"city": "Luynes",
+"pop": 5062,
+"dep": "37"
+},
+{
+"city": "Petite-Forêt",
+"pop": 5054,
+"dep": "59"
+},
+{
+"city": "Laventie",
+"pop": 5044,
+"dep": "62"
+},
+{
+"city": "Saint-Sever",
+"pop": 5043,
+"dep": "40"
+},
+{
+"city": "Bezannes",
+"pop": 5039,
+"dep": "51"
+},
+{
+"city": "Champagne-sur-Oise",
+"pop": 5036,
+"dep": "95"
+},
+{
+"city": "Sainte-Soulle",
+"pop": 5034,
+"dep": "17"
+},
+{
+"city": "La Mézière",
+"pop": 5033,
+"dep": "35"
+},
+{
+"city": "Gruissan",
+"pop": 5032,
+"dep": "11"
+},
+{
+"city": "Hauts de Bienne",
+"pop": 5032,
+"dep": "39"
+},
+{
+"city": "Saint-Étienne-au-Mont",
+"pop": 5029,
+"dep": "62"
+},
+{
+"city": "Pacy-sur-Eure",
+"pop": 5027,
+"dep": "27"
+},
+{
+"city": "Morcenx-la-Nouvelle",
+"pop": 5022,
+"dep": "40"
+},
+{
+"city": "Decazeville",
+"pop": 5020,
+"dep": "12"
+},
+{
+"city": "Allinges",
+"pop": 5019,
+"dep": "74"
+},
+{
+"city": "Saint-James",
+"pop": 5018,
+"dep": "50"
+},
+{
+"city": "Rambervillers",
+"pop": 5018,
+"dep": "88"
+},
+{
+"city": "Plouigneau",
+"pop": 5014,
+"dep": "29"
+},
+{
+"city": "Beaurepaire",
+"pop": 5010,
+"dep": "38"
+},
+{
+"city": "Lestrem",
+"pop": 5009,
+"dep": "62"
+},
+{
+"city": "Villefranche-sur-Mer",
+"pop": 5008,
+"dep": "06"
+},
+{
+"city": "Luzarches",
+"pop": 5008,
+"dep": "95"
+},
+{
+"city": "Taputapuatea",
+"pop": 5007,
+"dep": "987"
+}
+]

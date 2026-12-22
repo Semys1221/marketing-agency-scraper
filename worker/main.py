@@ -1,217 +1,316 @@
+"""Vercel Daemon: Outscraper Google Maps -> Instantly.
+
+Claims jobs from the API, keeps its whole state in Postgres so a restart or a new
+deployment resumes without paying Outscraper twice.
+"""
+import gzip
+import json
+import logging
 import os
 import re
+import signal
 import time
-import logging
-from typing import Any
-from urllib.parse import urlparse
+from pathlib import Path
+
+import psycopg
 import requests
+from outscraper import ApiClient
+from psycopg.types.json import Jsonb
+
+from niches import NICHES
 
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("scraper-worker")
-API_URL = os.environ["API_URL"].rstrip("/")
-WORKER_TOKEN = os.environ["WORKER_TOKEN"]
-OUTSCRAPER_API_KEY = os.getenv("OUTSCRAPER_API_KEY", "")
-INSTANTLY_API_KEY = os.getenv("INSTANTLY_API_KEY", "")
-INSTANTLY_LIST_ID = os.getenv("INSTANTLY_LIST_ID", "b4704c64-52ae-49d6-9e2b-ee854845dd0e")
-TARGET_COUNT = int(os.getenv("TARGET_COUNT", "10000"))
-MIN_EMPLOYEES = int(os.getenv("MIN_EMPLOYEES", "6"))
-BATCH_SIZE = int(os.getenv("INSTANTLY_BATCH_SIZE", "100"))
-POLL_SECONDS = int(os.getenv("POLL_SECONDS", "10"))
-OUTSCRAPER_URL = "https://api.outscraper.com/businesses"
-INSTANTLY_URL = "https://api.instantly.ai/api/v2/leads"
 
-def api_headers():
-    return {"Authorization": f"Bearer {WORKER_TOKEN}", "Content-Type": "application/json"}
+HERE = Path(__file__).resolve().parent
+POLL_SECONDS = int(os.getenv("POLL_SECONDS", "30"))
+BATCH_SIZE = int(os.getenv("QUERIES_PER_TASK", "4"))
+PARALLEL = int(os.getenv("PARALLEL_TASKS", "20"))
+PLACES_PER_QUERY = int(os.getenv("PLACES_PER_QUERY", "100"))
+TASK_TIMEOUT_S = 45 * 60
+MAX_JOB_ERRORS = 10
 
-def api_post(path: str, payload: dict):
-    response = requests.post(f"{API_URL}{path}", json=payload, headers=api_headers(), timeout=45)
+EMAIL_RE = re.compile(r"^[A-Za-z0-9._%+'-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
+JUNK_EMAIL = re.compile(
+    r"(sentry|wixpress|example\.|doctolib|pagesjaunes|noreply|no-reply|@sante\.fr|ameli|\.png|\.jpg|"
+    r"jean\.dupont|@domain|@email\.|u00|godaddy|wordpress)", re.I)
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS scrape_done (query TEXT PRIMARY KEY, ts TIMESTAMPTZ NOT NULL DEFAULT NOW());
+CREATE TABLE IF NOT EXISTS scrape_leads (
+    email TEXT PRIMARY KEY, job_id TEXT NOT NULL, payload JSONB NOT NULL,
+    pushed BOOLEAN NOT NULL DEFAULT FALSE, ts TIMESTAMPTZ NOT NULL DEFAULT NOW());
+CREATE TABLE IF NOT EXISTS scrape_inflight (
+    rid TEXT PRIMARY KEY, job_id TEXT NOT NULL, batch JSONB NOT NULL, ts DOUBLE PRECISION NOT NULL);
+"""
+
+stopping = False
+
+
+def on_sigterm(*_):
+    global stopping
+    stopping = True
+    log.info("SIGTERM received, stopping after the current step")
+
+
+def pause(seconds: float):
+    end = time.time() + seconds
+    while not stopping and time.time() < end:
+        time.sleep(1)
+
+
+def connect():
+    return psycopg.connect(os.environ["DATABASE_URL"], connect_timeout=10, autocommit=True, prepare_threshold=None)
+
+
+def init_state():
+    """Create state tables and seed the queries already paid for by the local run."""
+    with connect() as conn:
+        conn.execute(SCHEMA)
+        seed = HERE / "done_queries.txt.gz"
+        if seed.exists():
+            queries = gzip.decompress(seed.read_bytes()).decode().split("\n")
+            conn.execute("INSERT INTO scrape_done (query) SELECT q FROM unnest(%s::text[]) q WHERE q <> '' "
+                         "ON CONFLICT DO NOTHING", (queries,))
+
+
+def api_claim():
+    response = requests.post(
+        os.environ["API_URL"].rstrip("/") + "/internal/claim",
+        headers={"Authorization": f"Bearer {os.environ['WORKER_TOKEN']}"}, timeout=45)
     response.raise_for_status()
-    return response.json()
+    return response.json().get("job")
 
-def normalize_domain(site: str | None) -> str | None:
-    if not site: return None
-    try:
-        host = urlparse(site if "://" in site else f"https://{site}").netloc.lower()
-        return host.removeprefix("www.") or None
-    except Exception: return None
 
-def first_email(record: dict) -> str | None:
-    candidates = []
-    for key in ("email", "emails", "email_address"):
-        value = record.get(key)
-        if isinstance(value, str): candidates.append(value)
-        elif isinstance(value, list): candidates.extend(value)
-    enrichment = record.get("contacts_n_leads") or record.get("contacts") or {}
-    if isinstance(enrichment, dict):
-        for key in ("emails", "email", "email_addresses"):
-            value = enrichment.get(key)
-            if isinstance(value, str): candidates.append(value)
-            elif isinstance(value, list): candidates.extend(value)
-        for contact in enrichment.get("contacts", []):
-            if isinstance(contact, dict):
-                value = contact.get("email") or contact.get("emails")
-                if isinstance(value, str): candidates.append(value)
-                elif isinstance(value, list): candidates.extend(value)
-    for candidate in candidates:
-        if isinstance(candidate, str):
-            email = candidate.strip().lower()
-            if re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+", email): return email
-    return None
+def build_queries(job: dict, done: set) -> list:
+    """[(term, city, query)] not done yet, best expected yield first."""
+    profile = NICHES.get(job["niche"])
+    terms = profile["terms"] if profile else {t: (None, 1.0) for t in job.get("search_queries") or []}
+    zone = (job.get("geo_scope") or "France").strip()
+    if zone.lower() in ("france", "fr"):
+        cities = json.loads((HERE / "cities.json").read_text())
+    else:
+        cities = [{"city": zone, "pop": 1}]
+    scored = []
+    for c in cities:
+        size = min(c["pop"], 150_000) * (0.5 if "arrondissement" in c["city"] else 1.0)
+        for term, (_, weight) in terms.items():
+            q = f"{term}, {c['city']}, France"
+            if q not in done:
+                scored.append((-(size * weight * weight), term, c["city"], q))
+    scored.sort()
+    return [(term, city, q) for _, term, city, q in scored]
 
-def employee_count(record: dict) -> int | None:
-    sources = [record, record.get("company_insights"), record.get("company")]
-    exact_keys = ("employees", "employee_count", "employees_count", "number_of_employees", "company_size")
-    for source in sources:
-        if not isinstance(source, dict): continue
-        for key in exact_keys:
-            value = source.get(key)
-            if isinstance(value, int): return value
-            if isinstance(value, str):
-                match = re.fullmatch(r"\s*(\d+)\s*", value.replace(",", ""))
-                if match: return int(match.group(1))
-        # For ranges such as "6-10", use the lower bound (conservative qualification).
-        value = source.get("employees_range")
-        if isinstance(value, str):
-            match = re.search(r"(\d+)\s*[-–]", value)
-            if match: return int(match.group(1))
-            match = re.search(r"(\d+)\s*\+", value)
-            if match: return int(match.group(1))
-    return None
 
-def extract_records(payload: Any) -> list[dict]:
-    data = payload.get("data", payload.get("results", [])) if isinstance(payload, dict) else payload
-    if isinstance(data, list):
-        flat = []
-        for item in data:
-            if isinstance(item, list): flat.extend(x for x in item if isinstance(x, dict))
-            elif isinstance(item, dict): flat.append(item)
-        return flat
-    return []
-
-def outscraper_page(query: str, cursor: str | None, geo_scope: str = "FR"):
-    # A country filter covers the whole national dataset; do not seed only major cities.
-    body = {
-        "query": query,
-        "limit": 1000,
-        "cursor": cursor,
-        "include_total": False,
-        "filters": {
-            "country_code": geo_scope,
-            "business_statuses": ["operational"],
-            "business_only": True,
-            "broad_match": True
-        },
-        "enrichments": {
-            "contacts_n_leads": {"contacts_per_company": 3, "emails_per_contact": 2},
-            "company_insights": True
-        }
-    }
-    api_key = os.environ.get("JOB_OUTSCRAPER_API_KEY", OUTSCRAPER_API_KEY)
-    response = requests.post(OUTSCRAPER_URL, json=body,
-        headers={"X-API-KEY": api_key, "Content-Type": "application/json"}, timeout=240)
-    response.raise_for_status()
-    payload = response.json()
-    if isinstance(payload, dict) and payload.get("error"):
-        raise RuntimeError(payload.get("errorMessage") or "Outscraper returned an error")
-    return payload
-
-def next_cursor(payload: Any):
-    if not isinstance(payload, dict): return None
-    return payload.get("cursor") or payload.get("next_cursor") or (payload.get("pagination") or {}).get("next_cursor")
-
-def push_batch(leads: list[dict], list_id: str):
-    if not leads: return 0
-    api_key = os.environ.get("JOB_INSTANTLY_API_KEY", INSTANTLY_API_KEY)
-    response = requests.post(INSTANTLY_URL, json={
-        "list_id": list_id, "leads": leads, "skip_if_in_workspace": True,
-        "verify_leads_on_import": False
-    }, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, timeout=90)
-    response.raise_for_status()
-    result = response.json()
-    return min(len(leads), int(result.get("leads_uploaded", len(leads))))
-
-def make_lead(record: dict, email: str) -> dict:
-    company = record.get("name") or record.get("company_name") or ""
-    site = record.get("site") or record.get("website") or record.get("domain") or ""
-    phone = record.get("phone") or record.get("phone_number") or ""
-    address = record.get("full_address") or record.get("address") or ""
-    city = record.get("city") or record.get("address_city") or ""
-    return {"email": email, "company_name": company[:200], "phone": phone, "website": site,
-        "custom_variables": {"city": city, "address": address, "source": "Outscraper",
-        "employee_count": employee_count(record), "google_rating": record.get("rating"),
-        "google_reviews": record.get("reviews")}}
-
-def process_job(job: dict):
-    job_id = job["id"]
-    list_id = job.get("target_list_id") or INSTANTLY_LIST_ID
-    target = int(job.get("target_count") or TARGET_COUNT)
-    queries = job.get("search_queries") or ["agence marketing digital en France"]
-    query_index = int(job.get("query_index") or 0)
-    cursor = job.get("cursor")
-    scraped = int(job.get("scraped_count") or 0)
-    qualified = int(job.get("qualified_count") or 0)
-    pushed = int(job.get("pushed_count") or 0)
-    skipped = int(job.get("skipped_count") or 0)
-    geo_scope = job.get("geo_scope") or "France"
-    os.environ["JOB_OUTSCRAPER_API_KEY"] = job.get("outscraper_api_key") or OUTSCRAPER_API_KEY
-    os.environ["JOB_INSTANTLY_API_KEY"] = job.get("instantly_api_key") or INSTANTLY_API_KEY
-    buffer: list[dict] = []
-    seen_emails: set[str] = set()
-    log.info("Starting %s: %s target, %s queries, country=%s", job_id, target, len(queries), geo_scope)
-    while pushed < target and query_index < len(queries):
-        query = queries[query_index]
-        scoped_query = query if geo_scope.lower() == "france" else f"{query} in {geo_scope}, France"
-        page = outscraper_page(scoped_query, cursor, "FR")
-        records = extract_records(page)
-        if not records:
-            query_index += 1
-            cursor = None
-            api_post("/internal/progress", {"job_id": job_id, "query_index": query_index, "cursor": None})
+def place_email(place: dict):
+    for i in range(1, 6):
+        email = (place.get(f"email_{i}") or "").strip().lower()
+        if not email:
             continue
-        for record in records:
-            scraped += 1
-            email = first_email(record)
-            count = employee_count(record)
-            if count is None or count < MIN_EMPLOYEES or not email or email in seen_emails:
-                skipped += 1
+        status = place.get(f"email_{i}.emails_validator.status") or place.get(f"email_{i}_status")
+        if status is not None and str(status).upper() not in ("RECEIVING", "VALID"):
+            continue
+        if EMAIL_RE.match(email) and not JUNK_EMAIL.search(email):
+            return email
+    return None
+
+
+def make_lead(job: dict, term: str, city: str, place: dict, email: str) -> dict:
+    variables = {
+        "categorie": place.get("category") or place.get("type") or "",
+        "ville": place.get("city") or city,
+        "code_postal": str(place.get("postal_code") or ""),
+        "source": "outscraper-daemon",
+    }
+    profile = NICHES.get(job["niche"])
+    if profile:
+        variables.update(profile["profiles"][profile["terms"][term][0]])
+    return {"email": email, "company_name": (place.get("name") or "")[:200], "website": place.get("site") or "",
+            "phone": place.get("phone") or "", "custom_variables": variables}
+
+
+def ingest(conn, job: dict, batch: list, data: list):
+    scraped = qualified = 0
+    with conn.transaction():
+        for index, (term, city, query) in enumerate(batch):
+            places = data[index] if index < len(data) else []
+            places = places if isinstance(places, list) else [places]
+            for place in places:
+                if not isinstance(place, dict):
+                    continue
+                scraped += 1
+                email = place_email(place)
+                if not email:
+                    continue
+                cur = conn.execute(
+                    "INSERT INTO scrape_leads (email, job_id, payload) VALUES (%s,%s,%s) ON CONFLICT DO NOTHING",
+                    (email, job["id"], Jsonb(make_lead(job, term, city, place, email))))
+                qualified += cur.rowcount
+            conn.execute("INSERT INTO scrape_done (query) VALUES (%s) ON CONFLICT DO NOTHING", (query,))
+        conn.execute(
+            "UPDATE scrape_jobs SET scraped_count=scraped_count+%s, qualified_count=qualified_count+%s, "
+            "queries_done=queries_done+%s, error_count=0, updated_at=NOW() WHERE id=%s",
+            (scraped, qualified, len(batch), job["id"]))
+    log.info("batch: %s queries, %s places, %s new emails", len(batch), scraped, qualified)
+    return qualified
+
+
+def instantly_add(api_key: str, destination: dict, leads: list) -> int:
+    last = None
+    for attempt in range(4):
+        try:
+            response = requests.post(
+                "https://api.instantly.ai/api/v2/leads/add",
+                json={**destination, "leads": leads, "skip_if_in_workspace": True, "skip_if_in_campaign": True},
+                headers={"Authorization": f"Bearer {api_key}"}, timeout=120)
+            if response.status_code == 429 or response.status_code >= 500:
+                raise RuntimeError(f"Instantly HTTP {response.status_code}")
+            response.raise_for_status()
+            return int(response.json().get("leads_uploaded") or 0)
+        except Exception as exc:
+            last = exc
+            pause(15 * (attempt + 1))
+            if stopping:
+                break
+    raise RuntimeError(f"Instantly push failed: {last}")
+
+
+def pushed_count(conn, job_id: str) -> int:
+    return conn.execute("SELECT pushed_count FROM scrape_jobs WHERE id=%s", (job_id,)).fetchone()[0]
+
+
+def push_pending(conn, job: dict) -> int:
+    """Push waiting leads, never beyond the job target. Returns the number accepted."""
+    campaign = job.get("campaign_id") or NICHES.get(job["niche"], {}).get("campaign_id")
+    destination = {"campaign_id": campaign} if campaign else {"list_id": job["target_list_id"]}
+    total = 0
+    while not stopping:
+        room = job["target_count"] - pushed_count(conn, job["id"])
+        if room <= 0:
+            break
+        rows = conn.execute(
+            "SELECT email, payload FROM scrape_leads WHERE job_id=%s AND NOT pushed ORDER BY ts LIMIT %s",
+            (job["id"], min(room, 1000))).fetchall()
+        if not rows:
+            break
+        uploaded = instantly_add(job["instantly_api_key"], destination, [r[1] for r in rows])
+        with conn.transaction():
+            conn.execute("UPDATE scrape_leads SET pushed=TRUE WHERE email = ANY(%s)", ([r[0] for r in rows],))
+            conn.execute("UPDATE scrape_jobs SET pushed_count=pushed_count+%s, skipped_count=skipped_count+%s, "
+                         "updated_at=NOW() WHERE id=%s", (uploaded, len(rows) - uploaded, job["id"]))
+        total += uploaded
+    return total
+
+
+def finish(conn, job_id: str, status: str, error: str | None = None):
+    conn.execute("UPDATE scrape_jobs SET status=%s, last_error=%s, finished_at=NOW(), updated_at=NOW() WHERE id=%s",
+                 (status, error, job_id))
+    log.info("job %s %s %s", job_id, status, error or "")
+
+
+def process_job(conn, job: dict):
+    client = ApiClient(api_key=job["outscraper_api_key"])
+    done = {r[0] for r in conn.execute("SELECT query FROM scrape_done")}
+    inflight = [[rid, [tuple(j) for j in batch], ts] for rid, batch, ts in
+                conn.execute("SELECT rid, batch, ts FROM scrape_inflight WHERE job_id=%s", (job["id"],)).fetchall()]
+    busy = {j[2] for _, batch, _ in inflight for j in batch}
+    queue = [j for j in build_queries(job, done) if j[2] not in busy]
+    log.info("job %s (%s): %s queries left, %s tasks resumed", job["id"], job["niche"], len(queue), len(inflight))
+    stalled = 0
+    push_pending(conn, job)
+
+    while not stopping:
+        row = conn.execute("SELECT pushed_count, queries_done, target_count, max_queries, status "
+                           "FROM scrape_jobs WHERE id=%s", (job["id"],)).fetchone()
+        pushed, used, target, budget, status = row
+        if status != "running":
+            return
+        reached = pushed >= target
+        left = budget - used - sum(len(batch) for _, batch, _ in inflight)
+        while not reached and not stopping and queue and left > 0 and len(inflight) < PARALLEL:
+            batch = queue[:min(BATCH_SIZE, left)]
+            result = client.google_maps_search(
+                [j[2] for j in batch], limit=PLACES_PER_QUERY, language="fr", region="FR",
+                enrichment=["domains_service", "emails_validator_service"], async_request=True)
+            del queue[:len(batch)]
+            conn.execute("INSERT INTO scrape_inflight VALUES (%s,%s,%s,%s)",
+                         (result["id"], job["id"], Jsonb(batch), time.time()))
+            inflight.append([result["id"], batch, time.time()])
+            left -= len(batch)
+
+        if not inflight:
+            push_pending(conn, job)
+            if stopping:
+                break
+            reason = None
+            if pushed_count(conn, job["id"]) < target:
+                reason = "query budget reached" if used >= budget else "query pool exhausted"
+            finish(conn, job["id"], "completed", reason)
+            return
+
+        pause(20)
+        conn.execute("UPDATE scrape_jobs SET updated_at=NOW() WHERE id=%s", (job["id"],))  # heartbeat
+        for item in list(inflight):
+            if stopping:
+                break
+            rid, batch, submitted = item
+            try:
+                archive = client.get_request_archive(rid) or {}
+            except Exception as exc:
+                log.warning("poll error %s: %s", rid, exc)
                 continue
-            seen_emails.add(email)
-            buffer.append(make_lead(record, email))
-            qualified += 1
-            if len(buffer) >= BATCH_SIZE:
-                pushed += push_batch(buffer, list_id)
-                buffer.clear()
-                api_post("/internal/progress", {"job_id": job_id, "scraped_count": scraped,
-                    "qualified_count": qualified, "pushed_count": pushed, "skipped_count": skipped,
-                    "cursor": cursor, "query_index": query_index})
-                if pushed >= target: break
-        cursor = next_cursor(page)
-        if buffer and (len(records) < 1000 or not cursor or pushed + len(buffer) >= target):
-            pushed += push_batch(buffer[:max(0, target-pushed)], list_id)
-            buffer.clear()
-        if not cursor: query_index += 1
-        api_post("/internal/progress", {"job_id": job_id, "scraped_count": scraped,
-            "qualified_count": qualified, "pushed_count": pushed, "skipped_count": skipped,
-            "cursor": cursor, "query_index": query_index})
-    api_post("/internal/finish", {"job_id": job_id, "status": "completed"})
-    log.info("Completed %s: pushed=%s scraped=%s", job_id, pushed, scraped)
-    os.environ.pop("JOB_OUTSCRAPER_API_KEY", None)
-    os.environ.pop("JOB_INSTANTLY_API_KEY", None)
+            state = archive.get("status")
+            if state == "Success":
+                new = ingest(conn, job, batch, archive.get("data") or [])
+                conn.execute("DELETE FROM scrape_inflight WHERE rid=%s", (rid,))
+                inflight.remove(item)
+                accepted = push_pending(conn, job)
+                stalled = stalled + 1 if new and not accepted and pushed_count(conn, job["id"]) < target else 0
+                if stalled >= 20:
+                    finish(conn, job["id"], "failed", "Instantly accepts nothing (20 batches in a row)")
+                    return
+            elif state not in ("Pending", "In Progress", None) or time.time() - submitted > TASK_TIMEOUT_S:
+                log.warning("task %s status=%s, queries requeued", rid, state)
+                conn.execute("DELETE FROM scrape_inflight WHERE rid=%s", (rid,))
+                inflight.remove(item)
+                queue[:0] = batch
+
+    # Shutting down: hand the job back so the next instance resumes it at once.
+    conn.execute("UPDATE scrape_jobs SET status='queued', updated_at=NOW() WHERE id=%s AND status='running'",
+                 (job["id"],))
+
+
+def run_job(job: dict):
+    try:
+        with connect() as conn:
+            process_job(conn, job)
+    except Exception as exc:
+        log.exception("job %s interrupted", job["id"])
+        with connect() as conn:  # transient errors requeue the job; only repeated ones fail it
+            conn.execute(
+                "UPDATE scrape_jobs SET error_count=error_count+1, last_error=%s, updated_at=NOW(), "
+                "status=CASE WHEN error_count+1 >= %s THEN 'failed' ELSE 'queued' END WHERE id=%s",
+                (str(exc)[:2000], MAX_JOB_ERRORS, job["id"]))
+        pause(60)
+
 
 def main():
+    signal.signal(signal.SIGTERM, on_sigterm)
     log.info("Scraper worker started")
-    while True:
+    ready = False
+    while not stopping:
         try:
-            job = api_post("/internal/claim", {}).get("job")
-            if not job:
-                time.sleep(POLL_SECONDS)
+            if not ready:
+                init_state()
+                ready = True
+            job = api_claim()
+            if job:
+                run_job(job)
                 continue
-            try: process_job(job)
-            except Exception as exc:
-                log.exception("Job %s failed", job.get("id"))
-                api_post("/internal/finish", {"job_id": job["id"], "status": "failed", "last_error": str(exc)[:2000]})
         except Exception:
-            log.exception("Worker loop error")
-            time.sleep(POLL_SECONDS)
+            log.exception("worker loop error")
+        pause(POLL_SECONDS)
 
-if __name__ == "__main__": main()
+
+if __name__ == "__main__":
+    main()

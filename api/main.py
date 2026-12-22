@@ -21,6 +21,7 @@ DATABASE_URL = os.environ.get("DATABASE_URL", "")
 API_TOKEN = os.environ.get("SCRAPER_API_TOKEN", "")
 WORKER_TOKEN = os.environ.get("WORKER_TOKEN", "")
 TARGET_LIST_ID = os.environ.get("INSTANTLY_LIST_ID", "b4704c64-52ae-49d6-9e2b-ee854845dd0e")
+BUILTIN_NICHES = ("paramedical", "coach")
 MAX_ACTIVE_JOBS = int(os.environ.get("MAX_ACTIVE_JOBS", "3"))
 INSTANTLY_API_URL = "https://api.instantly.ai/api/v2"
 
@@ -110,6 +111,10 @@ def init_db():
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS started_at TIMESTAMPTZ")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS finished_at TIMESTAMPTZ")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS engine TEXT NOT NULL DEFAULT 'v1'")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS campaign_id TEXT")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS max_queries INTEGER NOT NULL DEFAULT 100")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS queries_done INTEGER NOT NULL DEFAULT 0")
         conn.execute("CREATE INDEX IF NOT EXISTS scrape_jobs_claim_idx ON scrape_jobs(status, created_at)")
         conn.execute("""CREATE TABLE IF NOT EXISTS scraper_settings (
             setting_key TEXT PRIMARY KEY, encrypted_value TEXT NOT NULL,
@@ -126,9 +131,11 @@ class OptimizeRequest(BaseModel):
 
 class CreateJob(BaseModel):
     target_count: int = Field(default=10000, ge=100, le=10000)
-    target_list_id: str = Field(min_length=10, max_length=100)
+    target_list_id: str = Field(default="", max_length=100)
+    campaign_id: str | None = Field(default=None, min_length=10, max_length=100)
+    max_queries: int = Field(default=100, ge=1, le=10000)  # hard Outscraper budget (~0.16 $/query)
     niche: str = Field(default="agence marketing", min_length=2, max_length=100)
-    search_queries: list[str] = Field(min_length=1, max_length=40)
+    search_queries: list[str] = Field(default_factory=list, max_length=40)
     geo_scope: str = Field(default="France", min_length=2, max_length=150)
 
 def settings_cipher():
@@ -256,18 +263,23 @@ def create_job(payload: CreateJob, authorization: str | None = Header(default=No
     require_api(authorization)
     job_id = str(uuid.uuid4())
     queries = list(dict.fromkeys(q.strip() for q in payload.search_queries if q.strip()))
-    if not queries:
+    builtin = payload.niche in BUILTIN_NICHES  # terms and campaign come from worker/niches.py
+    if not queries and not builtin:
         raise HTTPException(status_code=422, detail="At least one search keyword is required")
+    if not builtin and not payload.campaign_id and len(payload.target_list_id) < 10:
+        raise HTTPException(status_code=422, detail="campaign_id or target_list_id is required")
     with db() as conn:
         conn.execute("SELECT pg_advisory_xact_lock(hashtext('hercule_scraper_job_limit'))")
-        active = conn.execute("SELECT COUNT(*) FROM scrape_jobs WHERE status IN ('queued','running')").fetchone()[0]
+        active = conn.execute("SELECT COUNT(*) FROM scrape_jobs WHERE engine='maps-v2' AND status IN ('queued','running')").fetchone()[0]
         if active >= MAX_ACTIVE_JOBS:
             raise HTTPException(status_code=429, detail=f"Limite atteinte : {MAX_ACTIVE_JOBS} jobs actifs maximum. Attends qu'un job se termine.")
         conn.execute(
             """INSERT INTO scrape_jobs
-               (id, target_count, target_list_id, search_queries, niche, geo_scope)
-               VALUES (%s, %s, %s, %s, %s, %s)""",
-            (job_id, payload.target_count, payload.target_list_id, Jsonb(queries), payload.niche, payload.geo_scope),
+               (id, target_count, target_list_id, search_queries, niche, geo_scope,
+                campaign_id, max_queries, engine)
+               VALUES (%s, %s, %s, %s, %s, %s, %s, %s, 'maps-v2')""",
+            (job_id, payload.target_count, payload.target_list_id, Jsonb(queries), payload.niche, payload.geo_scope,
+             payload.campaign_id, payload.max_queries),
         )
     return {"job_id": job_id, "status": "queued", "target_count": payload.target_count,
             "search_queries": queries, "geo_scope": payload.geo_scope}
@@ -298,10 +310,10 @@ def claim_job(authorization: str | None = Header(default=None)):
         row = conn.execute("""
             SELECT id, target_count, target_list_id, cursor, query_index,
                    scraped_count, qualified_count, pushed_count, skipped_count,
-                   search_queries, niche, geo_scope
+                   search_queries, niche, geo_scope, campaign_id
             FROM scrape_jobs
-            WHERE status = 'queued'
-               OR (status = 'running' AND updated_at < NOW() - INTERVAL '15 minutes')
+            WHERE engine = 'maps-v2' AND (status = 'queued'
+               OR (status = 'running' AND updated_at < NOW() - INTERVAL '15 minutes'))
             ORDER BY created_at FOR UPDATE SKIP LOCKED LIMIT 1
         """).fetchone()
         if not row:
@@ -310,33 +322,9 @@ def claim_job(authorization: str | None = Header(default=None)):
             started_at=COALESCE(started_at, NOW()), updated_at=NOW() WHERE id=%s""", (row[0],))
     keys = ["id", "target_count", "target_list_id", "cursor", "query_index",
             "scraped_count", "qualified_count", "pushed_count", "skipped_count",
-            "search_queries", "niche", "geo_scope"]
+            "search_queries", "niche", "geo_scope", "campaign_id"]
     job = dict(zip(keys, row))
     with db() as conn:
         job["outscraper_api_key"] = get_secret(conn, "outscraper_api_key", os.getenv("OUTSCRAPER_API_KEY", ""))
         job["instantly_api_key"] = get_secret(conn, "instantly_api_key", os.getenv("INSTANTLY_API_KEY", ""))
     return {"job": job}
-
-@app.post("/internal/progress")
-def update_progress(payload: dict[str, Any], authorization: str | None = Header(default=None)):
-    require_worker(authorization)
-    allowed = {k: payload[k] for k in (
-        "cursor", "query_index", "scraped_count", "qualified_count",
-        "pushed_count", "skipped_count", "error_count", "last_error"
-    ) if k in payload}
-    if not allowed:
-        return {"ok": True}
-    assignments = ", ".join(f"{k} = %s" for k in allowed)
-    with db() as conn:
-        conn.execute(f"UPDATE scrape_jobs SET {assignments}, updated_at=NOW() WHERE id=%s",
-                     (*allowed.values(), payload["job_id"]))
-    return {"ok": True}
-
-@app.post("/internal/finish")
-def finish_job(payload: dict[str, Any], authorization: str | None = Header(default=None)):
-    require_worker(authorization)
-    with db() as conn:
-        conn.execute("""UPDATE scrape_jobs SET status=%s, last_error=%s,
-            updated_at=NOW(), finished_at=NOW() WHERE id=%s""",
-            (payload.get("status", "completed"), payload.get("last_error"), payload["job_id"]))
-    return {"ok": True}
