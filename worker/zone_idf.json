@@ -1,0 +1,2867 @@
+[
+{
+"city": "Saint-Denis",
+"pop": 149077,
+"dep": "93"
+},
+{
+"city": "Boulogne-Billancourt",
+"pop": 119019,
+"dep": "92"
+},
+{
+"city": "Montreuil",
+"pop": 111934,
+"dep": "93"
+},
+{
+"city": "Argenteuil",
+"pop": 106130,
+"dep": "95"
+},
+{
+"city": "Paris 1er arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 2e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 3e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 4e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 5e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 6e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 7e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 8e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 9e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 10e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 11e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 12e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 13e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 14e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 15e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 16e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 17e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 18e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 19e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Paris 20e arrondissement",
+"pop": 105188,
+"dep": "75"
+},
+{
+"city": "Nanterre",
+"pop": 97783,
+"dep": "92"
+},
+{
+"city": "Vitry-sur-Seine",
+"pop": 93963,
+"dep": "94"
+},
+{
+"city": "Asnières-sur-Seine",
+"pop": 93941,
+"dep": "92"
+},
+{
+"city": "Créteil",
+"pop": 93397,
+"dep": "94"
+},
+{
+"city": "Colombes",
+"pop": 91053,
+"dep": "92"
+},
+{
+"city": "Aubervilliers",
+"pop": 88365,
+"dep": "93"
+},
+{
+"city": "Aulnay-sous-Bois",
+"pop": 87599,
+"dep": "93"
+},
+{
+"city": "Versailles",
+"pop": 84095,
+"dep": "78"
+},
+{
+"city": "Courbevoie",
+"pop": 82902,
+"dep": "92"
+},
+{
+"city": "Rueil-Malmaison",
+"pop": 82874,
+"dep": "92"
+},
+{
+"city": "Champigny-sur-Marne",
+"pop": 78072,
+"dep": "94"
+},
+{
+"city": "Saint-Maur-des-Fossés",
+"pop": 76572,
+"dep": "94"
+},
+{
+"city": "Noisy-le-Grand",
+"pop": 72978,
+"dep": "93"
+},
+{
+"city": "Drancy",
+"pop": 72390,
+"dep": "93"
+},
+{
+"city": "Cergy",
+"pop": 70906,
+"dep": "95"
+},
+{
+"city": "Levallois-Perret",
+"pop": 68092,
+"dep": "92"
+},
+{
+"city": "Issy-les-Moulineaux",
+"pop": 67669,
+"dep": "92"
+},
+{
+"city": "Évry-Courcouronnes",
+"pop": 66919,
+"dep": "91"
+},
+{
+"city": "Ivry-sur-Seine",
+"pop": 65064,
+"dep": "94"
+},
+{
+"city": "Clichy",
+"pop": 64410,
+"dep": "92"
+},
+{
+"city": "Antony",
+"pop": 64263,
+"dep": "92"
+},
+{
+"city": "Le Blanc-Mesnil",
+"pop": 62376,
+"dep": "93"
+},
+{
+"city": "Pantin",
+"pop": 61929,
+"dep": "93"
+},
+{
+"city": "Villejuif",
+"pop": 60183,
+"dep": "94"
+},
+{
+"city": "Neuilly-sur-Seine",
+"pop": 59538,
+"dep": "92"
+},
+{
+"city": "Sarcelles",
+"pop": 59173,
+"dep": "95"
+},
+{
+"city": "Clamart",
+"pop": 58576,
+"dep": "92"
+},
+{
+"city": "Bobigny",
+"pop": 56927,
+"dep": "93"
+},
+{
+"city": "Meaux",
+"pop": 56905,
+"dep": "77"
+},
+{
+"city": "Maisons-Alfort",
+"pop": 56799,
+"dep": "94"
+},
+{
+"city": "Chelles",
+"pop": 54620,
+"dep": "77"
+},
+{
+"city": "Corbeil-Essonnes",
+"pop": 54471,
+"dep": "91"
+},
+{
+"city": "Fontenay-sous-Bois",
+"pop": 53757,
+"dep": "94"
+},
+{
+"city": "Saint-Ouen-sur-Seine",
+"pop": 53615,
+"dep": "93"
+},
+{
+"city": "Épinay-sur-Seine",
+"pop": 52833,
+"dep": "93"
+},
+{
+"city": "Sartrouville",
+"pop": 52763,
+"dep": "78"
+},
+{
+"city": "Sevran",
+"pop": 52535,
+"dep": "93"
+},
+{
+"city": "Massy",
+"pop": 51729,
+"dep": "91"
+},
+{
+"city": "Gennevilliers",
+"pop": 50979,
+"dep": "92"
+},
+{
+"city": "Bondy",
+"pop": 50595,
+"dep": "93"
+},
+{
+"city": "Suresnes",
+"pop": 48956,
+"dep": "92"
+},
+{
+"city": "Vincennes",
+"pop": 48193,
+"dep": "94"
+},
+{
+"city": "Livry-Gargan",
+"pop": 47228,
+"dep": "93"
+},
+{
+"city": "Rosny-sous-Bois",
+"pop": 47180,
+"dep": "93"
+},
+{
+"city": "La Courneuve",
+"pop": 47167,
+"dep": "93"
+},
+{
+"city": "Meudon",
+"pop": 46334,
+"dep": "92"
+},
+{
+"city": "Montrouge",
+"pop": 46324,
+"dep": "92"
+},
+{
+"city": "Melun",
+"pop": 45995,
+"dep": "77"
+},
+{
+"city": "Choisy-le-Roi",
+"pop": 45946,
+"dep": "94"
+},
+{
+"city": "Saint-Germain-en-Laye",
+"pop": 45931,
+"dep": "78"
+},
+{
+"city": "Alfortville",
+"pop": 45531,
+"dep": "94"
+},
+{
+"city": "Noisy-le-Sec",
+"pop": 45510,
+"dep": "93"
+},
+{
+"city": "Bagneux",
+"pop": 44572,
+"dep": "92"
+},
+{
+"city": "Puteaux",
+"pop": 44002,
+"dep": "92"
+},
+{
+"city": "Mantes-la-Jolie",
+"pop": 43526,
+"dep": "78"
+},
+{
+"city": "Bagnolet",
+"pop": 43086,
+"dep": "93"
+},
+{
+"city": "Gagny",
+"pop": 42313,
+"dep": "93"
+},
+{
+"city": "Garges-lès-Gonesse",
+"pop": 41791,
+"dep": "95"
+},
+{
+"city": "Villepinte",
+"pop": 41470,
+"dep": "93"
+},
+{
+"city": "Stains",
+"pop": 41388,
+"dep": "93"
+},
+{
+"city": "Poissy",
+"pop": 40983,
+"dep": "78"
+},
+{
+"city": "Neuilly-sur-Marne",
+"pop": 39800,
+"dep": "93"
+},
+{
+"city": "Pontault-Combault",
+"pop": 39096,
+"dep": "77"
+},
+{
+"city": "Tremblay-en-France",
+"pop": 38348,
+"dep": "93"
+},
+{
+"city": "Franconville",
+"pop": 37754,
+"dep": "95"
+},
+{
+"city": "Savigny-sur-Orge",
+"pop": 37601,
+"dep": "91"
+},
+{
+"city": "Palaiseau",
+"pop": 37471,
+"dep": "91"
+},
+{
+"city": "Romainville",
+"pop": 37152,
+"dep": "93"
+},
+{
+"city": "Conflans-Sainte-Honorine",
+"pop": 36958,
+"dep": "78"
+},
+{
+"city": "Châtillon",
+"pop": 36705,
+"dep": "92"
+},
+{
+"city": "Athis-Mons",
+"pop": 36613,
+"dep": "91"
+},
+{
+"city": "Bezons",
+"pop": 36434,
+"dep": "95"
+},
+{
+"city": "Villeneuve-Saint-Georges",
+"pop": 36221,
+"dep": "94"
+},
+{
+"city": "Châtenay-Malabry",
+"pop": 35825,
+"dep": "92"
+},
+{
+"city": "Sainte-Geneviève-des-Bois",
+"pop": 35438,
+"dep": "91"
+},
+{
+"city": "Le Perreux-sur-Marne",
+"pop": 35260,
+"dep": "94"
+},
+{
+"city": "Trappes",
+"pop": 34689,
+"dep": "78"
+},
+{
+"city": "Les Mureaux",
+"pop": 34632,
+"dep": "78"
+},
+{
+"city": "Houilles",
+"pop": 33983,
+"dep": "78"
+},
+{
+"city": "Villiers-sur-Marne",
+"pop": 33162,
+"dep": "94"
+},
+{
+"city": "Thiais",
+"pop": 32918,
+"dep": "94"
+},
+{
+"city": "Montigny-le-Bretonneux",
+"pop": 32465,
+"dep": "78"
+},
+{
+"city": "Nogent-sur-Marne",
+"pop": 32455,
+"dep": "94"
+},
+{
+"city": "Pontoise",
+"pop": 31970,
+"dep": "95"
+},
+{
+"city": "Plaisir",
+"pop": 31811,
+"dep": "78"
+},
+{
+"city": "Herblay-sur-Seine",
+"pop": 31779,
+"dep": "95"
+},
+{
+"city": "Vigneux-sur-Seine",
+"pop": 31466,
+"dep": "91"
+},
+{
+"city": "Goussainville",
+"pop": 31301,
+"dep": "95"
+},
+{
+"city": "Ris-Orangis",
+"pop": 31189,
+"dep": "91"
+},
+{
+"city": "L'Haÿ-les-Roses",
+"pop": 31188,
+"dep": "94"
+},
+{
+"city": "Savigny-le-Temple",
+"pop": 31148,
+"dep": "77"
+},
+{
+"city": "Cachan",
+"pop": 31103,
+"dep": "94"
+},
+{
+"city": "Viry-Châtillon",
+"pop": 30838,
+"dep": "91"
+},
+{
+"city": "Le Chesnay-Rocquencourt",
+"pop": 30689,
+"dep": "78"
+},
+{
+"city": "Chatou",
+"pop": 30598,
+"dep": "78"
+},
+{
+"city": "Malakoff",
+"pop": 30557,
+"dep": "92"
+},
+{
+"city": "La Garenne-Colombes",
+"pop": 30197,
+"dep": "92"
+},
+{
+"city": "Draveil",
+"pop": 30098,
+"dep": "91"
+},
+{
+"city": "Villiers-le-Bel",
+"pop": 30053,
+"dep": "95"
+},
+{
+"city": "Saint-Cloud",
+"pop": 29855,
+"dep": "92"
+},
+{
+"city": "Villemomble",
+"pop": 29795,
+"dep": "93"
+},
+{
+"city": "Guyancourt",
+"pop": 29778,
+"dep": "78"
+},
+{
+"city": "Fresnes",
+"pop": 29528,
+"dep": "94"
+},
+{
+"city": "Ermont",
+"pop": 29489,
+"dep": "95"
+},
+{
+"city": "Clichy-sous-Bois",
+"pop": 29354,
+"dep": "93"
+},
+{
+"city": "Bois-Colombes",
+"pop": 28909,
+"dep": "92"
+},
+{
+"city": "Le Plessis-Robinson",
+"pop": 28848,
+"dep": "92"
+},
+{
+"city": "Charenton-le-Pont",
+"pop": 28830,
+"dep": "94"
+},
+{
+"city": "Montfermeil",
+"pop": 28703,
+"dep": "93"
+},
+{
+"city": "Vanves",
+"pop": 28622,
+"dep": "92"
+},
+{
+"city": "Yerres",
+"pop": 27906,
+"dep": "91"
+},
+{
+"city": "Sucy-en-Brie",
+"pop": 27764,
+"dep": "94"
+},
+{
+"city": "Rambouillet",
+"pop": 27724,
+"dep": "78"
+},
+{
+"city": "Gonesse",
+"pop": 27707,
+"dep": "95"
+},
+{
+"city": "Taverny",
+"pop": 27593,
+"dep": "95"
+},
+{
+"city": "Bussy-Saint-Georges",
+"pop": 27498,
+"dep": "77"
+},
+{
+"city": "Champs-sur-Marne",
+"pop": 27451,
+"dep": "77"
+},
+{
+"city": "Limeil-Brévannes",
+"pop": 27406,
+"dep": "94"
+},
+{
+"city": "Cormeilles-en-Parisis",
+"pop": 27292,
+"dep": "95"
+},
+{
+"city": "Villeparisis",
+"pop": 26946,
+"dep": "77"
+},
+{
+"city": "Sannois",
+"pop": 26924,
+"dep": "95"
+},
+{
+"city": "Étampes",
+"pop": 26857,
+"dep": "91"
+},
+{
+"city": "Grigny",
+"pop": 26842,
+"dep": "91"
+},
+{
+"city": "Brétigny-sur-Orge",
+"pop": 26658,
+"dep": "91"
+},
+{
+"city": "Élancourt",
+"pop": 26365,
+"dep": "78"
+},
+{
+"city": "Eaubonne",
+"pop": 26211,
+"dep": "95"
+},
+{
+"city": "Villeneuve-la-Garenne",
+"pop": 26021,
+"dep": "92"
+},
+{
+"city": "Les Ulis",
+"pop": 25886,
+"dep": "91"
+},
+{
+"city": "Les Pavillons-sous-Bois",
+"pop": 25804,
+"dep": "93"
+},
+{
+"city": "Brunoy",
+"pop": 25643,
+"dep": "91"
+},
+{
+"city": "Saint-Ouen-l'Aumône",
+"pop": 25578,
+"dep": "95"
+},
+{
+"city": "Orly",
+"pop": 24658,
+"dep": "94"
+},
+{
+"city": "Le Kremlin-Bicêtre",
+"pop": 24110,
+"dep": "94"
+},
+{
+"city": "Fontenay-aux-Roses",
+"pop": 24070,
+"dep": "92"
+},
+{
+"city": "Montgeron",
+"pop": 24022,
+"dep": "91"
+},
+{
+"city": "Les Lilas",
+"pop": 23843,
+"dep": "93"
+},
+{
+"city": "Dammarie-les-Lys",
+"pop": 23559,
+"dep": "77"
+},
+{
+"city": "Combs-la-Ville",
+"pop": 23350,
+"dep": "77"
+},
+{
+"city": "Roissy-en-Brie",
+"pop": 23229,
+"dep": "77"
+},
+{
+"city": "Deuil-la-Barre",
+"pop": 23099,
+"dep": "95"
+},
+{
+"city": "Maisons-Laffitte",
+"pop": 23093,
+"dep": "78"
+},
+{
+"city": "Vélizy-Villacoublay",
+"pop": 23011,
+"dep": "78"
+},
+{
+"city": "Torcy",
+"pop": 22810,
+"dep": "77"
+},
+{
+"city": "Gif-sur-Yvette",
+"pop": 22544,
+"dep": "91"
+},
+{
+"city": "Montigny-lès-Cormeilles",
+"pop": 22457,
+"dep": "95"
+},
+{
+"city": "Mantes-la-Ville",
+"pop": 22332,
+"dep": "78"
+},
+{
+"city": "Sèvres",
+"pop": 22303,
+"dep": "92"
+},
+{
+"city": "Montereau-Fault-Yonne",
+"pop": 22279,
+"dep": "77"
+},
+{
+"city": "Achères",
+"pop": 22241,
+"dep": "78"
+},
+{
+"city": "Arcueil",
+"pop": 22200,
+"dep": "94"
+},
+{
+"city": "Longjumeau",
+"pop": 21996,
+"dep": "91"
+},
+{
+"city": "Neuilly-Plaisance",
+"pop": 21941,
+"dep": "93"
+},
+{
+"city": "Saint-Michel-sur-Orge",
+"pop": 21776,
+"dep": "91"
+},
+{
+"city": "Montmorency",
+"pop": 21763,
+"dep": "95"
+},
+{
+"city": "Morsang-sur-Orge",
+"pop": 21667,
+"dep": "91"
+},
+{
+"city": "Lagny-sur-Marne",
+"pop": 21461,
+"dep": "77"
+},
+{
+"city": "Saint-Gratien",
+"pop": 21336,
+"dep": "95"
+},
+{
+"city": "Saint-Cyr-l'École",
+"pop": 21268,
+"dep": "78"
+},
+{
+"city": "Ozoir-la-Ferrière",
+"pop": 21238,
+"dep": "77"
+},
+{
+"city": "Le Plessis-Trévise",
+"pop": 21112,
+"dep": "94"
+},
+{
+"city": "Saint-Mandé",
+"pop": 21071,
+"dep": "94"
+},
+{
+"city": "Bourg-la-Reine",
+"pop": 21019,
+"dep": "92"
+},
+{
+"city": "Villeneuve-le-Roi",
+"pop": 21000,
+"dep": "94"
+},
+{
+"city": "Sceaux",
+"pop": 20884,
+"dep": "92"
+},
+{
+"city": "Carrières-sous-Poissy",
+"pop": 20825,
+"dep": "78"
+},
+{
+"city": "Maurepas",
+"pop": 20629,
+"dep": "78"
+},
+{
+"city": "Chaville",
+"pop": 20594,
+"dep": "92"
+},
+{
+"city": "Joinville-le-Pont",
+"pop": 20525,
+"dep": "94"
+},
+{
+"city": "La Celle-Saint-Cloud",
+"pop": 20460,
+"dep": "78"
+},
+{
+"city": "Mitry-Mory",
+"pop": 20456,
+"dep": "77"
+},
+{
+"city": "Chilly-Mazarin",
+"pop": 20443,
+"dep": "91"
+},
+{
+"city": "Gentilly",
+"pop": 19963,
+"dep": "94"
+},
+{
+"city": "Chevilly-Larue",
+"pop": 19826,
+"dep": "94"
+},
+{
+"city": "Le Mée-sur-Seine",
+"pop": 19527,
+"dep": "77"
+},
+{
+"city": "Juvisy-sur-Orge",
+"pop": 19292,
+"dep": "91"
+},
+{
+"city": "Brie-Comte-Robert",
+"pop": 19003,
+"dep": "77"
+},
+{
+"city": "Chennevières-sur-Marne",
+"pop": 18710,
+"dep": "94"
+},
+{
+"city": "Moissy-Cramayel",
+"pop": 18511,
+"dep": "77"
+},
+{
+"city": "Bry-sur-Marne",
+"pop": 18503,
+"dep": "94"
+},
+{
+"city": "Éragny-sur-Oise",
+"pop": 18436,
+"dep": "95"
+},
+{
+"city": "Bonneuil-sur-Marne",
+"pop": 18270,
+"dep": "94"
+},
+{
+"city": "Soisy-sous-Montmorency",
+"pop": 18008,
+"dep": "95"
+},
+{
+"city": "Osny",
+"pop": 17954,
+"dep": "95"
+},
+{
+"city": "Limay",
+"pop": 17885,
+"dep": "78"
+},
+{
+"city": "Jouy-le-Moutier",
+"pop": 17854,
+"dep": "95"
+},
+{
+"city": "Garches",
+"pop": 17743,
+"dep": "92"
+},
+{
+"city": "Boissy-Saint-Léger",
+"pop": 17325,
+"dep": "94"
+},
+{
+"city": "Viroflay",
+"pop": 17237,
+"dep": "78"
+},
+{
+"city": "Le Pré-Saint-Gervais",
+"pop": 16993,
+"dep": "93"
+},
+{
+"city": "Les Clayes-sous-Bois",
+"pop": 16804,
+"dep": "78"
+},
+{
+"city": "Marly-le-Roi",
+"pop": 16756,
+"dep": "78"
+},
+{
+"city": "Bois-d'Arcy",
+"pop": 16586,
+"dep": "78"
+},
+{
+"city": "Orsay",
+"pop": 16498,
+"dep": "91"
+},
+{
+"city": "Mennecy",
+"pop": 16433,
+"dep": "91"
+},
+{
+"city": "Coulommiers",
+"pop": 16374,
+"dep": "77"
+},
+{
+"city": "Verneuil-sur-Seine",
+"pop": 16280,
+"dep": "78"
+},
+{
+"city": "Saint-Leu-la-Forêt",
+"pop": 16138,
+"dep": "95"
+},
+{
+"city": "Vauréal",
+"pop": 16079,
+"dep": "95"
+},
+{
+"city": "Domont",
+"pop": 16065,
+"dep": "95"
+},
+{
+"city": "Le Pecq",
+"pop": 16059,
+"dep": "78"
+},
+{
+"city": "Noisiel",
+"pop": 16053,
+"dep": "77"
+},
+{
+"city": "Le Bourget",
+"pop": 15925,
+"dep": "93"
+},
+{
+"city": "Saint-Fargeau-Ponthierry",
+"pop": 15724,
+"dep": "77"
+},
+{
+"city": "Montévrain",
+"pop": 15687,
+"dep": "77"
+},
+{
+"city": "Fontainebleau",
+"pop": 15583,
+"dep": "77"
+},
+{
+"city": "Le Vésinet",
+"pop": 15554,
+"dep": "78"
+},
+{
+"city": "Montmagny",
+"pop": 15105,
+"dep": "95"
+},
+{
+"city": "Lognes",
+"pop": 15074,
+"dep": "77"
+},
+{
+"city": "Saint-Brice-sous-Forêt",
+"pop": 15063,
+"dep": "95"
+},
+{
+"city": "Verrières-le-Buisson",
+"pop": 15057,
+"dep": "91"
+},
+{
+"city": "Arnouville",
+"pop": 15023,
+"dep": "95"
+},
+{
+"city": "Carrières-sur-Seine",
+"pop": 14791,
+"dep": "78"
+},
+{
+"city": "Le Raincy",
+"pop": 14735,
+"dep": "93"
+},
+{
+"city": "Montesson",
+"pop": 14549,
+"dep": "78"
+},
+{
+"city": "Saint-Maurice",
+"pop": 14506,
+"dep": "94"
+},
+{
+"city": "Valenton",
+"pop": 14406,
+"dep": "94"
+},
+{
+"city": "Persan",
+"pop": 14359,
+"dep": "95"
+},
+{
+"city": "Morangis",
+"pop": 14129,
+"dep": "91"
+},
+{
+"city": "Lieusaint",
+"pop": 14017,
+"dep": "77"
+},
+{
+"city": "Vaires-sur-Marne",
+"pop": 13931,
+"dep": "77"
+},
+{
+"city": "Andrésy",
+"pop": 13834,
+"dep": "78"
+},
+{
+"city": "Fleury-Mérogis",
+"pop": 13721,
+"dep": "91"
+},
+{
+"city": "Fontenay-le-Fleury",
+"pop": 13680,
+"dep": "78"
+},
+{
+"city": "Avon",
+"pop": 13651,
+"dep": "77"
+},
+{
+"city": "Claye-Souilly",
+"pop": 13353,
+"dep": "77"
+},
+{
+"city": "Nemours",
+"pop": 12889,
+"dep": "77"
+},
+{
+"city": "Moret-Loing-et-Orvanne",
+"pop": 12810,
+"dep": "77"
+},
+{
+"city": "Aubergenville",
+"pop": 12723,
+"dep": "78"
+},
+{
+"city": "Louvres",
+"pop": 12560,
+"dep": "95"
+},
+{
+"city": "Villetaneuse",
+"pop": 12530,
+"dep": "93"
+},
+{
+"city": "L'Isle-Adam",
+"pop": 12493,
+"dep": "95"
+},
+{
+"city": "La Queue-en-Brie",
+"pop": 12241,
+"dep": "94"
+},
+{
+"city": "Triel-sur-Seine",
+"pop": 12206,
+"dep": "78"
+},
+{
+"city": "Saint-Pierre-du-Perray",
+"pop": 11993,
+"dep": "91"
+},
+{
+"city": "Villepreux",
+"pop": 11931,
+"dep": "78"
+},
+{
+"city": "Dammartin-en-Goële",
+"pop": 11907,
+"dep": "77"
+},
+{
+"city": "Dugny",
+"pop": 11700,
+"dep": "93"
+},
+{
+"city": "Arpajon",
+"pop": 11698,
+"dep": "91"
+},
+{
+"city": "Villecresnes",
+"pop": 11647,
+"dep": "94"
+},
+{
+"city": "Provins",
+"pop": 11632,
+"dep": "77"
+},
+{
+"city": "Saint-Germain-lès-Arpajon",
+"pop": 11623,
+"dep": "91"
+},
+{
+"city": "Épinay-sous-Sénart",
+"pop": 11611,
+"dep": "91"
+},
+{
+"city": "Vaux-le-Pénil",
+"pop": 11474,
+"dep": "77"
+},
+{
+"city": "Enghien-les-Bains",
+"pop": 11432,
+"dep": "95"
+},
+{
+"city": "Dourdan",
+"pop": 11415,
+"dep": "91"
+},
+{
+"city": "Cesson",
+"pop": 11222,
+"dep": "77"
+},
+{
+"city": "Ville-d'Avray",
+"pop": 11089,
+"dep": "92"
+},
+{
+"city": "Croissy-sur-Seine",
+"pop": 11013,
+"dep": "78"
+},
+{
+"city": "Ormesson-sur-Marne",
+"pop": 10977,
+"dep": "94"
+},
+{
+"city": "Chanteloup-les-Vignes",
+"pop": 10861,
+"dep": "78"
+},
+{
+"city": "Igny",
+"pop": 10833,
+"dep": "91"
+},
+{
+"city": "Bondoufle",
+"pop": 10767,
+"dep": "91"
+},
+{
+"city": "Épinay-sur-Orge",
+"pop": 10722,
+"dep": "91"
+},
+{
+"city": "Voisins-le-Bretonneux",
+"pop": 10624,
+"dep": "78"
+},
+{
+"city": "Fosses",
+"pop": 10570,
+"dep": "95"
+},
+{
+"city": "Thorigny-sur-Marne",
+"pop": 10440,
+"dep": "77"
+},
+{
+"city": "Serris",
+"pop": 10326,
+"dep": "77"
+},
+{
+"city": "Villebon-sur-Yvette",
+"pop": 10291,
+"dep": "91"
+},
+{
+"city": "La Ferté-sous-Jouarre",
+"pop": 10254,
+"dep": "77"
+},
+{
+"city": "Beaumont-sur-Oise",
+"pop": 10232,
+"dep": "95"
+},
+{
+"city": "Pierrelaye",
+"pop": 10130,
+"dep": "95"
+},
+{
+"city": "Méry-sur-Oise",
+"pop": 9983,
+"dep": "95"
+},
+{
+"city": "Ézanville",
+"pop": 9858,
+"dep": "95"
+},
+{
+"city": "Beauchamp",
+"pop": 9849,
+"dep": "95"
+},
+{
+"city": "Montlhéry",
+"pop": 9772,
+"dep": "91"
+},
+{
+"city": "Vernouillet",
+"pop": 9699,
+"dep": "78"
+},
+{
+"city": "Crosne",
+"pop": 9610,
+"dep": "91"
+},
+{
+"city": "Bures-sur-Yvette",
+"pop": 9548,
+"dep": "91"
+},
+{
+"city": "Quincy-sous-Sénart",
+"pop": 9477,
+"dep": "91"
+},
+{
+"city": "Magny-les-Hameaux",
+"pop": 9386,
+"dep": "78"
+},
+{
+"city": "Vert-Saint-Denis",
+"pop": 9291,
+"dep": "77"
+},
+{
+"city": "Breuillet",
+"pop": 9157,
+"dep": "91"
+},
+{
+"city": "Bougival",
+"pop": 9134,
+"dep": "78"
+},
+{
+"city": "Magny-le-Hongre",
+"pop": 9060,
+"dep": "77"
+},
+{
+"city": "Meulan-en-Yvelines",
+"pop": 8950,
+"dep": "78"
+},
+{
+"city": "Bessancourt",
+"pop": 8869,
+"dep": "95"
+},
+{
+"city": "Nangis",
+"pop": 8867,
+"dep": "77"
+},
+{
+"city": "Gretz-Armainvilliers",
+"pop": 8825,
+"dep": "77"
+},
+{
+"city": "L'Île-Saint-Denis",
+"pop": 8696,
+"dep": "93"
+},
+{
+"city": "Marcoussis",
+"pop": 8618,
+"dep": "91"
+},
+{
+"city": "Le Plessis-Bouchard",
+"pop": 8518,
+"dep": "95"
+},
+{
+"city": "Groslay",
+"pop": 8453,
+"dep": "95"
+},
+{
+"city": "Vaucresson",
+"pop": 8432,
+"dep": "92"
+},
+{
+"city": "Tournan-en-Brie",
+"pop": 8274,
+"dep": "77"
+},
+{
+"city": "Paray-Vieille-Poste",
+"pop": 8202,
+"dep": "91"
+},
+{
+"city": "Ballancourt-sur-Essonne",
+"pop": 8191,
+"dep": "91"
+},
+{
+"city": "La Ville-du-Bois",
+"pop": 8161,
+"dep": "91"
+},
+{
+"city": "Boussy-Saint-Antoine",
+"pop": 8097,
+"dep": "91"
+},
+{
+"city": "Vaujours",
+"pop": 8007,
+"dep": "93"
+},
+{
+"city": "Louveciennes",
+"pop": 7990,
+"dep": "78"
+},
+{
+"city": "Linas",
+"pop": 7987,
+"dep": "91"
+},
+{
+"city": "Jouy-en-Josas",
+"pop": 7981,
+"dep": "78"
+},
+{
+"city": "Gargenville",
+"pop": 7869,
+"dep": "78"
+},
+{
+"city": "Chessy",
+"pop": 7771,
+"dep": "77"
+},
+{
+"city": "Saint-Rémy-lès-Chevreuse",
+"pop": 7747,
+"dep": "78"
+},
+{
+"city": "Noisy-le-Roi",
+"pop": 7713,
+"dep": "78"
+},
+{
+"city": "Beynes",
+"pop": 7704,
+"dep": "78"
+},
+{
+"city": "Émerainville",
+"pop": 7690,
+"dep": "77"
+},
+{
+"city": "Saint-Prix",
+"pop": 7612,
+"dep": "95"
+},
+{
+"city": "Saint-Germain-lès-Corbeil",
+"pop": 7469,
+"dep": "91"
+},
+{
+"city": "Soisy-sur-Seine",
+"pop": 7418,
+"dep": "91"
+},
+{
+"city": "Lisses",
+"pop": 7373,
+"dep": "91"
+},
+{
+"city": "Villemoisson-sur-Orge",
+"pop": 7332,
+"dep": "91"
+},
+{
+"city": "Courtry",
+"pop": 7330,
+"dep": "77"
+},
+{
+"city": "Rosny-sur-Seine",
+"pop": 7328,
+"dep": "78"
+},
+{
+"city": "Gournay-sur-Marne",
+"pop": 7320,
+"dep": "93"
+},
+{
+"city": "Courdimanche",
+"pop": 7311,
+"dep": "95"
+},
+{
+"city": "Nanteuil-lès-Meaux",
+"pop": 7308,
+"dep": "77"
+},
+{
+"city": "Le Mesnil-Saint-Denis",
+"pop": 7276,
+"dep": "78"
+},
+{
+"city": "Orgeval",
+"pop": 7252,
+"dep": "78"
+},
+{
+"city": "Écouen",
+"pop": 7202,
+"dep": "95"
+},
+{
+"city": "Égly",
+"pop": 7166,
+"dep": "91"
+},
+{
+"city": "Wissous",
+"pop": 7151,
+"dep": "91"
+},
+{
+"city": "Épône",
+"pop": 7031,
+"dep": "78"
+},
+{
+"city": "Étréchy",
+"pop": 6986,
+"dep": "91"
+},
+{
+"city": "Bailly-Romainvilliers",
+"pop": 6980,
+"dep": "77"
+},
+{
+"city": "Lésigny",
+"pop": 6923,
+"dep": "77"
+},
+{
+"city": "Auvers-sur-Oise",
+"pop": 6863,
+"dep": "95"
+},
+{
+"city": "Saint-Thibault-des-Vignes",
+"pop": 6831,
+"dep": "77"
+},
+{
+"city": "Les Essarts-le-Roi",
+"pop": 6831,
+"dep": "78"
+},
+{
+"city": "Itteville",
+"pop": 6746,
+"dep": "91"
+},
+{
+"city": "Saulx-les-Chartreux",
+"pop": 6733,
+"dep": "91"
+},
+{
+"city": "Othis",
+"pop": 6717,
+"dep": "77"
+},
+{
+"city": "Bouffémont",
+"pop": 6593,
+"dep": "95"
+},
+{
+"city": "Limours",
+"pop": 6517,
+"dep": "91"
+},
+{
+"city": "Champagne-sur-Seine",
+"pop": 6497,
+"dep": "77"
+},
+{
+"city": "Longpont-sur-Orge",
+"pop": 6482,
+"dep": "91"
+},
+{
+"city": "Le Perray-en-Yvelines",
+"pop": 6480,
+"dep": "78"
+},
+{
+"city": "Saint-Pathus",
+"pop": 6479,
+"dep": "77"
+},
+{
+"city": "Magnanville",
+"pop": 6383,
+"dep": "78"
+},
+{
+"city": "Nandy",
+"pop": 6350,
+"dep": "77"
+},
+{
+"city": "Le Mesnil-le-Roi",
+"pop": 6332,
+"dep": "78"
+},
+{
+"city": "Menucourt",
+"pop": 6184,
+"dep": "95"
+},
+{
+"city": "Maule",
+"pop": 6083,
+"dep": "78"
+},
+{
+"city": "Bois-le-Roi",
+"pop": 6072,
+"dep": "77"
+},
+{
+"city": "Esbly",
+"pop": 6072,
+"dep": "77"
+},
+{
+"city": "Jouars-Pontchartrain",
+"pop": 6039,
+"dep": "78"
+},
+{
+"city": "Marly-la-Ville",
+"pop": 6022,
+"dep": "95"
+},
+{
+"city": "Fontenay-Trésigny",
+"pop": 5994,
+"dep": "77"
+},
+{
+"city": "La Verrière",
+"pop": 5994,
+"dep": "78"
+},
+{
+"city": "Ablon-sur-Seine",
+"pop": 5988,
+"dep": "94"
+},
+{
+"city": "Villennes-sur-Seine",
+"pop": 5952,
+"dep": "78"
+},
+{
+"city": "Saintry-sur-Seine",
+"pop": 5882,
+"dep": "91"
+},
+{
+"city": "Saint-Arnoult-en-Yvelines",
+"pop": 5875,
+"dep": "78"
+},
+{
+"city": "Chambourcy",
+"pop": 5847,
+"dep": "78"
+},
+{
+"city": "Villabé",
+"pop": 5830,
+"dep": "91"
+},
+{
+"city": "Buc",
+"pop": 5816,
+"dep": "78"
+},
+{
+"city": "Mouroux",
+"pop": 5810,
+"dep": "77"
+},
+{
+"city": "Magny-en-Vexin",
+"pop": 5779,
+"dep": "95"
+},
+{
+"city": "Marolles-en-Hurepoix",
+"pop": 5708,
+"dep": "91"
+},
+{
+"city": "Parmain",
+"pop": 5655,
+"dep": "95"
+},
+{
+"city": "Rungis",
+"pop": 5611,
+"dep": "94"
+},
+{
+"city": "Le Port-Marly",
+"pop": 5559,
+"dep": "78"
+},
+{
+"city": "Viarmes",
+"pop": 5558,
+"dep": "95"
+},
+{
+"city": "Quincy-Voisins",
+"pop": 5547,
+"dep": "77"
+},
+{
+"city": "Lardy",
+"pop": 5530,
+"dep": "91"
+},
+{
+"city": "Chevreuse",
+"pop": 5502,
+"dep": "78"
+},
+{
+"city": "Ollainville",
+"pop": 5455,
+"dep": "91"
+},
+{
+"city": "Crégy-lès-Meaux",
+"pop": 5446,
+"dep": "77"
+},
+{
+"city": "Saint-Pierre-lès-Nemours",
+"pop": 5401,
+"dep": "77"
+},
+{
+"city": "Mériel",
+"pop": 5347,
+"dep": "95"
+},
+{
+"city": "Mormant",
+"pop": 5282,
+"dep": "77"
+},
+{
+"city": "Vaux-sur-Seine",
+"pop": 5202,
+"dep": "78"
+},
+{
+"city": "Brou-sur-Chantereine",
+"pop": 5196,
+"dep": "77"
+},
+{
+"city": "Coubron",
+"pop": 5175,
+"dep": "93"
+},
+{
+"city": "L'Étang-la-Ville",
+"pop": 5157,
+"dep": "78"
+},
+{
+"city": "Trilport",
+"pop": 5146,
+"dep": "77"
+},
+{
+"city": "Saint-Chéron",
+"pop": 5132,
+"dep": "91"
+},
+{
+"city": "Villenoy",
+"pop": 5127,
+"dep": "77"
+},
+{
+"city": "Bonnières-sur-Seine",
+"pop": 5064,
+"dep": "78"
+},
+{
+"city": "Champagne-sur-Oise",
+"pop": 5036,
+"dep": "95"
+},
+{
+"city": "Luzarches",
+"pop": 5008,
+"dep": "95"
+},
+{
+"city": "Crécy-la-Chapelle",
+"pop": 4973,
+"dep": "77"
+},
+{
+"city": "Saint-Nom-la-Bretèche",
+"pop": 4965,
+"dep": "78"
+},
+{
+"city": "Souppes-sur-Loing",
+"pop": 4952,
+"dep": "77"
+},
+{
+"city": "Mandres-les-Roses",
+"pop": 4922,
+"dep": "94"
+},
+{
+"city": "Bruyères-sur-Oise",
+"pop": 4921,
+"dep": "95"
+},
+{
+"city": "Ballainvilliers",
+"pop": 4904,
+"dep": "91"
+},
+{
+"city": "Le Coudray-Montceaux",
+"pop": 4801,
+"dep": "91"
+},
+{
+"city": "Marolles-en-Brie",
+"pop": 4781,
+"dep": "94"
+},
+{
+"city": "La Ferté-Gaucher",
+"pop": 4743,
+"dep": "77"
+},
+{
+"city": "Bièvres",
+"pop": 4686,
+"dep": "91"
+},
+{
+"city": "Noiseau",
+"pop": 4628,
+"dep": "94"
+},
+{
+"city": "La Frette-sur-Seine",
+"pop": 4570,
+"dep": "95"
+},
+{
+"city": "Milly-la-Forêt",
+"pop": 4562,
+"dep": "91"
+},
+{
+"city": "Le Thillay",
+"pop": 4560,
+"dep": "95"
+},
+{
+"city": "Villiers-sur-Orge",
+"pop": 4545,
+"dep": "91"
+},
+{
+"city": "Freneuse",
+"pop": 4505,
+"dep": "78"
+},
+{
+"city": "Nozay",
+"pop": 4471,
+"dep": "91"
+},
+{
+"city": "Maurecourt",
+"pop": 4454,
+"dep": "78"
+},
+{
+"city": "Guignes",
+"pop": 4448,
+"dep": "77"
+},
+{
+"city": "Saclay",
+"pop": 4437,
+"dep": "91"
+},
+{
+"city": "Angerville",
+"pop": 4428,
+"dep": "91"
+},
+{
+"city": "Morigny-Champigny",
+"pop": 4412,
+"dep": "91"
+},
+{
+"city": "Tigery",
+"pop": 4333,
+"dep": "91"
+},
+{
+"city": "Coignières",
+"pop": 4321,
+"dep": "78"
+},
+{
+"city": "Ecquevilly",
+"pop": 4279,
+"dep": "78"
+},
+{
+"city": "Leuville-sur-Orge",
+"pop": 4271,
+"dep": "91"
+},
+{
+"city": "La Norville",
+"pop": 4268,
+"dep": "91"
+},
+{
+"city": "Forges-les-Bains",
+"pop": 4241,
+"dep": "91"
+},
+{
+"city": "Jouarre",
+"pop": 4221,
+"dep": "77"
+},
+{
+"city": "Pomponne",
+"pop": 4215,
+"dep": "77"
+},
+{
+"city": "Le Châtelet-en-Brie",
+"pop": 4207,
+"dep": "77"
+},
+{
+"city": "Le Plessis-Pâté",
+"pop": 4154,
+"dep": "91"
+},
+{
+"city": "Mareil-Marly",
+"pop": 4141,
+"dep": "78"
+},
+{
+"city": "Chanteloup-en-Brie",
+"pop": 4130,
+"dep": "77"
+},
+{
+"city": "Survilliers",
+"pop": 4091,
+"dep": "95"
+},
+{
+"city": "Chevry-Cossigny",
+"pop": 4075,
+"dep": "77"
+},
+{
+"city": "Juziers",
+"pop": 4065,
+"dep": "78"
+},
+{
+"city": "Issou",
+"pop": 4060,
+"dep": "78"
+},
+{
+"city": "Montsoult",
+"pop": 4023,
+"dep": "95"
+},
+{
+"city": "Presles",
+"pop": 4017,
+"dep": "95"
+},
+{
+"city": "Montry",
+"pop": 3945,
+"dep": "77"
+},
+{
+"city": "Boissise-le-Roi",
+"pop": 3941,
+"dep": "77"
+},
+{
+"city": "Ferrières-en-Brie",
+"pop": 3932,
+"dep": "77"
+},
+{
+"city": "La Rochette",
+"pop": 3932,
+"dep": "77"
+},
+{
+"city": "Mézières-sur-Seine",
+"pop": 3923,
+"dep": "78"
+},
+{
+"city": "Ablis",
+"pop": 3913,
+"dep": "78"
+},
+{
+"city": "Santeny",
+"pop": 3913,
+"dep": "94"
+},
+{
+"city": "Saint-Germain-sur-Morin",
+"pop": 3902,
+"dep": "77"
+},
+{
+"city": "Boissy-sous-Saint-Yon",
+"pop": 3882,
+"dep": "91"
+},
+{
+"city": "Pringy",
+"pop": 3864,
+"dep": "77"
+},
+{
+"city": "Saint-Mard",
+"pop": 3832,
+"dep": "77"
+},
+{
+"city": "Bruyères-le-Châtel",
+"pop": 3788,
+"dep": "91"
+},
+{
+"city": "Chauconin-Neufmontiers",
+"pop": 3784,
+"dep": "77"
+},
+{
+"city": "Puiseux-en-France",
+"pop": 3765,
+"dep": "95"
+},
+{
+"city": "Varennes-sur-Seine",
+"pop": 3748,
+"dep": "77"
+},
+{
+"city": "Bailly",
+"pop": 3731,
+"dep": "78"
+},
+{
+"city": "La Ferté-Alais",
+"pop": 3731,
+"dep": "91"
+},
+{
+"city": "Houdan",
+"pop": 3721,
+"dep": "78"
+},
+{
+"city": "Dampmart",
+"pop": 3677,
+"dep": "77"
+},
+{
+"city": "Lizy-sur-Ourcq",
+"pop": 3627,
+"dep": "77"
+},
+{
+"city": "Marines",
+"pop": 3594,
+"dep": "95"
+},
+{
+"city": "Servon",
+"pop": 3565,
+"dep": "77"
+},
+{
+"city": "Saint-Soupplets",
+"pop": 3542,
+"dep": "77"
+},
+{
+"city": "Rubelles",
+"pop": 3537,
+"dep": "77"
+},
+{
+"city": "Cerny",
+"pop": 3531,
+"dep": "91"
+},
+{
+"city": "Chaumes-en-Brie",
+"pop": 3503,
+"dep": "77"
+},
+{
+"city": "Le Mérévillois",
+"pop": 3477,
+"dep": "91"
+},
+{
+"city": "Annet-sur-Marne",
+"pop": 3408,
+"dep": "77"
+},
+{
+"city": "Villiers-Saint-Frédéric",
+"pop": 3395,
+"dep": "78"
+},
+{
+"city": "Thomery",
+"pop": 3384,
+"dep": "77"
+},
+{
+"city": "Porcheville",
+"pop": 3382,
+"dep": "78"
+},
+{
+"city": "Buchelay",
+"pop": 3360,
+"dep": "78"
+},
+{
+"city": "Collégien",
+"pop": 3354,
+"dep": "77"
+},
+{
+"city": "Boissy-le-Châtel",
+"pop": 3346,
+"dep": "77"
+},
+{
+"city": "Mareuil-lès-Meaux",
+"pop": 3345,
+"dep": "77"
+},
+{
+"city": "Briis-sous-Forges",
+"pop": 3342,
+"dep": "91"
+},
+{
+"city": "Chaumontel",
+"pop": 3332,
+"dep": "95"
+},
+{
+"city": "Évry-Grégy-sur-Yerre",
+"pop": 3321,
+"dep": "77"
+},
+{
+"city": "Frépillon",
+"pop": 3317,
+"dep": "95"
+},
+{
+"city": "Moussy-le-Neuf",
+"pop": 3253,
+"dep": "77"
+},
+{
+"city": "Neauphle-le-Château",
+"pop": 3250,
+"dep": "78"
+},
+{
+"city": "Ormoy",
+"pop": 3225,
+"dep": "91"
+},
+{
+"city": "Verneuil-l'Étang",
+"pop": 3223,
+"dep": "77"
+},
+{
+"city": "Saint-Mammès",
+"pop": 3162,
+"dep": "77"
+},
+{
+"city": "Longperrier",
+"pop": 3152,
+"dep": "77"
+},
+{
+"city": "Château-Landon",
+"pop": 3149,
+"dep": "77"
+},
+{
+"city": "Boutigny-sur-Essonne",
+"pop": 3146,
+"dep": "91"
+},
+{
+"city": "Asnières-sur-Oise",
+"pop": 3127,
+"dep": "95"
+},
+{
+"city": "Vémars",
+"pop": 3124,
+"dep": "95"
+},
+{
+"city": "Morainvilliers",
+"pop": 3120,
+"dep": "78"
+},
+{
+"city": "Étiolles",
+"pop": 3105,
+"dep": "91"
+},
+{
+"city": "Saint-Vrain",
+"pop": 3089,
+"dep": "91"
+},
+{
+"city": "Coupvray",
+"pop": 3066,
+"dep": "77"
+},
+{
+"city": "Faremoutiers",
+"pop": 3057,
+"dep": "77"
+},
+{
+"city": "Pommeuse",
+"pop": 3049,
+"dep": "77"
+},
+{
+"city": "Feucherolles",
+"pop": 3043,
+"dep": "78"
+},
+{
+"city": "Montlignon",
+"pop": 3038,
+"dep": "95"
+},
+{
+"city": "Margency",
+"pop": 3012,
+"dep": "95"
+},
+{
+"city": "Grisy-Suisnes",
+"pop": 2948,
+"dep": "77"
+},
+{
+"city": "La Grande-Paroisse",
+"pop": 2893,
+"dep": "77"
+},
+{
+"city": "Saint-Germain-Laval",
+"pop": 2888,
+"dep": "77"
+},
+{
+"city": "Rozay-en-Brie",
+"pop": 2860,
+"dep": "77"
+},
+{
+"city": "Champcueil",
+"pop": 2854,
+"dep": "91"
+},
+{
+"city": "Maisse",
+"pop": 2797,
+"dep": "91"
+},
+{
+"city": "Montfort-l'Amaury",
+"pop": 2779,
+"dep": "78"
+},
+{
+"city": "Bourron-Marlotte",
+"pop": 2774,
+"dep": "77"
+},
+{
+"city": "Cannes-Écluse",
+"pop": 2742,
+"dep": "77"
+},
+{
+"city": "Andilly",
+"pop": 2742,
+"dep": "95"
+},
+{
+"city": "Vulaines-sur-Seine",
+"pop": 2730,
+"dep": "77"
+},
+{
+"city": "Périgny",
+"pop": 2724,
+"dep": "94"
+},
+{
+"city": "Saint-Witz",
+"pop": 2724,
+"dep": "95"
+},
+{
+"city": "Vert-le-Petit",
+"pop": 2714,
+"dep": "91"
+},
+{
+"city": "Donnemarie-Dontilly",
+"pop": 2706,
+"dep": "77"
+},
+{
+"city": "Saint-Martin-du-Tertre",
+"pop": 2689,
+"dep": "95"
+},
+{
+"city": "Guérard",
+"pop": 2688,
+"dep": "77"
+},
+{
+"city": "Bernes-sur-Oise",
+"pop": 2684,
+"dep": "95"
+},
+{
+"city": "Roissy-en-France",
+"pop": 2674,
+"dep": "95"
+},
+{
+"city": "Montigny-sur-Loing",
+"pop": 2669,
+"dep": "77"
+},
+{
+"city": "Chartrettes",
+"pop": 2633,
+"dep": "77"
+},
+{
+"city": "Vernou-la-Celle-sur-Seine",
+"pop": 2630,
+"dep": "77"
+},
+{
+"city": "Gometz-le-Châtel",
+"pop": 2630,
+"dep": "91"
+},
+{
+"city": "La Queue-les-Yvelines",
+"pop": 2629,
+"dep": "78"
+},
+{
+"city": "Garancières",
+"pop": 2621,
+"dep": "78"
+},
+{
+"city": "Champlan",
+"pop": 2615,
+"dep": "91"
+},
+{
+"city": "Hardricourt",
+"pop": 2599,
+"dep": "78"
+},
+{
+"city": "Gambais",
+"pop": 2574,
+"dep": "78"
+},
+{
+"city": "Villejust",
+"pop": 2558,
+"dep": "91"
+},
+{
+"city": "Héricy",
+"pop": 2507,
+"dep": "77"
+},
+{
+"city": "Oissery",
+"pop": 2496,
+"dep": "77"
+},
+{
+"city": "Orgerus",
+"pop": 2489,
+"dep": "78"
+},
+{
+"city": "Varennes-Jarcy",
+"pop": 2465,
+"dep": "91"
+},
+{
+"city": "Flins-sur-Seine",
+"pop": 2447,
+"dep": "78"
+},
+{
+"city": "Vert-le-Grand",
+"pop": 2444,
+"dep": "91"
+},
+{
+"city": "Samoreau",
+"pop": 2384,
+"dep": "77"
+},
+{
+"city": "Presles-en-Brie",
+"pop": 2369,
+"dep": "77"
+},
+{
+"city": "Fontenay-lès-Briis",
+"pop": 2350,
+"dep": "91"
+},
+{
+"city": "Bray-sur-Seine",
+"pop": 2344,
+"dep": "77"
+},
+{
+"city": "Rebais",
+"pop": 2294,
+"dep": "77"
+},
+{
+"city": "Pussay",
+"pop": 2288,
+"dep": "91"
+},
+{
+"city": "Septeuil",
+"pop": 2264,
+"dep": "78"
+},
+{
+"city": "Butry-sur-Oise",
+"pop": 2252,
+"dep": "95"
+},
+{
+"city": "Belloy-en-France",
+"pop": 2250,
+"dep": "95"
+},
+{
+"city": "Ennery",
+"pop": 2243,
+"dep": "95"
+},
+{
+"city": "Mézy-sur-Seine",
+"pop": 2242,
+"dep": "78"
+},
+{
+"city": "Bouafle",
+"pop": 2234,
+"dep": "78"
+},
+{
+"city": "Jouy-sur-Morin",
+"pop": 2230,
+"dep": "77"
+},
+{
+"city": "Livry-sur-Seine",
+"pop": 2226,
+"dep": "77"
+},
+{
+"city": "Fontenay-en-Parisis",
+"pop": 2219,
+"dep": "95"
+},
+{
+"city": "Cheptainville",
+"pop": 2204,
+"dep": "91"
+},
+{
+"city": "Égreville",
+"pop": 2186,
+"dep": "77"
+},
+{
+"city": "Follainville-Dennemont",
+"pop": 2184,
+"dep": "78"
+},
+{
+"city": "La Chapelle-la-Reine",
+"pop": 2170,
+"dep": "77"
+},
+{
+"city": "Varreddes",
+"pop": 2167,
+"dep": "77"
+},
+{
+"city": "Bonnelles",
+"pop": 2165,
+"dep": "78"
+},
+{
+"city": "Chailly-en-Bière",
+"pop": 2162,
+"dep": "77"
+},
+{
+"city": "Bréval",
+"pop": 2151,
+"dep": "78"
+},
+{
+"city": "Pontcarré",
+"pop": 2136,
+"dep": "77"
+},
+{
+"city": "Villevaudé",
+"pop": 2132,
+"dep": "77"
+},
+{
+"city": "Réau",
+"pop": 2127,
+"dep": "77"
+},
+{
+"city": "Samois-sur-Seine",
+"pop": 2126,
+"dep": "77"
+},
+{
+"city": "Boissy-l'Aillerie",
+"pop": 2120,
+"dep": "95"
+},
+{
+"city": "Limetz-Villez",
+"pop": 2110,
+"dep": "78"
+},
+{
+"city": "Bouray-sur-Juine",
+"pop": 2108,
+"dep": "91"
+},
+{
+"city": "Beautheil-Saints",
+"pop": 2093,
+"dep": "77"
+},
+{
+"city": "Villiers-sur-Morin",
+"pop": 2083,
+"dep": "77"
+},
+{
+"city": "Perthes",
+"pop": 2073,
+"dep": "77"
+},
+{
+"city": "Couilly-Pont-aux-Dames",
+"pop": 2064,
+"dep": "77"
+},
+{
+"city": "Neuville-sur-Oise",
+"pop": 2058,
+"dep": "95"
+},
+{
+"city": "Guerville",
+"pop": 2052,
+"dep": "78"
+},
+{
+"city": "Ozouer-le-Voulgis",
+"pop": 2050,
+"dep": "77"
+},
+{
+"city": "Janville-sur-Juine",
+"pop": 2041,
+"dep": "91"
+},
+{
+"city": "Juilly",
+"pop": 2036,
+"dep": "77"
+},
+{
+"city": "Soignolles-en-Brie",
+"pop": 2021,
+"dep": "77"
+},
+{
+"city": "Baillet-en-France",
+"pop": 2021,
+"dep": "95"
+},
+{
+"city": "Croissy-Beaubourg",
+"pop": 2018,
+"dep": "77"
+},
+{
+"city": "Chars",
+"pop": 2006,
+"dep": "95"
+},
+{
+"city": "Coubert",
+"pop": 2005,
+"dep": "77"
+}
+]

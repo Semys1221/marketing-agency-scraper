@@ -5,15 +5,29 @@ framework = "fastapi"
 root = "api/"
 entrypoint = "main:app"
 
-[daemons.scraper]
+[daemons.praticiens]
 root = "worker/"
 entrypoint = "Dockerfile"
-command = ["python", "-u", "main.py"]
+command = ["python", "-u", "main.py", "praticiens"]
 instances = { iad1 = 1 }
 resources = { requests = { memory = "1Gi" } }
 terminationGracePeriodSeconds = 120
 
-[[daemons.scraper.bindings]]
+[[daemons.praticiens.bindings]]
+type = "service"
+service = "api"
+format = "url"
+env = "API_URL"
+
+[daemons.etablissements]
+root = "worker/"
+entrypoint = "Dockerfile"
+command = ["python", "-u", "main.py", "etablissements"]
+instances = { iad1 = 1 }
+resources = { requests = { memory = "1Gi" } }
+terminationGracePeriodSeconds = 120
+
+[[daemons.etablissements.bindings]]
 type = "service"
 service = "api"
 format = "url"

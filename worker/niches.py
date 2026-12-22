@@ -38,3 +38,22 @@ NICHES = {'paramedical': {'campaign_id': '4760e089-98cc-4b43-a762-bd2706845af3',
                                   'prestation_bienetre': "de l'activité physique adaptée, du renforcement "
                                                          "musculaire et de l'équilibre",
                                   'public_actuel': "celles qui ne viennent qu'à vos séances"}}}}
+
+# Establishments a practitioner can work in: pushed to a lead list, never to a campaign.
+NICHES['etablissements'] = {'campaign_id': None,
+ 'terms': {'EHPAD': ('ehpad', 1.0),
+           'résidence seniors': ('seniors', 1.0),
+           'établissement médico-social': ('medicosocial', 1.0),
+           'lycée': ('enseignement', 1.0),
+           'école privée': ('enseignement', 1.0),
+           'entreprise du bâtiment': ('btp', 1.0),
+           'siège social entreprise': ('entreprise', 1.0),
+           "centre d'affaires": ('entreprise', 1.0),
+           'club de sport': ('sport', 1.0)},
+ 'profiles': {'ehpad': {'type_etablissement': 'EHPAD'},
+              'seniors': {'type_etablissement': 'Résidence seniors'},
+              'medicosocial': {'type_etablissement': 'Médico-social'},
+              'enseignement': {'type_etablissement': 'Enseignement'},
+              'btp': {'type_etablissement': 'BTP'},
+              'entreprise': {'type_etablissement': 'Entreprise / bureaux'},
+              'sport': {'type_etablissement': 'Club sportif'}}}

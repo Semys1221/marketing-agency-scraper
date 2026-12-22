@@ -9,6 +9,7 @@ import logging
 import os
 import re
 import signal
+import sys
 import time
 from pathlib import Path
 
@@ -25,7 +26,9 @@ log = logging.getLogger("scraper-worker")
 HERE = Path(__file__).resolve().parent
 POLL_SECONDS = int(os.getenv("POLL_SECONDS", "30"))
 BATCH_SIZE = int(os.getenv("QUERIES_PER_TASK", "4"))
-PARALLEL = int(os.getenv("PARALLEL_TASKS", "20"))
+PARALLEL = int(os.getenv("PARALLEL_TASKS", "10"))
+LANE = sys.argv[1] if len(sys.argv) > 1 else "praticiens"  # one daemon per lane
+ZONES = {"idf": "zone_idf.json", "30km": "zone_30km.json", "france": "cities.json", "fr": "cities.json"}
 PLACES_PER_QUERY = int(os.getenv("PLACES_PER_QUERY", "100"))
 TASK_TIMEOUT_S = 45 * 60
 MAX_JOB_ERRORS = 10
@@ -72,12 +75,18 @@ def init_state():
             queries = gzip.decompress(seed.read_bytes()).decode().split("\n")
             conn.execute("INSERT INTO scrape_done (query) SELECT q FROM unnest(%s::text[]) q WHERE q <> '' "
                          "ON CONFLICT DO NOTHING", (queries,))
+        # Jobs shipped with the code: created once, never restarted by a redeploy.
+        for job in json.loads((HERE / "jobs.json").read_text()):
+            conn.execute(
+                "INSERT INTO scrape_jobs (id, lane, niche, geo_scope, target_count, target_list_id, max_queries, engine) "
+                "VALUES (%s,%s,%s,%s,%s,%s,%s,'maps-v2') ON CONFLICT (id) DO NOTHING",
+                (job["id"], job["lane"], job["niche"], job["zone"], job["target"], job["list_id"], job["max_queries"]))
 
 
 def api_claim():
     response = requests.post(
         os.environ["API_URL"].rstrip("/") + "/internal/claim",
-        headers={"Authorization": f"Bearer {os.environ['WORKER_TOKEN']}"}, timeout=45)
+        json={"lane": LANE}, headers={"Authorization": f"Bearer {os.environ['WORKER_TOKEN']}"}, timeout=45)
     response.raise_for_status()
     return response.json().get("job")
 
@@ -87,8 +96,8 @@ def build_queries(job: dict, done: set) -> list:
     profile = NICHES.get(job["niche"])
     terms = profile["terms"] if profile else {t: (None, 1.0) for t in job.get("search_queries") or []}
     zone = (job.get("geo_scope") or "France").strip()
-    if zone.lower() in ("france", "fr"):
-        cities = json.loads((HERE / "cities.json").read_text())
+    if zone.lower() in ZONES:
+        cities = json.loads((HERE / ZONES[zone.lower()]).read_text())
     else:
         cities = [{"city": zone, "pop": 1}]
     scored = []
@@ -296,11 +305,12 @@ def run_job(job: dict):
 
 def main():
     signal.signal(signal.SIGTERM, on_sigterm)
-    log.info("Scraper worker started")
+    log.info("Scraper worker started (lane %s)", LANE)
     ready = False
     while not stopping:
         try:
-            if not ready:
+            if not ready:  # waking the API first runs its schema migration
+                requests.get(os.environ["API_URL"].rstrip("/") + "/health", timeout=45).raise_for_status()
                 init_state()
                 ready = True
             job = api_claim()

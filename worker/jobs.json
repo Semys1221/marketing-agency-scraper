@@ -1,0 +1,29 @@
+[
+ {
+  "id": "idf-paramedical",
+  "lane": "praticiens",
+  "niche": "paramedical",
+  "zone": "idf",
+  "target": 10000,
+  "max_queries": 3000,
+  "list_id": ""
+ },
+ {
+  "id": "idf-coach",
+  "lane": "praticiens",
+  "niche": "coach",
+  "zone": "idf",
+  "target": 10000,
+  "max_queries": 2600,
+  "list_id": ""
+ },
+ {
+  "id": "30km-etablissements",
+  "lane": "etablissements",
+  "niche": "etablissements",
+  "zone": "30km",
+  "target": 10000,
+  "max_queries": 3200,
+  "list_id": "f8a2a3b9-2d9a-4089-81ba-d4087050ffa8"
+ }
+]

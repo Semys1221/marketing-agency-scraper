@@ -115,6 +115,7 @@ def init_db():
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS campaign_id TEXT")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS max_queries INTEGER NOT NULL DEFAULT 100")
         conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS queries_done INTEGER NOT NULL DEFAULT 0")
+        conn.execute("ALTER TABLE scrape_jobs ADD COLUMN IF NOT EXISTS lane TEXT NOT NULL DEFAULT 'praticiens'")
         conn.execute("CREATE INDEX IF NOT EXISTS scrape_jobs_claim_idx ON scrape_jobs(status, created_at)")
         conn.execute("""CREATE TABLE IF NOT EXISTS scraper_settings (
             setting_key TEXT PRIMARY KEY, encrypted_value TEXT NOT NULL,
@@ -304,7 +305,7 @@ def get_job(job_id: str, authorization: str | None = Header(default=None)):
     return dict(zip(keys, row))
 
 @app.post("/internal/claim")
-def claim_job(authorization: str | None = Header(default=None)):
+def claim_job(payload: dict[str, Any] | None = None, authorization: str | None = Header(default=None)):
     require_worker(authorization)
     with db() as conn:
         row = conn.execute("""
@@ -312,10 +313,10 @@ def claim_job(authorization: str | None = Header(default=None)):
                    scraped_count, qualified_count, pushed_count, skipped_count,
                    search_queries, niche, geo_scope, campaign_id
             FROM scrape_jobs
-            WHERE engine = 'maps-v2' AND (status = 'queued'
+            WHERE engine = 'maps-v2' AND lane = %s AND (status = 'queued'
                OR (status = 'running' AND updated_at < NOW() - INTERVAL '15 minutes'))
-            ORDER BY created_at FOR UPDATE SKIP LOCKED LIMIT 1
-        """).fetchone()
+            ORDER BY created_at, id FOR UPDATE SKIP LOCKED LIMIT 1
+        """, ((payload or {}).get("lane", "praticiens"),)).fetchone()
         if not row:
             return {"job": None}
         conn.execute("""UPDATE scrape_jobs SET status='running',
